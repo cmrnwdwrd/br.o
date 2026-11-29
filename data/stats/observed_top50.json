@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-11-29T22:11:49.147004+00:00",
+  "updatedAt": "2026-11-29T23:22:03.075445+00:00",
   "summary": {
-    "totalPlays": 29100,
+    "totalPlays": 29115,
     "unknownPlays": 1146,
     "uniqueTracks": 2753,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2231,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1795990264
+    "lastObserved": 1795994452
   },
   "topSongs": [
     {
@@ -314,6 +314,18 @@
       }
     },
     {
+      "artist": "Pinegrove",
+      "title": "Need 2",
+      "album": "Everything So Far",
+      "count": 40,
+      "first": 1789074021,
+      "last": 1795992126,
+      "playlists": {
+        "1default": 35,
+        "escaping from cu boulder by giselle": 5
+      }
+    },
+    {
       "artist": "MJ Lenderman",
       "title": "Rudolph",
       "album": "Manning Fireworks",
@@ -338,15 +350,14 @@
       }
     },
     {
-      "artist": "Pinegrove",
-      "title": "Need 2",
-      "album": "Everything So Far",
-      "count": 39,
-      "first": 1789074021,
-      "last": 1795494275,
+      "artist": "Lucius",
+      "title": "Old Tape (feat. Adam Granduciel) - Single Edit",
+      "album": "Old Tape (feat. Adam Granduciel)",
+      "count": 38,
+      "first": 1788912648,
+      "last": 1795993166,
       "playlists": {
-        "1default": 34,
-        "escaping from cu boulder by giselle": 5
+        "1default": 38
       }
     },
     {
@@ -370,6 +381,28 @@
       "playlists": {
         "1default": 35,
         "jack johnson hackiesack friday afternoon": 3
+      }
+    },
+    {
+      "artist": "Black Sheep",
+      "title": "The Choice Is Yours (Revisited)",
+      "album": "A Wolf In Sheep's Clothing",
+      "count": 37,
+      "first": 1789062768,
+      "last": 1795991653,
+      "playlists": {
+        "1default": 37
+      }
+    },
+    {
+      "artist": "David Bowie",
+      "title": "I'm Afraid of Americans (V1)",
+      "album": "Legacy (Deluxe Edition)",
+      "count": 37,
+      "first": 1788912385,
+      "last": 1795991388,
+      "playlists": {
+        "1default": 37
       }
     },
     {
@@ -555,39 +588,6 @@
       "count": 37,
       "first": 1788901855,
       "last": 1795603389,
-      "playlists": {
-        "1default": 37
-      }
-    },
-    {
-      "artist": "Donovan",
-      "title": "Sunshine Superman",
-      "album": "Sunshine Superman",
-      "count": 37,
-      "first": 1788920950,
-      "last": 1795579530,
-      "playlists": {
-        "1default": 37
-      }
-    },
-    {
-      "artist": "Better Oblivion Community Center, Conor Oberst, Phoebe Bridgers",
-      "title": "Dylan Thomas",
-      "album": "Better Oblivion Community Center",
-      "count": 37,
-      "first": 1789055208,
-      "last": 1795577782,
-      "playlists": {
-        "1default": 37
-      }
-    },
-    {
-      "artist": "Twen",
-      "title": "One Stop Shop (For A Fading Revolution)",
-      "album": "One Stop Shop",
-      "count": 37,
-      "first": 1789056787,
-      "last": 1795576676,
       "playlists": {
         "1default": 37
       }
@@ -2857,10 +2857,21 @@
     },
     {
       "artist": "Psychedelic Porn Crumpets",
-      "count": 137,
+      "count": 138,
       "first": 1788915065,
-      "last": 1795982669,
+      "last": 1795992317,
       "songs": [
+        {
+          "artist": "Psychedelic Porn Crumpets",
+          "title": "Mr. Prism",
+          "album": "Mr. Prism",
+          "count": 35,
+          "first": 1789168906,
+          "last": 1795992317,
+          "playlists": {
+            "1default": 35
+          }
+        },
         {
           "artist": "Psychedelic Porn Crumpets",
           "title": "Tally-Ho",
@@ -2890,17 +2901,6 @@
           "count": 34,
           "first": 1788915065,
           "last": 1795466594,
-          "playlists": {
-            "1default": 34
-          }
-        },
-        {
-          "artist": "Psychedelic Porn Crumpets",
-          "title": "Mr. Prism",
-          "album": "Mr. Prism",
-          "count": 34,
-          "first": 1789168906,
-          "last": 1795267812,
           "playlists": {
             "1default": 34
           }
@@ -5473,6 +5473,36 @@
       ]
     },
     {
+      "artist": "David Bowie",
+      "count": 70,
+      "first": 1788912385,
+      "last": 1795991388,
+      "songs": [
+        {
+          "artist": "David Bowie",
+          "title": "I'm Afraid of Americans (V1)",
+          "album": "Legacy (Deluxe Edition)",
+          "count": 37,
+          "first": 1788912385,
+          "last": 1795991388,
+          "playlists": {
+            "1default": 37
+          }
+        },
+        {
+          "artist": "David Bowie",
+          "title": "Rebel Rebel - 2016 Remaster",
+          "album": "Diamond Dogs (2016 Remaster)",
+          "count": 33,
+          "first": 1789129746,
+          "last": 1795642079,
+          "playlists": {
+            "1default": 33
+          }
+        }
+      ]
+    },
+    {
       "artist": "Against Me!",
       "count": 70,
       "first": 1788947810,
@@ -5496,36 +5526,6 @@
           "count": 35,
           "first": 1788947810,
           "last": 1795453526,
-          "playlists": {
-            "1default": 35
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Juno Rossa",
-      "count": 70,
-      "first": 1789166634,
-      "last": 1795644876,
-      "songs": [
-        {
-          "artist": "Juno Rossa",
-          "title": "Like A Lover",
-          "album": "Chasing Animals",
-          "count": 35,
-          "first": 1789167660,
-          "last": 1795644876,
-          "playlists": {
-            "1default": 35
-          }
-        },
-        {
-          "artist": "Juno Rossa",
-          "title": "Paris For The Summer",
-          "album": "Chasing Animals",
-          "count": 35,
-          "first": 1789166634,
-          "last": 1795484218,
           "playlists": {
             "1default": 35
           }
@@ -8311,9 +8311,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 13340,
+      "count": 13355,
       "first": 1788901564,
-      "last": 1795990264,
+      "last": 1795994452,
       "songs": [
         {
           "artist": "Tele Novella",
