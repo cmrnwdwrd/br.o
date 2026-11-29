@@ -1,7 +1,7 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-11-29T21:36:49.624899+00:00",
-  "lastSampleSource": "primary",
+  "updatedAt": "2026-11-29T21:56:43.504987+00:00",
+  "lastSampleSource": "cron-fallback",
   "recentSamples": [
     {
       "timestamp": "2026-09-08T22:05:39.627769+00:00",
@@ -80061,6 +80061,11 @@
       "timestamp": "2026-11-29T21:36:49.624899+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-11-29T21:56:43.504987+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
     }
   ],
   "samples": [
@@ -160122,6 +160127,11 @@
       "timestamp": "2026-11-29T21:36:49.624899+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-11-29T21:56:43.504987+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
     }
   ],
   "dailySummaries": [],
@@ -160226,8 +160236,8 @@
     },
     {
       "hour": 14,
-      "sum": 1030,
-      "count": 660,
+      "sum": 1031,
+      "count": 661,
       "min": 0,
       "max": 4
     },
