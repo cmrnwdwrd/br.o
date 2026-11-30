@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:11:53.658821+00:00",
+  "updatedAt": "2026-11-30T08:46:46.434459+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1014,
+    "sessionCount": 1015,
     "firstObserved": 1788901564,
-    "lastObserved": 1796023212
+    "lastObserved": 1796026967
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 374,
-      "playCount": 13459,
+      "sessionCount": 375,
+      "playCount": 13466,
       "firstObserved": 1788901564,
-      "lastObserved": 1796022975,
-      "typicalStartMinute": 388,
+      "lastObserved": 1796026967,
+      "typicalStartMinute": 383,
       "typicalDurationMinutes": 48,
       "confidence": "Low",
       "heatmapMinutes": [
         [
           10.1,
-          475.7,
+          500.9,
           659.0,
           594.8,
           14.6,
@@ -210,9 +210,9 @@
           0.0,
           0.0,
           0.9,
-          144.9,
-          165.0,
-          165.0,
+          152.1,
+          180.0,
+          168.0,
           165.0,
           165.0,
           165.0,
@@ -894,7 +894,7 @@
       "startHeatmap": [
         [
           3,
-          11,
+          12,
           0,
           0,
           0,
@@ -1078,8 +1078,8 @@
       "likelyWindows": [
         {
           "weekday": 0,
-          "sessions": 38,
-          "typicalStartMinute": 60,
+          "sessions": 39,
+          "typicalStartMinute": 63,
           "typicalDurationMinutes": 314,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796026967,
+          "end": 1796028479,
+          "durationMinutes": 25,
+          "playCount": 7
+        },
         {
           "start": 1796022975,
           "end": 1796023211,
@@ -1240,12 +1246,6 @@
           "end": 1795362580,
           "durationMinutes": 11,
           "playCount": 3
-        },
-        {
-          "start": 1795340224,
-          "end": 1795347080,
-          "durationMinutes": 114,
-          "playCount": 31
         }
       ]
     },
@@ -8546,7 +8546,7 @@
     {
       "playlist": "UPBEAT HPOP",
       "sessionCount": 24,
-      "playCount": 359,
+      "playCount": 362,
       "firstObserved": 1788934494,
       "lastObserved": 1796023212,
       "typicalStartMinute": 17,
@@ -8555,7 +8555,7 @@
       "heatmapMinutes": [
         [
           538.9,
-          196.2,
+          207.0,
           0.0,
           0.0,
           0.0,
@@ -8742,8 +8742,8 @@
           173.5,
           180.0,
           180.0,
-          176.2,
-          20.1,
+          179.1,
+          27.9,
           0.0,
           0.0,
           0.0,
@@ -9627,9 +9627,9 @@
       "recentSessions": [
         {
           "start": 1796023212,
-          "end": 1796026323,
-          "durationMinutes": 52,
-          "playCount": 13
+          "end": 1796026967,
+          "durationMinutes": 63,
+          "playCount": 16
         },
         {
           "start": 1795594559,
