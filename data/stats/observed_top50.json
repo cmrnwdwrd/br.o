@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-11-30T10:26:50.378305+00:00",
+  "updatedAt": "2026-11-30T11:32:02.484926+00:00",
   "summary": {
-    "totalPlays": 29266,
+    "totalPlays": 29281,
     "unknownPlays": 1146,
     "uniqueTracks": 2753,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2231,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1796034319
+    "lastObserved": 1796038311
   },
   "topSongs": [
     {
@@ -34,6 +34,18 @@
       "playlists": {
         "1default": 46,
         "anti-capitalist weekday afternoon #1": 14
+      }
+    },
+    {
+      "artist": "The Salesmen, Ike Spivak",
+      "title": "Happy Boy",
+      "album": "WAR IN COLORADO!",
+      "count": 59,
+      "first": 1788993017,
+      "last": 1796035463,
+      "playlists": {
+        "1default": 43,
+        "anti-capitalist weekday afternoon #1": 16
       }
     },
     {
@@ -70,18 +82,6 @@
       "playlists": {
         "1default": 43,
         "anti-capitalist weekday afternoon #1": 15
-      }
-    },
-    {
-      "artist": "The Salesmen, Ike Spivak",
-      "title": "Happy Boy",
-      "album": "WAR IN COLORADO!",
-      "count": 58,
-      "first": 1788993017,
-      "last": 1795652487,
-      "playlists": {
-        "1default": 42,
-        "anti-capitalist weekday afternoon #1": 16
       }
     },
     {
@@ -406,6 +406,28 @@
       }
     },
     {
+      "artist": "botch",
+      "title": "a machine as big as a city with a concert at the center",
+      "album": "a machine as big as a city with a concert at the center",
+      "count": 37,
+      "first": 1788972349,
+      "last": 1796036371,
+      "playlists": {
+        "1default": 37
+      }
+    },
+    {
+      "artist": "Lil Darkie",
+      "title": "TRAP METAL",
+      "album": "TRAP METAL",
+      "count": 37,
+      "first": 1789063011,
+      "last": 1796034972,
+      "playlists": {
+        "1default": 37
+      }
+    },
+    {
       "artist": "Your Smith",
       "title": "Debbie",
       "album": "Bad Habit",
@@ -566,28 +588,6 @@
       "count": 37,
       "first": 1788914421,
       "last": 1795986094,
-      "playlists": {
-        "1default": 37
-      }
-    },
-    {
-      "artist": "Vampire Weekend",
-      "title": "How Long?",
-      "album": "Father of the Bride",
-      "count": 37,
-      "first": 1788990464,
-      "last": 1795985166,
-      "playlists": {
-        "1default": 37
-      }
-    },
-    {
-      "artist": "The Presidents Of The United States Of America",
-      "title": "Lump",
-      "album": "The Presidents of The United States of America: Ten Year Super Bonus Special Anniversary Edition",
-      "count": 37,
-      "first": 1789059997,
-      "last": 1795984815,
       "playlists": {
         "1default": 37
       }
@@ -1088,9 +1088,9 @@
     },
     {
       "artist": "Lil Darkie",
-      "count": 561,
+      "count": 562,
       "first": 1788910325,
-      "last": 1796027138,
+      "last": 1796034972,
       "songs": [
         {
           "artist": "Lil Darkie",
@@ -1102,6 +1102,17 @@
           "playlists": {
             "1default": 40,
             "steal my bike": 7
+          }
+        },
+        {
+          "artist": "Lil Darkie",
+          "title": "TRAP METAL",
+          "album": "TRAP METAL",
+          "count": 37,
+          "first": 1789063011,
+          "last": 1796034972,
+          "playlists": {
+            "1default": 37
           }
         },
         {
@@ -1166,17 +1177,6 @@
           "count": 36,
           "first": 1789217995,
           "last": 1795619299,
-          "playlists": {
-            "1default": 36
-          }
-        },
-        {
-          "artist": "Lil Darkie",
-          "title": "TRAP METAL",
-          "album": "TRAP METAL",
-          "count": 36,
-          "first": 1789063011,
-          "last": 1795573386,
           "playlists": {
             "1default": 36
           }
@@ -1634,9 +1634,9 @@
     },
     {
       "artist": "Atom Son of Man",
-      "count": 276,
+      "count": 277,
       "first": 1788902047,
-      "last": 1796029079,
+      "last": 1796036647,
       "songs": [
         {
           "artist": "Atom Son of Man",
@@ -1695,6 +1695,17 @@
         },
         {
           "artist": "Atom Son of Man",
+          "title": "You Make Me Want to Kill Myself",
+          "album": "You Make Me Want to Kill Myself",
+          "count": 34,
+          "first": 1788984684,
+          "last": 1796036647,
+          "playlists": {
+            "1default": 34
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
           "title": "Atom Son of Man",
           "album": "1's a Man, 3's a Band",
           "count": 34,
@@ -1711,17 +1722,6 @@
           "count": 33,
           "first": 1788903730,
           "last": 1795489576,
-          "playlists": {
-            "1default": 33
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "You Make Me Want to Kill Myself",
-          "album": "You Make Me Want to Kill Myself",
-          "count": 33,
-          "first": 1788984684,
-          "last": 1795266859,
           "playlists": {
             "1default": 33
           }
@@ -2198,10 +2198,21 @@
     },
     {
       "artist": "The Czars",
-      "count": 203,
+      "count": 204,
       "first": 1788963949,
-      "last": 1796027491,
+      "last": 1796035213,
       "songs": [
+        {
+          "artist": "The Czars",
+          "title": "Drug",
+          "album": "Best Of",
+          "count": 35,
+          "first": 1789063847,
+          "last": 1796035213,
+          "playlists": {
+            "1default": 35
+          }
+        },
         {
           "artist": "The Czars",
           "title": "Paint the Moon",
@@ -2231,17 +2242,6 @@
           "count": 34,
           "first": 1788963949,
           "last": 1795988518,
-          "playlists": {
-            "1default": 34
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Drug",
-          "album": "Best Of",
-          "count": 34,
-          "first": 1789063847,
-          "last": 1795400140,
           "playlists": {
             "1default": 34
           }
@@ -2805,10 +2805,21 @@
     },
     {
       "artist": "botch",
-      "count": 142,
+      "count": 143,
       "first": 1788920755,
-      "last": 1795629178,
+      "last": 1796036371,
       "songs": [
+        {
+          "artist": "botch",
+          "title": "a machine as big as a city with a concert at the center",
+          "album": "a machine as big as a city with a concert at the center",
+          "count": 37,
+          "first": 1788972349,
+          "last": 1796036371,
+          "playlists": {
+            "1default": 37
+          }
+        },
         {
           "artist": "botch",
           "title": "takeadrag",
@@ -2816,17 +2827,6 @@
           "count": 36,
           "first": 1788963025,
           "last": 1795629178,
-          "playlists": {
-            "1default": 36
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "a machine as big as a city with a concert at the center",
-          "album": "a machine as big as a city with a concert at the center",
-          "count": 36,
-          "first": 1788972349,
-          "last": 1795536160,
           "playlists": {
             "1default": 36
           }
@@ -5621,6 +5621,81 @@
       ]
     },
     {
+      "artist": "The Czars",
+      "album": "Best Of",
+      "count": 204,
+      "first": 1788963949,
+      "last": 1796035213,
+      "songs": [
+        {
+          "artist": "The Czars",
+          "title": "Drug",
+          "album": "Best Of",
+          "count": 35,
+          "first": 1789063847,
+          "last": 1796035213,
+          "playlists": {
+            "1default": 35
+          }
+        },
+        {
+          "artist": "The Czars",
+          "title": "Paint the Moon",
+          "album": "Best Of",
+          "count": 35,
+          "first": 1789015116,
+          "last": 1795981155,
+          "playlists": {
+            "1default": 35
+          }
+        },
+        {
+          "artist": "The Czars",
+          "title": "Killjoy",
+          "album": "Best Of",
+          "count": 35,
+          "first": 1789096240,
+          "last": 1795582017,
+          "playlists": {
+            "1default": 35
+          }
+        },
+        {
+          "artist": "The Czars",
+          "title": "Song to the Siren",
+          "album": "Best Of",
+          "count": 34,
+          "first": 1788963949,
+          "last": 1795988518,
+          "playlists": {
+            "1default": 34
+          }
+        },
+        {
+          "artist": "The Czars",
+          "title": "Angel Eyes",
+          "album": "Best Of",
+          "count": 33,
+          "first": 1789218669,
+          "last": 1796027491,
+          "playlists": {
+            "1default": 33
+          }
+        },
+        {
+          "artist": "The Czars",
+          "title": "Anger",
+          "album": "Best Of",
+          "count": 32,
+          "first": 1789324379,
+          "last": 1795603142,
+          "playlists": {
+            "1default": 32
+          }
+        }
+      ]
+    },
+    {
       "artist": "Opium",
       "album": "PHANTOMS",
       "count": 204,
@@ -5691,81 +5766,6 @@
           "last": 1795548035,
           "playlists": {
             "1default": 31
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Czars",
-      "album": "Best Of",
-      "count": 203,
-      "first": 1788963949,
-      "last": 1796027491,
-      "songs": [
-        {
-          "artist": "The Czars",
-          "title": "Paint the Moon",
-          "album": "Best Of",
-          "count": 35,
-          "first": 1789015116,
-          "last": 1795981155,
-          "playlists": {
-            "1default": 35
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Killjoy",
-          "album": "Best Of",
-          "count": 35,
-          "first": 1789096240,
-          "last": 1795582017,
-          "playlists": {
-            "1default": 35
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Song to the Siren",
-          "album": "Best Of",
-          "count": 34,
-          "first": 1788963949,
-          "last": 1795988518,
-          "playlists": {
-            "1default": 34
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Drug",
-          "album": "Best Of",
-          "count": 34,
-          "first": 1789063847,
-          "last": 1795400140,
-          "playlists": {
-            "1default": 34
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Angel Eyes",
-          "album": "Best Of",
-          "count": 33,
-          "first": 1789218669,
-          "last": 1796027491,
-          "playlists": {
-            "1default": 33
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Anger",
-          "album": "Best Of",
-          "count": 32,
-          "first": 1789324379,
-          "last": 1795603142,
-          "playlists": {
-            "1default": 32
           }
         }
       ]
@@ -7392,6 +7392,37 @@
       ]
     },
     {
+      "artist": "botch",
+      "album": "a machine as big as a city with a concert at the center",
+      "count": 72,
+      "first": 1788972349,
+      "last": 1796036371,
+      "songs": [
+        {
+          "artist": "botch",
+          "title": "a machine as big as a city with a concert at the center",
+          "album": "a machine as big as a city with a concert at the center",
+          "count": 37,
+          "first": 1788972349,
+          "last": 1796036371,
+          "playlists": {
+            "1default": 37
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "underthebasement",
+          "album": "a machine as big as a city with a concert at the center",
+          "count": 35,
+          "first": 1788997306,
+          "last": 1795574842,
+          "playlists": {
+            "1default": 35
+          }
+        }
+      ]
+    },
+    {
       "artist": "Juno Rossa",
       "album": "Chasing Animals",
       "count": 71,
@@ -7551,37 +7582,6 @@
           "count": 35,
           "first": 1788920755,
           "last": 1795452466,
-          "playlists": {
-            "1default": 35
-          }
-        }
-      ]
-    },
-    {
-      "artist": "botch",
-      "album": "a machine as big as a city with a concert at the center",
-      "count": 71,
-      "first": 1788972349,
-      "last": 1795574842,
-      "songs": [
-        {
-          "artist": "botch",
-          "title": "a machine as big as a city with a concert at the center",
-          "album": "a machine as big as a city with a concert at the center",
-          "count": 36,
-          "first": 1788972349,
-          "last": 1795536160,
-          "playlists": {
-            "1default": 36
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "underthebasement",
-          "album": "a machine as big as a city with a concert at the center",
-          "count": 35,
-          "first": 1788997306,
-          "last": 1795574842,
           "playlists": {
             "1default": 35
           }
@@ -8002,6 +8002,27 @@
       ]
     },
     {
+      "artist": "The Salesmen, Ike Spivak",
+      "album": "WAR IN COLORADO!",
+      "count": 59,
+      "first": 1788993017,
+      "last": 1796035463,
+      "songs": [
+        {
+          "artist": "The Salesmen, Ike Spivak",
+          "title": "Happy Boy",
+          "album": "WAR IN COLORADO!",
+          "count": 59,
+          "first": 1788993017,
+          "last": 1796035463,
+          "playlists": {
+            "1default": 43,
+            "anti-capitalist weekday afternoon #1": 16
+          }
+        }
+      ]
+    },
+    {
       "artist": "CAKE",
       "album": "Motorcade of Generosity",
       "count": 59,
@@ -8190,27 +8211,6 @@
       ]
     },
     {
-      "artist": "The Salesmen, Ike Spivak",
-      "album": "WAR IN COLORADO!",
-      "count": 58,
-      "first": 1788993017,
-      "last": 1795652487,
-      "songs": [
-        {
-          "artist": "The Salesmen, Ike Spivak",
-          "title": "Happy Boy",
-          "album": "WAR IN COLORADO!",
-          "count": 58,
-          "first": 1788993017,
-          "last": 1795652487,
-          "playlists": {
-            "1default": 42,
-            "anti-capitalist weekday afternoon #1": 16
-          }
-        }
-      ]
-    },
-    {
       "artist": "Colfax Speed Queen",
       "album": "Satisfaction Intended",
       "count": 57,
@@ -8235,9 +8235,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 13469,
+      "count": 13477,
       "first": 1788901564,
-      "last": 1796034319,
+      "last": 1796036647,
       "songs": [
         {
           "artist": "Tele Novella",
@@ -8262,6 +8262,17 @@
           }
         },
         {
+          "artist": "The Salesmen, Ike Spivak",
+          "title": "Happy Boy",
+          "album": "WAR IN COLORADO!",
+          "count": 43,
+          "first": 1788993017,
+          "last": 1796035463,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
           "artist": "CAKE",
           "title": "Rock 'n' Roll Lifestyle",
           "album": "Motorcade of Generosity",
@@ -8279,17 +8290,6 @@
           "count": 43,
           "first": 1788968644,
           "last": 1796011002,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Lush",
-          "title": "Ladykillers",
-          "album": "Lovelife",
-          "count": 43,
-          "first": 1789015368,
-          "last": 1796002964,
           "playlists": {
             "1default": 43
           }
@@ -8361,9 +8361,9 @@
     },
     {
       "playlist": "freestyle beats to crash your car to",
-      "count": 1429,
+      "count": 1436,
       "first": 1788948264,
-      "last": 1795611799,
+      "last": 1796038311,
       "songs": [
         {
           "artist": "Papadosio",
@@ -8377,45 +8377,45 @@
           }
         },
         {
-          "artist": "S I M",
-          "title": "Dill Pickles",
-          "album": "Dill Pickles",
-          "count": 28,
-          "first": 1788952978,
-          "last": 1795609387,
-          "playlists": {
-            "freestyle beats to crash your car to": 28
-          }
-        },
-        {
-          "artist": "Childish Gambino",
-          "title": "V. 3005 - Beach Picnic Version",
-          "album": "Kauai",
-          "count": 28,
-          "first": 1788954883,
-          "last": 1795607956,
-          "playlists": {
-            "freestyle beats to crash your car to": 28
-          }
-        },
-        {
           "artist": "AQUA STONE THRONE",
           "title": "Bring It to Me",
           "album": "Original Soul",
-          "count": 28,
+          "count": 29,
           "first": 1788948444,
-          "last": 1795607133,
+          "last": 1796038311,
           "playlists": {
-            "freestyle beats to crash your car to": 28
+            "freestyle beats to crash your car to": 29
           }
         },
         {
           "artist": "Cosmo Sheldrake, Mr Jukes",
           "title": "Wriggle - Mr Jukes Edit",
           "album": "Wriggle (Mr Jukes Edit)",
-          "count": 28,
+          "count": 29,
           "first": 1788951700,
-          "last": 1795605163,
+          "last": 1796037354,
+          "playlists": {
+            "freestyle beats to crash your car to": 29
+          }
+        },
+        {
+          "artist": "Scattle",
+          "title": "Set In Stone",
+          "album": "Sketch",
+          "count": 28,
+          "first": 1788949570,
+          "last": 1796037901,
+          "playlists": {
+            "freestyle beats to crash your car to": 28
+          }
+        },
+        {
+          "artist": "Flamingosis",
+          "title": "Brunch at the Bodega",
+          "album": "Bright Moments",
+          "count": 28,
+          "first": 1789034664,
+          "last": 1796037194,
           "playlists": {
             "freestyle beats to crash your car to": 28
           }
