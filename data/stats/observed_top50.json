@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-01T00:42:34.241647+00:00",
+  "updatedAt": "2026-12-01T00:52:37.505243+00:00",
   "summary": {
-    "totalPlays": 29458,
+    "totalPlays": 29460,
     "unknownPlays": 1146,
     "uniqueTracks": 2753,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2231,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1796085743
+    "lastObserved": 1796086087
   },
   "topSongs": [
     {
@@ -1730,9 +1730,9 @@
     },
     {
       "artist": "Atom Son of Man",
-      "count": 279,
+      "count": 280,
       "first": 1788902047,
-      "last": 1796076360,
+      "last": 1796086087,
       "songs": [
         {
           "artist": "Atom Son of Man",
@@ -1754,6 +1754,17 @@
           "last": 1795582923,
           "playlists": {
             "1default": 36
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Rock n' roll (Bonus Track)",
+          "album": "1's a Man, 3's a Band",
+          "count": 35,
+          "first": 1788903730,
+          "last": 1796086087,
+          "playlists": {
+            "1default": 35
           }
         },
         {
@@ -1787,17 +1798,6 @@
           "last": 1795603747,
           "playlists": {
             "1default": 35
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Rock n' roll (Bonus Track)",
-          "album": "1's a Man, 3's a Band",
-          "count": 34,
-          "first": 1788903730,
-          "last": 1796051839,
-          "playlists": {
-            "1default": 34
           }
         },
         {
@@ -2857,9 +2857,9 @@
     },
     {
       "artist": "Sexy Coyote",
-      "count": 140,
+      "count": 141,
       "first": 1788917492,
-      "last": 1796072515,
+      "last": 1796085962,
       "songs": [
         {
           "artist": "Sexy Coyote",
@@ -2885,6 +2885,17 @@
         },
         {
           "artist": "Sexy Coyote",
+          "title": "What's for Dinner????",
+          "album": "Dead",
+          "count": 34,
+          "first": 1788917492,
+          "last": 1796085962,
+          "playlists": {
+            "1default": 34
+          }
+        },
+        {
+          "artist": "Sexy Coyote",
           "title": "DEAD (Yeah!)",
           "album": "Dead",
           "count": 34,
@@ -2892,17 +2903,6 @@
           "last": 1796062909,
           "playlists": {
             "1default": 34
-          }
-        },
-        {
-          "artist": "Sexy Coyote",
-          "title": "What's for Dinner????",
-          "album": "Dead",
-          "count": 33,
-          "first": 1788917492,
-          "last": 1795603016,
-          "playlists": {
-            "1default": 33
           }
         }
       ]
@@ -5548,9 +5548,9 @@
     {
       "artist": "Atom Son of Man",
       "album": "1's a Man, 3's a Band",
-      "count": 210,
+      "count": 211,
       "first": 1788902047,
-      "last": 1796076360,
+      "last": 1796086087,
       "songs": [
         {
           "artist": "Atom Son of Man",
@@ -5576,6 +5576,17 @@
         },
         {
           "artist": "Atom Son of Man",
+          "title": "Rock n' roll (Bonus Track)",
+          "album": "1's a Man, 3's a Band",
+          "count": 35,
+          "first": 1788903730,
+          "last": 1796086087,
+          "playlists": {
+            "1default": 35
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
           "title": "Love Is Lightning",
           "album": "1's a Man, 3's a Band",
           "count": 35,
@@ -5594,17 +5605,6 @@
           "last": 1795603747,
           "playlists": {
             "1default": 35
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Rock n' roll (Bonus Track)",
-          "album": "1's a Man, 3's a Band",
-          "count": 34,
-          "first": 1788903730,
-          "last": 1796051839,
-          "playlists": {
-            "1default": 34
           }
         },
         {
@@ -6451,6 +6451,48 @@
       ]
     },
     {
+      "artist": "Sexy Coyote",
+      "album": "Dead",
+      "count": 106,
+      "first": 1788917492,
+      "last": 1796085962,
+      "songs": [
+        {
+          "artist": "Sexy Coyote",
+          "title": "Run, Rabbit, Run",
+          "album": "Dead",
+          "count": 38,
+          "first": 1788921570,
+          "last": 1796072515,
+          "playlists": {
+            "1default": 38
+          }
+        },
+        {
+          "artist": "Sexy Coyote",
+          "title": "What's for Dinner????",
+          "album": "Dead",
+          "count": 34,
+          "first": 1788917492,
+          "last": 1796085962,
+          "playlists": {
+            "1default": 34
+          }
+        },
+        {
+          "artist": "Sexy Coyote",
+          "title": "DEAD (Yeah!)",
+          "album": "Dead",
+          "count": 34,
+          "first": 1789224883,
+          "last": 1796062909,
+          "playlists": {
+            "1default": 34
+          }
+        }
+      ]
+    },
+    {
       "artist": "Jesus Christ Taxi Driver",
       "album": "Lick My Soul",
       "count": 106,
@@ -6488,48 +6530,6 @@
           "last": 1796008742,
           "playlists": {
             "1default": 34
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Sexy Coyote",
-      "album": "Dead",
-      "count": 105,
-      "first": 1788917492,
-      "last": 1796072515,
-      "songs": [
-        {
-          "artist": "Sexy Coyote",
-          "title": "Run, Rabbit, Run",
-          "album": "Dead",
-          "count": 38,
-          "first": 1788921570,
-          "last": 1796072515,
-          "playlists": {
-            "1default": 38
-          }
-        },
-        {
-          "artist": "Sexy Coyote",
-          "title": "DEAD (Yeah!)",
-          "album": "Dead",
-          "count": 34,
-          "first": 1789224883,
-          "last": 1796062909,
-          "playlists": {
-            "1default": 34
-          }
-        },
-        {
-          "artist": "Sexy Coyote",
-          "title": "What's for Dinner????",
-          "album": "Dead",
-          "count": 33,
-          "first": 1788917492,
-          "last": 1795603016,
-          "playlists": {
-            "1default": 33
           }
         }
       ]
@@ -8236,9 +8236,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 13580,
+      "count": 13582,
       "first": 1788901564,
-      "last": 1796085743,
+      "last": 1796086087,
       "songs": [
         {
           "artist": "Tele Novella",
