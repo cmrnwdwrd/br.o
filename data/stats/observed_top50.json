@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-01T00:52:37.505243+00:00",
+  "updatedAt": "2026-12-01T01:12:37.621662+00:00",
   "summary": {
-    "totalPlays": 29460,
+    "totalPlays": 29465,
     "unknownPlays": 1146,
     "uniqueTracks": 2753,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2231,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1796086087
+    "lastObserved": 1796087294
   },
   "topSongs": [
     {
@@ -560,6 +560,17 @@
       }
     },
     {
+      "artist": "Fantastic Negrito",
+      "title": "Chocolate Samurai",
+      "album": "Chocolate Samurai",
+      "count": 37,
+      "first": 1788967854,
+      "last": 1796087294,
+      "playlists": {
+        "1default": 37
+      }
+    },
+    {
       "artist": "Fine Young Cannibals",
       "title": "Good Thing",
       "album": "The Raw & The Cooked",
@@ -577,17 +588,6 @@
       "count": 37,
       "first": 1788911837,
       "last": 1796079085,
-      "playlists": {
-        "1default": 37
-      }
-    },
-    {
-      "artist": "Radiohead",
-      "title": "If You Say the Word",
-      "album": "If You Say the Word",
-      "count": 37,
-      "first": 1789033884,
-      "last": 1796078359,
       "playlists": {
         "1default": 37
       }
@@ -1634,9 +1634,9 @@
     },
     {
       "artist": "Opium",
-      "count": 281,
+      "count": 282,
       "first": 1788927400,
-      "last": 1796076601,
+      "last": 1796086401,
       "songs": [
         {
           "artist": "Opium",
@@ -1647,6 +1647,17 @@
           "last": 1796060873,
           "playlists": {
             "1default": 37
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "S T A R V E",
+          "album": "PHANTOMS",
+          "count": 36,
+          "first": 1788927400,
+          "last": 1796086401,
+          "playlists": {
+            "1default": 36
           }
         },
         {
@@ -1689,17 +1700,6 @@
           "count": 35,
           "first": 1789057319,
           "last": 1796051432,
-          "playlists": {
-            "1default": 35
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "S T A R V E",
-          "album": "PHANTOMS",
-          "count": 35,
-          "first": 1788927400,
-          "last": 1796026967,
           "playlists": {
             "1default": 35
           }
@@ -3475,9 +3475,9 @@
     },
     {
       "artist": "Jesus Christ Taxi Driver",
-      "count": 106,
+      "count": 107,
       "first": 1788919863,
-      "last": 1796008742,
+      "last": 1796087099,
       "songs": [
         {
           "artist": "Jesus Christ Taxi Driver",
@@ -3505,11 +3505,11 @@
           "artist": "Jesus Christ Taxi Driver",
           "title": "Diabolical Catholic",
           "album": "Lick My Soul",
-          "count": 34,
+          "count": 35,
           "first": 1789139069,
-          "last": 1796008742,
+          "last": 1796087099,
           "playlists": {
-            "1default": 34
+            "1default": 35
           }
         }
       ]
@@ -5623,10 +5623,21 @@
     {
       "artist": "Opium",
       "album": "PHANTOMS",
-      "count": 208,
+      "count": 209,
       "first": 1788927400,
-      "last": 1796076601,
+      "last": 1796086401,
       "songs": [
+        {
+          "artist": "Opium",
+          "title": "S T A R V E",
+          "album": "PHANTOMS",
+          "count": 36,
+          "first": 1788927400,
+          "last": 1796086401,
+          "playlists": {
+            "1default": 36
+          }
+        },
         {
           "artist": "Opium",
           "title": "At Your Funeral",
@@ -5656,17 +5667,6 @@
           "count": 35,
           "first": 1789057319,
           "last": 1796051432,
-          "playlists": {
-            "1default": 35
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "S T A R V E",
-          "album": "PHANTOMS",
-          "count": 35,
-          "first": 1788927400,
-          "last": 1796026967,
           "playlists": {
             "1default": 35
           }
@@ -6451,6 +6451,48 @@
       ]
     },
     {
+      "artist": "Jesus Christ Taxi Driver",
+      "album": "Lick My Soul",
+      "count": 107,
+      "first": 1788919863,
+      "last": 1796087099,
+      "songs": [
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "STUPIDMOTHERFUCKER",
+          "album": "Lick My Soul",
+          "count": 36,
+          "first": 1788989164,
+          "last": 1795549173,
+          "playlists": {
+            "1default": 36
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Pawn Shop Prada",
+          "album": "Lick My Soul",
+          "count": 36,
+          "first": 1788919863,
+          "last": 1795271706,
+          "playlists": {
+            "1default": 36
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Diabolical Catholic",
+          "album": "Lick My Soul",
+          "count": 35,
+          "first": 1789139069,
+          "last": 1796087099,
+          "playlists": {
+            "1default": 35
+          }
+        }
+      ]
+    },
+    {
       "artist": "Sexy Coyote",
       "album": "Dead",
       "count": 106,
@@ -6486,48 +6528,6 @@
           "count": 34,
           "first": 1789224883,
           "last": 1796062909,
-          "playlists": {
-            "1default": 34
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Jesus Christ Taxi Driver",
-      "album": "Lick My Soul",
-      "count": 106,
-      "first": 1788919863,
-      "last": 1796008742,
-      "songs": [
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "STUPIDMOTHERFUCKER",
-          "album": "Lick My Soul",
-          "count": 36,
-          "first": 1788989164,
-          "last": 1795549173,
-          "playlists": {
-            "1default": 36
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Pawn Shop Prada",
-          "album": "Lick My Soul",
-          "count": 36,
-          "first": 1788919863,
-          "last": 1795271706,
-          "playlists": {
-            "1default": 36
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Diabolical Catholic",
-          "album": "Lick My Soul",
-          "count": 34,
-          "first": 1789139069,
-          "last": 1796008742,
           "playlists": {
             "1default": 34
           }
@@ -8236,9 +8236,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 13582,
+      "count": 13587,
       "first": 1788901564,
-      "last": 1796086087,
+      "last": 1796087294,
       "songs": [
         {
           "artist": "Tele Novella",
