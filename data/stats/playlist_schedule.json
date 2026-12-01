@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T14:42:41.970825+00:00",
+  "updatedAt": "2026-12-01T15:57:38.476195+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1029,
+    "sessionCount": 1030,
     "firstObserved": 1788901564,
-    "lastObserved": 1796131051
+    "lastObserved": 1796138015
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 381,
-      "playCount": 13654,
+      "sessionCount": 382,
+      "playCount": 13667,
       "firstObserved": 1788901564,
-      "lastObserved": 1796121708,
-      "typicalStartMinute": 388,
+      "lastObserved": 1796138015,
+      "typicalStartMinute": 390,
       "typicalDurationMinutes": 49,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -55,8 +55,8 @@
           0.0,
           0.0,
           0.0,
-          635.0,
-          660.0,
+          681.4,
+          662.9,
           660.0,
           660.0,
           660.0,
@@ -335,11 +335,11 @@
           0.0,
           0.0,
           0.0,
-          140.0,
-          165.0,
-          165.0,
-          165.0,
-          165.0,
+          141.4,
+          180.0,
+          180.0,
+          180.0,
+          167.9,
           165.0,
           165.0,
           165.0,
@@ -927,7 +927,7 @@
           0,
           0,
           0,
-          11,
+          12,
           0,
           0,
           0,
@@ -1085,9 +1085,9 @@
         },
         {
           "weekday": 1,
-          "sessions": 47,
-          "typicalStartMinute": 51,
-          "typicalDurationMinutes": 56,
+          "sessions": 48,
+          "typicalStartMinute": 101,
+          "typicalDurationMinutes": 52,
           "confidence": "Low"
         },
         {
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796138015,
+          "end": 1796140975,
+          "durationMinutes": 49,
+          "playCount": 13
+        },
         {
           "start": 1796121708,
           "end": 1796123596,
@@ -1240,12 +1246,6 @@
           "end": 1795555167,
           "durationMinutes": 377,
           "playCount": 101
-        },
-        {
-          "start": 1795516434,
-          "end": 1795518205,
-          "durationMinutes": 30,
-          "playCount": 9
         }
       ]
     },
@@ -3695,7 +3695,7 @@
     {
       "playlist": "carhartts",
       "sessionCount": 48,
-      "playCount": 1393,
+      "playCount": 1394,
       "firstObserved": 1788955289,
       "lastObserved": 1796131051,
       "typicalStartMinute": 364,
@@ -3736,8 +3736,8 @@
           0.0,
           0.0,
           680.7,
-          704.8,
-          24.3,
+          720.0,
+          37.9,
           0.0,
           0.0,
           0.0,
@@ -4015,9 +4015,9 @@
           180.0,
           180.0,
           180.0,
-          179.8,
-          165.0,
-          24.3,
+          180.0,
+          180.0,
+          37.9,
           0.0,
           0.0,
           0.0,
@@ -4790,9 +4790,9 @@
       "recentSessions": [
         {
           "start": 1796131051,
-          "end": 1796136290,
-          "durationMinutes": 87,
-          "playCount": 21
+          "end": 1796138015,
+          "durationMinutes": 116,
+          "playCount": 22
         },
         {
           "start": 1796044167,
