@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T15:47:07.320949+00:00",
+  "updatedAt": "2026-12-02T17:12:11.084082+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1043,
+    "sessionCount": 1044,
     "firstObserved": 1788901564,
-    "lastObserved": 1796226091
+    "lastObserved": 1796229633
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 387,
-      "playCount": 13873,
+      "sessionCount": 388,
+      "playCount": 13881,
       "firstObserved": 1788901564,
-      "lastObserved": 1796224185,
-      "typicalStartMinute": 381,
+      "lastObserved": 1796229633,
+      "typicalStartMinute": 384,
       "typicalDurationMinutes": 48,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -82,8 +82,8 @@
           0.0,
           0.0,
           522.0,
-          517.0,
-          712.8,
+          536.5,
+          728.0,
           560.6,
           0.0,
           136.8,
@@ -439,10 +439,10 @@
           75.0,
           85.9,
           105.2,
-          160.9,
-          165.0,
-          172.8,
+          165.4,
           180.0,
+          187.8,
+          180.2,
           180.0,
           180.0,
           180.0,
@@ -954,7 +954,7 @@
           0,
           0,
           13,
-          6,
+          7,
           1,
           0,
           0,
@@ -1092,8 +1092,8 @@
         },
         {
           "weekday": 2,
-          "sessions": 81,
-          "typicalStartMinute": 99,
+          "sessions": 82,
+          "typicalStartMinute": 219,
           "typicalDurationMinutes": 32,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796229633,
+          "end": 1796231714,
+          "durationMinutes": 35,
+          "playCount": 8
+        },
         {
           "start": 1796224185,
           "end": 1796226091,
@@ -1240,12 +1246,6 @@
           "end": 1795647286,
           "durationMinutes": 123,
           "playCount": 36
-        },
-        {
-          "start": 1795626435,
-          "end": 1795632648,
-          "durationMinutes": 104,
-          "playCount": 26
         }
       ]
     },
@@ -39909,11 +39909,11 @@
     {
       "playlist": "EGG v CHAIN by ione",
       "sessionCount": 8,
-      "playCount": 162,
+      "playCount": 168,
       "firstObserved": 1791383435,
       "lastObserved": 1796226091,
       "typicalStartMinute": 513,
-      "typicalDurationMinutes": 52,
+      "typicalDurationMinutes": 59,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -39977,8 +39977,8 @@
           0.0,
           0.0,
           0.0,
-          202.8,
-          164.9,
+          214.9,
+          204.8,
           0.0,
           0.0,
           0.0,
@@ -40332,10 +40332,10 @@
           0.0,
           0.0,
           95.0,
-          107.9,
-          94.0,
-          66.8,
-          4.1,
+          120.0,
+          109.0,
+          81.8,
+          13.9,
           0.0,
           0.0,
           0.0,
@@ -40976,16 +40976,16 @@
           "weekday": 2,
           "sessions": 8,
           "typicalStartMinute": 513,
-          "typicalDurationMinutes": 52,
+          "typicalDurationMinutes": 59,
           "confidence": "High"
         }
       ],
       "recentSessions": [
         {
           "start": 1796226091,
-          "end": 1796226472,
-          "durationMinutes": 6,
-          "playCount": 2
+          "end": 1796229592,
+          "durationMinutes": 58,
+          "playCount": 8
         },
         {
           "start": 1795620962,
