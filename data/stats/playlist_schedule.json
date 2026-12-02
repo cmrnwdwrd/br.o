@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T20:22:07.553938+00:00",
+  "updatedAt": "2026-12-02T22:22:09.715236+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1045,
+    "sessionCount": 1046,
     "firstObserved": 1788901564,
-    "lastObserved": 1796237826
+    "lastObserved": 1796247517
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 388,
-      "playCount": 13907,
+      "sessionCount": 389,
+      "playCount": 13922,
       "firstObserved": 1788901564,
-      "lastObserved": 1796229633,
-      "typicalStartMinute": 384,
+      "lastObserved": 1796247517,
+      "typicalStartMinute": 388,
       "typicalDurationMinutes": 48,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -87,8 +87,8 @@
           617.7,
           0.0,
           136.8,
-          699.7,
-          714.8,
+          721.1,
+          738.4,
           77.1,
           173.7,
           0.0,
@@ -459,10 +459,10 @@
           136.8,
           165.0,
           174.7,
-          180.0,
-          180.0,
-          180.0,
-          180.0,
+          186.4,
+          195.0,
+          195.0,
+          188.7,
           180.0,
           174.8,
           50.2,
@@ -959,7 +959,7 @@
           0,
           0,
           11,
-          1,
+          2,
           0,
           2,
           12,
@@ -1092,8 +1092,8 @@
         },
         {
           "weekday": 2,
-          "sessions": 82,
-          "typicalStartMinute": 219,
+          "sessions": 83,
+          "typicalStartMinute": 294,
           "typicalDurationMinutes": 32,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796247517,
+          "end": 1796250219,
+          "durationMinutes": 45,
+          "playCount": 15
+        },
         {
           "start": 1796229633,
           "end": 1796237825,
@@ -1240,12 +1246,6 @@
           "end": 1795654028,
           "durationMinutes": 8,
           "playCount": 2
-        },
-        {
-          "start": 1795639898,
-          "end": 1795647286,
-          "durationMinutes": 123,
-          "playCount": 36
         }
       ]
     },
