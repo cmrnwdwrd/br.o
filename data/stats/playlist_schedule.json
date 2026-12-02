@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T15:17:11.507176+00:00",
+  "updatedAt": "2026-12-02T15:47:07.320949+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1042,
+    "sessionCount": 1043,
     "firstObserved": 1788901564,
-    "lastObserved": 1796224185
+    "lastObserved": 1796226091
   },
   "playlists": [
     {
       "playlist": "1default",
       "sessionCount": 387,
-      "playCount": 13866,
+      "playCount": 13873,
       "firstObserved": 1788901564,
       "lastObserved": 1796224185,
       "typicalStartMinute": 381,
@@ -81,7 +81,7 @@
           0.0,
           0.0,
           0.0,
-          498.1,
+          522.0,
           517.0,
           712.8,
           560.6,
@@ -434,8 +434,8 @@
           0.0,
           0.0,
           152.0,
-          182.6,
-          88.5,
+          195.0,
+          100.0,
           75.0,
           85.9,
           105.2,
@@ -1129,9 +1129,9 @@
       "recentSessions": [
         {
           "start": 1796224185,
-          "end": 1796224658,
-          "durationMinutes": 8,
-          "playCount": 2
+          "end": 1796226091,
+          "durationMinutes": 32,
+          "playCount": 9
         },
         {
           "start": 1796208095,
@@ -39908,12 +39908,12 @@
     },
     {
       "playlist": "EGG v CHAIN by ione",
-      "sessionCount": 7,
-      "playCount": 160,
+      "sessionCount": 8,
+      "playCount": 162,
       "firstObserved": 1791383435,
-      "lastObserved": 1795620962,
-      "typicalStartMinute": 511,
-      "typicalDurationMinutes": 59,
+      "lastObserved": 1796226091,
+      "typicalStartMinute": 513,
+      "typicalDurationMinutes": 52,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -39977,7 +39977,7 @@
           0.0,
           0.0,
           0.0,
-          196.5,
+          202.8,
           164.9,
           0.0,
           0.0,
@@ -40331,8 +40331,8 @@
           0.0,
           0.0,
           0.0,
-          91.5,
-          105.0,
+          95.0,
+          107.9,
           94.0,
           66.8,
           4.1,
@@ -40849,7 +40849,7 @@
           0,
           0,
           0,
-          7,
+          8,
           0,
           0,
           0,
@@ -40974,13 +40974,19 @@
       "likelyWindows": [
         {
           "weekday": 2,
-          "sessions": 7,
-          "typicalStartMinute": 511,
-          "typicalDurationMinutes": 59,
+          "sessions": 8,
+          "typicalStartMinute": 513,
+          "typicalDurationMinutes": 52,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796226091,
+          "end": 1796226472,
+          "durationMinutes": 6,
+          "playCount": 2
+        },
         {
           "start": 1795620962,
           "end": 1795623723,
