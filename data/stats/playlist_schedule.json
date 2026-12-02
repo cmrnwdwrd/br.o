@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T00:32:34.117556+00:00",
+  "updatedAt": "2026-12-02T01:27:37.647161+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1031,
+    "sessionCount": 1032,
     "firstObserved": 1788901564,
-    "lastObserved": 1796166729
+    "lastObserved": 1796172077
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 382,
-      "playCount": 13784,
+      "sessionCount": 383,
+      "playCount": 13797,
       "firstObserved": 1788901564,
-      "lastObserved": 1796138015,
-      "typicalStartMinute": 390,
-      "typicalDurationMinutes": 51,
+      "lastObserved": 1796172077,
+      "typicalStartMinute": 391,
+      "typicalDurationMinutes": 49,
       "confidence": "Low",
       "heatmapMinutes": [
         [
@@ -64,8 +64,8 @@
           679.5,
           733.9,
           129.4,
-          373.2,
-          720.0,
+          391.9,
+          749.4,
           720.0,
           703.0,
           667.9,
@@ -373,10 +373,10 @@
           38.1,
           23.2,
           16.0,
-          154.0,
-          180.0,
-          180.0,
-          180.0,
+          157.7,
+          195.0,
+          195.0,
+          194.4,
           180.0,
           180.0,
           180.0,
@@ -936,7 +936,7 @@
           0,
           2,
           4,
-          11,
+          12,
           0,
           0,
           0,
@@ -1085,9 +1085,9 @@
         },
         {
           "weekday": 1,
-          "sessions": 48,
-          "typicalStartMinute": 101,
-          "typicalDurationMinutes": 182,
+          "sessions": 49,
+          "typicalStartMinute": 50,
+          "typicalDurationMinutes": 56,
           "confidence": "Low"
         },
         {
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796172077,
+          "end": 1796174964,
+          "durationMinutes": 48,
+          "playCount": 13
+        },
         {
           "start": 1796138015,
           "end": 1796166729,
@@ -1240,19 +1246,13 @@
           "end": 1795561440,
           "durationMinutes": 24,
           "playCount": 6
-        },
-        {
-          "start": 1795532542,
-          "end": 1795555167,
-          "durationMinutes": 377,
-          "playCount": 101
         }
       ]
     },
     {
       "playlist": "anti-capitalist weekday afternoon #1",
       "sessionCount": 55,
-      "playCount": 1032,
+      "playCount": 1033,
       "firstObserved": 1788991800,
       "lastObserved": 1796166729,
       "typicalStartMinute": 973,
@@ -1303,7 +1303,7 @@
           0.0,
           0.0,
           636.4,
-          375.0,
+          380.2,
           0.0,
           0.0,
           0.0,
@@ -1612,7 +1612,7 @@
           152.7,
           170.8,
           176.9,
-          27.3,
+          32.4,
           0.0,
           0.0,
           0.0,
@@ -2326,7 +2326,7 @@
           "weekday": 1,
           "sessions": 16,
           "typicalStartMinute": 977,
-          "typicalDurationMinutes": 85,
+          "typicalDurationMinutes": 86,
           "confidence": "High"
         },
         {
@@ -2347,9 +2347,9 @@
       "recentSessions": [
         {
           "start": 1796166729,
-          "end": 1796171769,
-          "durationMinutes": 84,
-          "playCount": 22
+          "end": 1796172077,
+          "durationMinutes": 89,
+          "playCount": 23
         },
         {
           "start": 1796080249,
