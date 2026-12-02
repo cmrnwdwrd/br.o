@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:47:04.890689+00:00",
+  "updatedAt": "2026-12-02T19:02:14.853326+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1044,
+    "sessionCount": 1045,
     "firstObserved": 1788901564,
-    "lastObserved": 1796229633
+    "lastObserved": 1796237826
   },
   "playlists": [
     {
       "playlist": "1default",
       "sessionCount": 388,
-      "playCount": 13905,
+      "playCount": 13907,
       "firstObserved": 1788901564,
       "lastObserved": 1796229633,
       "typicalStartMinute": 384,
@@ -84,7 +84,7 @@
           522.0,
           536.5,
           772.8,
-          609.5,
+          617.7,
           0.0,
           136.8,
           699.7,
@@ -448,7 +448,7 @@
           195.0,
           195.0,
           188.9,
-          30.6,
+          38.8,
           0.0,
           0.0,
           0.0,
@@ -1129,9 +1129,9 @@
       "recentSessions": [
         {
           "start": 1796229633,
-          "end": 1796237334,
-          "durationMinutes": 128,
-          "playCount": 32
+          "end": 1796237825,
+          "durationMinutes": 137,
+          "playCount": 34
         },
         {
           "start": 1796224185,
@@ -20452,10 +20452,10 @@
     },
     {
       "playlist": "country music was never for republicans",
-      "sessionCount": 13,
-      "playCount": 380,
+      "sessionCount": 14,
+      "playCount": 382,
       "firstObserved": 1788976050,
-      "lastObserved": 1795637753,
+      "lastObserved": 1796237826,
       "typicalStartMinute": 714,
       "typicalDurationMinutes": 120,
       "confidence": "High",
@@ -20524,8 +20524,8 @@
           0.0,
           0.0,
           0.0,
-          147.9,
-          679.6,
+          150.8,
+          682.1,
           544.2,
           0.0,
           0.0,
@@ -20888,8 +20888,8 @@
           0.0,
           0.0,
           0.0,
-          147.9,
-          180.0,
+          150.8,
+          182.5,
           169.6,
           165.0,
           165.0,
@@ -21396,7 +21396,7 @@
           0,
           0,
           0,
-          12,
+          13,
           0,
           1,
           0,
@@ -21518,13 +21518,19 @@
       "likelyWindows": [
         {
           "weekday": 2,
-          "sessions": 13,
+          "sessions": 14,
           "typicalStartMinute": 714,
           "typicalDurationMinutes": 120,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796237826,
+          "end": 1796238150,
+          "durationMinutes": 5,
+          "playCount": 2
+        },
         {
           "start": 1795637753,
           "end": 1795639898,
