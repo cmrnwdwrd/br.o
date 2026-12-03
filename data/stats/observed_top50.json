@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-03T21:27:06.388657+00:00",
+  "updatedAt": "2026-12-03T22:17:06.978795+00:00",
   "summary": {
-    "totalPlays": 30422,
+    "totalPlays": 30435,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1796333208
+    "lastObserved": 1796336077
   },
   "topSongs": [
     {
@@ -37,6 +37,19 @@
       }
     },
     {
+      "artist": "George Harrison",
+      "title": "I Dig Love (2020 Mix)",
+      "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
+      "count": 61,
+      "first": 1789034170,
+      "last": 1796332911,
+      "playlists": {
+        "1default": 42,
+        "anti-capitalist weekday afternoon #1": 16,
+        "jack johnson hackiesack friday afternoon": 3
+      }
+    },
+    {
       "artist": "Lush",
       "title": "Ladykillers",
       "album": "Lovelife",
@@ -58,19 +71,6 @@
       "playlists": {
         "1default": 44,
         "anti-capitalist weekday afternoon #1": 17
-      }
-    },
-    {
-      "artist": "George Harrison",
-      "title": "I Dig Love (2020 Mix)",
-      "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
-      "count": 60,
-      "first": 1789034170,
-      "last": 1796257932,
-      "playlists": {
-        "1default": 41,
-        "anti-capitalist weekday afternoon #1": 16,
-        "jack johnson hackiesack friday afternoon": 3
       }
     },
     {
@@ -350,6 +350,17 @@
       }
     },
     {
+      "artist": "The Salesmen",
+      "title": "Commodify",
+      "album": "Commodify",
+      "count": 40,
+      "first": 1788917230,
+      "last": 1796335872,
+      "playlists": {
+        "1default": 40
+      }
+    },
+    {
       "artist": "Teyana Taylor",
       "title": "Gonna Love Me",
       "album": "K.T.S.E.",
@@ -358,6 +369,28 @@
       "last": 1796310769,
       "playlists": {
         "1default": 40
+      }
+    },
+    {
+      "artist": "Black Sheep",
+      "title": "The Choice Is Yours (Revisited)",
+      "album": "A Wolf In Sheep's Clothing",
+      "count": 39,
+      "first": 1789062768,
+      "last": 1796335221,
+      "playlists": {
+        "1default": 39
+      }
+    },
+    {
+      "artist": "John Grant",
+      "title": "It Doesn't Matter to Him",
+      "album": "Pale Green Ghosts",
+      "count": 39,
+      "first": 1788964915,
+      "last": 1796334664,
+      "playlists": {
+        "1default": 39
       }
     },
     {
@@ -557,39 +590,6 @@
       "playlists": {
         "1default": 36,
         "jack johnson hackiesack friday afternoon": 3
-      }
-    },
-    {
-      "artist": "Lucius",
-      "title": "Old Tape (feat. Adam Granduciel) - Single Edit",
-      "album": "Old Tape (feat. Adam Granduciel)",
-      "count": 39,
-      "first": 1788912648,
-      "last": 1796093049,
-      "playlists": {
-        "1default": 39
-      }
-    },
-    {
-      "artist": "The Salesmen",
-      "title": "Commodify",
-      "album": "Commodify",
-      "count": 39,
-      "first": 1788917230,
-      "last": 1796089582,
-      "playlists": {
-        "1default": 39
-      }
-    },
-    {
-      "artist": "Fatboy Slim",
-      "title": "Weapon of Choice",
-      "album": "The Greatest Hits: Why Try Harder",
-      "count": 38,
-      "first": 1788984231,
-      "last": 1796332691,
-      "playlists": {
-        "1default": 38
       }
     }
   ],
@@ -3312,6 +3312,47 @@
       ]
     },
     {
+      "artist": "The Salesmen",
+      "count": 113,
+      "first": 1788917230,
+      "last": 1796335872,
+      "songs": [
+        {
+          "artist": "The Salesmen",
+          "title": "Commodify",
+          "album": "Commodify",
+          "count": 40,
+          "first": 1788917230,
+          "last": 1796335872,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Tell Me That You Like It",
+          "album": "Tell Me That You Like It",
+          "count": 37,
+          "first": 1789050580,
+          "last": 1796190387,
+          "playlists": {
+            "1default": 37
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Little Plans",
+          "album": "WAR IN COLORADO!",
+          "count": 36,
+          "first": 1788970790,
+          "last": 1796319594,
+          "playlists": {
+            "1default": 36
+          }
+        }
+      ]
+    },
+    {
       "artist": "Your Smith",
       "count": 112,
       "first": 1788947368,
@@ -3348,47 +3389,6 @@
           "last": 1796333208,
           "playlists": {
             "1default": 35
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Salesmen",
-      "count": 112,
-      "first": 1788917230,
-      "last": 1796319594,
-      "songs": [
-        {
-          "artist": "The Salesmen",
-          "title": "Commodify",
-          "album": "Commodify",
-          "count": 39,
-          "first": 1788917230,
-          "last": 1796089582,
-          "playlists": {
-            "1default": 39
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Tell Me That You Like It",
-          "album": "Tell Me That You Like It",
-          "count": 37,
-          "first": 1789050580,
-          "last": 1796190387,
-          "playlists": {
-            "1default": 37
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Little Plans",
-          "album": "WAR IN COLORADO!",
-          "count": 36,
-          "first": 1788970790,
-          "last": 1796319594,
-          "playlists": {
-            "1default": 36
           }
         }
       ]
@@ -8072,6 +8072,28 @@
       ]
     },
     {
+      "artist": "George Harrison",
+      "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
+      "count": 61,
+      "first": 1789034170,
+      "last": 1796332911,
+      "songs": [
+        {
+          "artist": "George Harrison",
+          "title": "I Dig Love (2020 Mix)",
+          "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
+          "count": 61,
+          "first": 1789034170,
+          "last": 1796332911,
+          "playlists": {
+            "1default": 42,
+            "anti-capitalist weekday afternoon #1": 16,
+            "jack johnson hackiesack friday afternoon": 3
+          }
+        }
+      ]
+    },
+    {
       "artist": "Lush",
       "album": "Lovelife",
       "count": 61,
@@ -8154,36 +8176,14 @@
           }
         }
       ]
-    },
-    {
-      "artist": "George Harrison",
-      "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
-      "count": 60,
-      "first": 1789034170,
-      "last": 1796257932,
-      "songs": [
-        {
-          "artist": "George Harrison",
-          "title": "I Dig Love (2020 Mix)",
-          "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
-          "count": 60,
-          "first": 1789034170,
-          "last": 1796257932,
-          "playlists": {
-            "1default": 41,
-            "anti-capitalist weekday afternoon #1": 16,
-            "jack johnson hackiesack friday afternoon": 3
-          }
-        }
-      ]
     }
   ],
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 14031,
+      "count": 14044,
       "first": 1788901564,
-      "last": 1796333208,
+      "last": 1796336077,
       "songs": [
         {
           "artist": "Tele Novella",
