@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T05:57:12.474535+00:00",
+  "updatedAt": "2026-12-03T06:22:07.869377+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1051,
+    "sessionCount": 1052,
     "firstObserved": 1788901564,
-    "lastObserved": 1796273878
+    "lastObserved": 1796277471
   },
   "playlists": [
     {
@@ -6130,11 +6130,11 @@
     },
     {
       "playlist": "more home alone",
-      "sessionCount": 36,
-      "playCount": 474,
+      "sessionCount": 37,
+      "playCount": 483,
       "firstObserved": 1788929259,
-      "lastObserved": 1796191177,
-      "typicalStartMinute": 1368,
+      "lastObserved": 1796277471,
+      "typicalStartMinute": 1369,
       "typicalDurationMinutes": 42,
       "confidence": "High",
       "heatmapMinutes": [
@@ -6213,8 +6213,8 @@
           0.0,
           0.0,
           0.0,
-          140.1,
-          344.3
+          142.3,
+          367.3
         ],
         [
           0.0,
@@ -6610,9 +6610,9 @@
           0.0,
           0.0,
           0.0,
-          140.1,
-          165.0,
-          160.2,
+          142.3,
+          180.0,
+          168.3,
           19.0,
           0.0
         ],
@@ -7085,7 +7085,7 @@
           0,
           0,
           0,
-          11,
+          12,
           0
         ],
         [
@@ -7210,13 +7210,19 @@
         },
         {
           "weekday": 2,
-          "sessions": 11,
-          "typicalStartMinute": 1367,
+          "sessions": 12,
+          "typicalStartMinute": 1368,
           "typicalDurationMinutes": 45,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796277471,
+          "end": 1796278981,
+          "durationMinutes": 25,
+          "playCount": 9
+        },
         {
           "start": 1796191177,
           "end": 1796192439,
@@ -7329,12 +7335,6 @@
           "start": 1792471669,
           "end": 1792474347,
           "durationMinutes": 45,
-          "playCount": 16
-        },
-        {
-          "start": 1792039769,
-          "end": 1792042263,
-          "durationMinutes": 42,
           "playCount": 16
         }
       ]
