@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-03T10:46:59.089232+00:00",
+  "updatedAt": "2026-12-03T11:12:11.116510+00:00",
   "summary": {
-    "totalPlays": 30259,
+    "totalPlays": 30265,
     "unknownPlays": 1146,
     "uniqueTracks": 2753,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2231,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1796294811
+    "lastObserved": 1796296125
   },
   "topSongs": [
     {
@@ -516,6 +516,28 @@
       }
     },
     {
+      "artist": "St. Paul & The Broken Bones",
+      "title": "Apollo",
+      "album": "Young Sick Camellia",
+      "count": 38,
+      "first": 1788972025,
+      "last": 1796295683,
+      "playlists": {
+        "1default": 38
+      }
+    },
+    {
+      "artist": "The Love Language",
+      "title": "Heart to Tell",
+      "album": "Libraries",
+      "count": 38,
+      "first": 1789064367,
+      "last": 1796295536,
+      "playlists": {
+        "1default": 38
+      }
+    },
+    {
       "artist": "Lil Darkie",
       "title": "rap music",
       "album": "THIS DOES NOT EXIST",
@@ -566,28 +588,6 @@
       "count": 38,
       "first": 1789166634,
       "last": 1796274759,
-      "playlists": {
-        "1default": 38
-      }
-    },
-    {
-      "artist": "Sugarloaf",
-      "title": "West Of Tomorrow",
-      "album": "Sugarloaf",
-      "count": 38,
-      "first": 1788968800,
-      "last": 1796274431,
-      "playlists": {
-        "1default": 38
-      }
-    },
-    {
-      "artist": "Keanu Bicol",
-      "title": "her smile",
-      "album": "butterfly / her smile",
-      "count": 38,
-      "first": 1788911837,
-      "last": 1796252228,
       "playlists": {
         "1default": 38
       }
@@ -3172,6 +3172,69 @@
       ]
     },
     {
+      "artist": "Radiohead",
+      "count": 114,
+      "first": 1788973066,
+      "last": 1796296125,
+      "songs": [
+        {
+          "artist": "Radiohead",
+          "title": "Follow Me Around",
+          "album": "Follow Me Around",
+          "count": 37,
+          "first": 1788973066,
+          "last": 1796296125,
+          "playlists": {
+            "1default": 37
+          }
+        },
+        {
+          "artist": "Radiohead",
+          "title": "Just",
+          "album": "The Bends",
+          "count": 37,
+          "first": 1788984450,
+          "last": 1796157123,
+          "playlists": {
+            "1default": 37
+          }
+        },
+        {
+          "artist": "Radiohead",
+          "title": "If You Say the Word",
+          "album": "If You Say the Word",
+          "count": 37,
+          "first": 1789033884,
+          "last": 1796078359,
+          "playlists": {
+            "1default": 37
+          }
+        },
+        {
+          "artist": "Radiohead",
+          "title": "Creep",
+          "album": "Pablo Honey",
+          "count": 2,
+          "first": 1793507793,
+          "last": 1795326238,
+          "playlists": {
+            "sad girl no friends saturday": 2
+          }
+        },
+        {
+          "artist": "Radiohead",
+          "title": "Karma Police",
+          "album": "OK Computer",
+          "count": 1,
+          "first": 1792902695,
+          "last": 1792902695,
+          "playlists": {
+            "sad girl no friends saturday": 1
+          }
+        }
+      ]
+    },
+    {
       "artist": "Tennis",
       "count": 114,
       "first": 1788989320,
@@ -3242,69 +3305,6 @@
           "last": 1794095892,
           "playlists": {
             "landlockd surfrock": 7
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Radiohead",
-      "count": 113,
-      "first": 1788973066,
-      "last": 1796157123,
-      "songs": [
-        {
-          "artist": "Radiohead",
-          "title": "Just",
-          "album": "The Bends",
-          "count": 37,
-          "first": 1788984450,
-          "last": 1796157123,
-          "playlists": {
-            "1default": 37
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "If You Say the Word",
-          "album": "If You Say the Word",
-          "count": 37,
-          "first": 1789033884,
-          "last": 1796078359,
-          "playlists": {
-            "1default": 37
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "Follow Me Around",
-          "album": "Follow Me Around",
-          "count": 36,
-          "first": 1788973066,
-          "last": 1795989260,
-          "playlists": {
-            "1default": 36
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "Creep",
-          "album": "Pablo Honey",
-          "count": 2,
-          "first": 1793507793,
-          "last": 1795326238,
-          "playlists": {
-            "sad girl no friends saturday": 2
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "Karma Police",
-          "album": "OK Computer",
-          "count": 1,
-          "first": 1792902695,
-          "last": 1792902695,
-          "playlists": {
-            "sad girl no friends saturday": 1
           }
         }
       ]
@@ -8179,9 +8179,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 13933,
+      "count": 13939,
       "first": 1788901564,
-      "last": 1796294811,
+      "last": 1796296125,
       "songs": [
         {
           "artist": "Tele Novella",
