@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-03T17:32:14.330938+00:00",
+  "updatedAt": "2026-12-03T17:54:13.668574+00:00",
   "summary": {
-    "totalPlays": 30355,
+    "totalPlays": 30361,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1796319094
+    "lastObserved": 1796320323
   },
   "topSongs": [
     {
@@ -361,6 +361,17 @@
       }
     },
     {
+      "artist": "Zolof the Rock & Roll Destroyer",
+      "title": "Plays Pretty for Baby",
+      "album": "Zolof the Rock & Roll Destroyer",
+      "count": 39,
+      "first": 1788987745,
+      "last": 1796319273,
+      "playlists": {
+        "1default": 39
+      }
+    },
+    {
       "artist": "Sexy Coyote",
       "title": "Run, Rabbit, Run",
       "album": "Dead",
@@ -577,17 +588,6 @@
       "count": 38,
       "first": 1788913884,
       "last": 1796311379,
-      "playlists": {
-        "1default": 38
-      }
-    },
-    {
-      "artist": "PUP",
-      "title": "Kids",
-      "album": "Morbid Stuff",
-      "count": 38,
-      "first": 1788913008,
-      "last": 1796311169,
       "playlists": {
         "1default": 38
       }
@@ -2200,9 +2200,9 @@
     },
     {
       "artist": "The Czars",
-      "count": 212,
+      "count": 213,
       "first": 1788963949,
-      "last": 1796276841,
+      "last": 1796319816,
       "songs": [
         {
           "artist": "The Czars",
@@ -2239,6 +2239,17 @@
         },
         {
           "artist": "The Czars",
+          "title": "Angel Eyes",
+          "album": "Best Of",
+          "count": 35,
+          "first": 1789218669,
+          "last": 1796319816,
+          "playlists": {
+            "1default": 35
+          }
+        },
+        {
+          "artist": "The Czars",
           "title": "Song to the Siren",
           "album": "Best Of",
           "count": 35,
@@ -2246,17 +2257,6 @@
           "last": 1796094599,
           "playlists": {
             "1default": 35
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Angel Eyes",
-          "album": "Best Of",
-          "count": 34,
-          "first": 1789218669,
-          "last": 1796074038,
-          "playlists": {
-            "1default": 34
           }
         },
         {
@@ -3312,6 +3312,47 @@
       ]
     },
     {
+      "artist": "The Salesmen",
+      "count": 112,
+      "first": 1788917230,
+      "last": 1796319594,
+      "songs": [
+        {
+          "artist": "The Salesmen",
+          "title": "Commodify",
+          "album": "Commodify",
+          "count": 39,
+          "first": 1788917230,
+          "last": 1796089582,
+          "playlists": {
+            "1default": 39
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Tell Me That You Like It",
+          "album": "Tell Me That You Like It",
+          "count": 37,
+          "first": 1789050580,
+          "last": 1796190387,
+          "playlists": {
+            "1default": 37
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Little Plans",
+          "album": "WAR IN COLORADO!",
+          "count": 36,
+          "first": 1788970790,
+          "last": 1796319594,
+          "playlists": {
+            "1default": 36
+          }
+        }
+      ]
+    },
+    {
       "artist": "Your Smith",
       "count": 111,
       "first": 1788947368,
@@ -3387,47 +3428,6 @@
           "count": 35,
           "first": 1789139069,
           "last": 1796087099,
-          "playlists": {
-            "1default": 35
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Salesmen",
-      "count": 111,
-      "first": 1788917230,
-      "last": 1796190387,
-      "songs": [
-        {
-          "artist": "The Salesmen",
-          "title": "Commodify",
-          "album": "Commodify",
-          "count": 39,
-          "first": 1788917230,
-          "last": 1796089582,
-          "playlists": {
-            "1default": 39
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Tell Me That You Like It",
-          "album": "Tell Me That You Like It",
-          "count": 37,
-          "first": 1789050580,
-          "last": 1796190387,
-          "playlists": {
-            "1default": 37
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Little Plans",
-          "album": "WAR IN COLORADO!",
-          "count": 35,
-          "first": 1788970790,
-          "last": 1795496671,
           "playlists": {
             "1default": 35
           }
@@ -5556,9 +5556,9 @@
     {
       "artist": "The Czars",
       "album": "Best Of",
-      "count": 212,
+      "count": 213,
       "first": 1788963949,
-      "last": 1796276841,
+      "last": 1796319816,
       "songs": [
         {
           "artist": "The Czars",
@@ -5595,6 +5595,17 @@
         },
         {
           "artist": "The Czars",
+          "title": "Angel Eyes",
+          "album": "Best Of",
+          "count": 35,
+          "first": 1789218669,
+          "last": 1796319816,
+          "playlists": {
+            "1default": 35
+          }
+        },
+        {
+          "artist": "The Czars",
           "title": "Song to the Siren",
           "album": "Best Of",
           "count": 35,
@@ -5602,17 +5613,6 @@
           "last": 1796094599,
           "playlists": {
             "1default": 35
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Angel Eyes",
-          "album": "Best Of",
-          "count": 34,
-          "first": 1789218669,
-          "last": 1796074038,
-          "playlists": {
-            "1default": 34
           }
         },
         {
@@ -8181,9 +8181,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 13964,
+      "count": 13970,
       "first": 1788901564,
-      "last": 1796319094,
+      "last": 1796320323,
       "songs": [
         {
           "artist": "Tele Novella",
