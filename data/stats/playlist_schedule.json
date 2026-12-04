@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T16:07:26.329634+00:00",
+  "updatedAt": "2026-12-04T16:17:22.770315+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1071,
+    "sessionCount": 1072,
     "firstObserved": 1788901564,
-    "lastObserved": 1796393550
+    "lastObserved": 1796400534
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 399,
-      "playCount": 14148,
+      "sessionCount": 400,
+      "playCount": 14151,
       "firstObserved": 1788901564,
-      "lastObserved": 1796390221,
-      "typicalStartMinute": 378,
+      "lastObserved": 1796400534,
+      "typicalStartMinute": 381,
       "typicalDurationMinutes": 48,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -134,7 +134,7 @@
           558.1,
           28.8,
           0.0,
-          633.1,
+          644.8,
           660.0,
           197.1,
           2.3,
@@ -633,8 +633,8 @@
           0.0,
           0.0,
           0.0,
-          138.1,
-          165.0,
+          144.2,
+          170.7,
           165.0,
           165.0,
           165.0,
@@ -1006,7 +1006,7 @@
           12,
           0,
           0,
-          11,
+          12,
           0,
           0,
           1,
@@ -1106,8 +1106,8 @@
         },
         {
           "weekday": 4,
-          "sessions": 61,
-          "typicalStartMinute": 327,
+          "sessions": 62,
+          "typicalStartMinute": 336,
           "typicalDurationMinutes": 47,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796400534,
+          "end": 1796401239,
+          "durationMinutes": 12,
+          "playCount": 3
+        },
         {
           "start": 1796390221,
           "end": 1796393550,
@@ -1240,12 +1246,6 @@
           "end": 1796123596,
           "durationMinutes": 31,
           "playCount": 8
-        },
-        {
-          "start": 1796103603,
-          "end": 1796104652,
-          "durationMinutes": 17,
-          "playCount": 4
         }
       ]
     },
@@ -23943,7 +23943,7 @@
     {
       "playlist": "hyperpop friday morning",
       "sessionCount": 12,
-      "playCount": 486,
+      "playCount": 487,
       "firstObserved": 1789131775,
       "lastObserved": 1796393550,
       "typicalStartMinute": 424,
@@ -25019,7 +25019,7 @@
           "start": 1796393550,
           "end": 1796400533,
           "durationMinutes": 116,
-          "playCount": 38
+          "playCount": 39
         },
         {
           "start": 1795184270,
