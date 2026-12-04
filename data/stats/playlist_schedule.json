@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T03:17:00.409881+00:00",
+  "updatedAt": "2026-12-04T03:57:07.580849+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1062,
+    "sessionCount": 1063,
     "firstObserved": 1788901564,
-    "lastObserved": 1796351690
+    "lastObserved": 1796356627
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 395,
-      "playCount": 14104,
+      "sessionCount": 396,
+      "playCount": 14105,
       "firstObserved": 1788901564,
-      "lastObserved": 1796346144,
-      "typicalStartMinute": 388,
-      "typicalDurationMinutes": 49,
+      "lastObserved": 1796356627,
+      "typicalStartMinute": 385,
+      "typicalDurationMinutes": 48,
       "confidence": "Low",
       "heatmapMinutes": [
         [
@@ -119,8 +119,8 @@
           323.2,
           717.6,
           298.2,
-          141.7,
-          349.2,
+          144.5,
+          349.3,
           0.0,
           0.0
         ],
@@ -582,8 +582,8 @@
           0.0,
           0.0,
           0.0,
-          141.7,
-          165.0,
+          144.5,
+          165.1,
           163.7,
           20.5,
           0.0,
@@ -991,7 +991,7 @@
           11,
           1,
           0,
-          11,
+          12,
           0,
           0,
           0
@@ -1099,9 +1099,9 @@
         },
         {
           "weekday": 3,
-          "sessions": 60,
-          "typicalStartMinute": 557,
-          "typicalDurationMinutes": 46,
+          "sessions": 61,
+          "typicalStartMinute": 561,
+          "typicalDurationMinutes": 45,
           "confidence": "Low"
         },
         {
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796356627,
+          "end": 1796356804,
+          "durationMinutes": 3,
+          "playCount": 1
+        },
         {
           "start": 1796346144,
           "end": 1796351658,
@@ -1240,12 +1246,6 @@
           "end": 1796063896,
           "durationMinutes": 72,
           "playCount": 20
-        },
-        {
-          "start": 1796051432,
-          "end": 1796056923,
-          "durationMinutes": 92,
-          "playCount": 26
         }
       ]
     },
@@ -22788,7 +22788,7 @@
     {
       "playlist": "grwm blindspotting",
       "sessionCount": 13,
-      "playCount": 246,
+      "playCount": 258,
       "firstObserved": 1789089933,
       "lastObserved": 1796351690,
       "typicalStartMinute": 1173,
@@ -22894,7 +22894,7 @@
           0.0,
           0.0,
           383.4,
-          526.3,
+          562.4,
           0.0,
           0.0,
           0.0
@@ -23355,9 +23355,9 @@
           160.2,
           171.3,
           180.0,
-          170.3,
-          153.4,
-          22.6,
+          179.9,
+          168.4,
+          34.0,
           0.0,
           0.0,
           0.0,
@@ -23862,9 +23862,9 @@
       "recentSessions": [
         {
           "start": 1796351690,
-          "end": 1796354424,
-          "durationMinutes": 46,
-          "playCount": 10
+          "end": 1796356586,
+          "durationMinutes": 82,
+          "playCount": 22
         },
         {
           "start": 1795143220,
