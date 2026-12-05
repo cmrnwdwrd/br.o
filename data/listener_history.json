@@ -1,6 +1,6 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-05T22:42:24.438417+00:00",
+  "updatedAt": "2026-12-05T23:57:15.573592+00:00",
   "lastSampleSource": "primary",
   "recentSamples": [
     {
@@ -81450,6 +81450,11 @@
     {
       "timestamp": "2026-12-05T22:42:24.438417+00:00",
       "listeners": 2,
+      "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-05T23:57:15.573592+00:00",
+      "listeners": 10,
       "source": "primary"
     }
   ],
@@ -162902,6 +162907,11 @@
       "timestamp": "2026-12-05T22:42:24.438417+00:00",
       "listeners": 2,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-05T23:57:15.573592+00:00",
+      "listeners": 10,
+      "source": "primary"
     }
   ],
   "dailySummaries": [],
@@ -163020,10 +163030,10 @@
     },
     {
       "hour": 16,
-      "sum": 865,
-      "count": 676,
+      "sum": 875,
+      "count": 677,
       "min": 0,
-      "max": 4
+      "max": 10
     },
     {
       "hour": 17,
@@ -163076,13 +163086,13 @@
     }
   ],
   "allTimeMax": {
-    "listeners": 7,
-    "timestamp": "2026-09-14T02:56:08.056729+00:00"
+    "listeners": 10,
+    "timestamp": "2026-12-05T23:57:15.573592+00:00"
   },
   "records": {
     "allTimeMax": {
-      "listeners": 7,
-      "timestamp": "2026-09-14T02:56:08.056729+00:00"
+      "listeners": 10,
+      "timestamp": "2026-12-05T23:57:15.573592+00:00"
     },
     "highestDailyAverage": {
       "date": "2026-09-08",
@@ -163093,12 +163103,12 @@
       "avg": 2.0
     },
     "highestDailyMax": {
-      "date": "2026-09-13",
+      "date": "2026-12-05",
       "min": 1,
-      "max": 7,
-      "sum": 375,
-      "count": 236,
-      "avg": 1.5889830508474576
+      "max": 10,
+      "sum": 51,
+      "count": 30,
+      "avg": 1.7
     },
     "daysRecorded": 89
   }
