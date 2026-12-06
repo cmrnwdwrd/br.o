@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T09:22:21.460669+00:00",
+  "updatedAt": "2026-12-06T10:02:23.363913+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1093,
+    "sessionCount": 1094,
     "firstObserved": 1788901564,
-    "lastObserved": 1796544805
+    "lastObserved": 1796550478
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 404,
-      "playCount": 14294,
+      "sessionCount": 405,
+      "playCount": 14299,
       "firstObserved": 1788901564,
-      "lastObserved": 1796523463,
-      "typicalStartMinute": 384,
-      "typicalDurationMinutes": 51,
+      "lastObserved": 1796550478,
+      "typicalStartMinute": 381,
+      "typicalDurationMinutes": 49,
       "confidence": "Low",
       "heatmapMinutes": [
         [
@@ -179,8 +179,8 @@
         [
           13.9,
           11.8,
-          242.2,
-          625.1,
+          254.2,
+          629.6,
           358.2,
           0.0,
           0.0,
@@ -804,8 +804,8 @@
           0.0,
           0.0,
           92.2,
-          150.0,
-          150.0,
+          162.0,
+          154.5,
           150.0,
           160.1,
           165.0,
@@ -1051,7 +1051,7 @@
         [
           1,
           4,
-          10,
+          11,
           1,
           0,
           0,
@@ -1120,13 +1120,19 @@
         },
         {
           "weekday": 6,
-          "sessions": 56,
-          "typicalStartMinute": 472,
+          "sessions": 57,
+          "typicalStartMinute": 465,
           "typicalDurationMinutes": 11,
           "confidence": "Low"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796550478,
+          "end": 1796551470,
+          "durationMinutes": 17,
+          "playCount": 5
+        },
         {
           "start": 1796523463,
           "end": 1796525726,
@@ -1239,12 +1245,6 @@
           "start": 1796208095,
           "end": 1796208408,
           "durationMinutes": 5,
-          "playCount": 1
-        },
-        {
-          "start": 1796196141,
-          "end": 1796196358,
-          "durationMinutes": 4,
           "playCount": 1
         }
       ]
@@ -33171,7 +33171,7 @@
     {
       "playlist": "christmas rn",
       "sessionCount": 11,
-      "playCount": 320,
+      "playCount": 329,
       "firstObserved": 1789887723,
       "lastObserved": 1796544805,
       "typicalStartMinute": 63,
@@ -33337,7 +33337,7 @@
         [
           0.0,
           677.5,
-          380.5,
+          404.2,
           0.0,
           0.0,
           0.0,
@@ -33960,9 +33960,9 @@
           165.0,
           225.0,
           165.0,
-          159.2,
-          56.2,
-          0.0,
+          165.0,
+          71.2,
+          3.0,
           0.0,
           0.0,
           0.0,
@@ -34245,9 +34245,9 @@
       "recentSessions": [
         {
           "start": 1796544805,
-          "end": 1796549054,
-          "durationMinutes": 71,
-          "playCount": 22
+          "end": 1796550478,
+          "durationMinutes": 95,
+          "playCount": 31
         },
         {
           "start": 1795334506,
