@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T01:07:35.761417+00:00",
+  "updatedAt": "2026-12-06T02:22:23.584515+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1086,
+    "sessionCount": 1087,
     "firstObserved": 1788901564,
-    "lastObserved": 1796516194
+    "lastObserved": 1796523463
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 403,
-      "playCount": 14284,
+      "sessionCount": 404,
+      "playCount": 14286,
       "firstObserved": 1788901564,
-      "lastObserved": 1796492739,
-      "typicalStartMinute": 385,
-      "typicalDurationMinutes": 53,
+      "lastObserved": 1796523463,
+      "typicalStartMinute": 384,
+      "typicalDurationMinutes": 51,
       "confidence": "Low",
       "heatmapMinutes": [
         [
@@ -170,7 +170,7 @@
           2.9,
           8.4,
           5.2,
-          413.9,
+          421.5,
           0.0,
           0.0,
           0.0,
@@ -772,7 +772,7 @@
           0.0,
           0.0,
           125.7,
-          153.9,
+          161.5,
           134.3,
           0.0,
           0.0,
@@ -1042,7 +1042,7 @@
           2,
           1,
           2,
-          11,
+          12,
           0,
           0,
           0,
@@ -1113,9 +1113,9 @@
         },
         {
           "weekday": 5,
-          "sessions": 44,
-          "typicalStartMinute": 633,
-          "typicalDurationMinutes": 149,
+          "sessions": 45,
+          "typicalStartMinute": 993,
+          "typicalDurationMinutes": 148,
           "confidence": "Low"
         },
         {
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796523463,
+          "end": 1796523918,
+          "durationMinutes": 8,
+          "playCount": 2
+        },
         {
           "start": 1796492739,
           "end": 1796501792,
@@ -1239,12 +1245,6 @@
           "start": 1796196141,
           "end": 1796196358,
           "durationMinutes": 4,
-          "playCount": 1
-        },
-        {
-          "start": 1796192440,
-          "end": 1796192604,
-          "durationMinutes": 3,
           "playCount": 1
         }
       ]
@@ -15784,11 +15784,11 @@
     {
       "playlist": "texting your situationship",
       "sessionCount": 18,
-      "playCount": 369,
+      "playCount": 381,
       "firstObserved": 1789254099,
       "lastObserved": 1796516194,
       "typicalStartMinute": 1045,
-      "typicalDurationMinutes": 57,
+      "typicalDurationMinutes": 83,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -15940,8 +15940,8 @@
           0.0,
           0.0,
           660.0,
-          627.8,
-          23.3,
+          680.1,
+          40.4,
           0.0,
           0.0,
           0.0,
@@ -16538,12 +16538,12 @@
           175.4,
           175.8,
           170.1,
-          156.3,
-          152.2,
-          161.5,
-          157.8,
-          23.3,
-          0.0,
+          163.7,
+          167.2,
+          176.5,
+          172.8,
+          38.3,
+          2.1,
           0.0,
           0.0,
           0.0,
@@ -16851,16 +16851,16 @@
           "weekday": 5,
           "sessions": 18,
           "typicalStartMinute": 1045,
-          "typicalDurationMinutes": 57,
+          "typicalDurationMinutes": 83,
           "confidence": "High"
         }
       ],
       "recentSessions": [
         {
           "start": 1796516194,
-          "end": 1796519259,
-          "durationMinutes": 51,
-          "playCount": 15
+          "end": 1796523424,
+          "durationMinutes": 120,
+          "playCount": 27
         },
         {
           "start": 1795305791,
