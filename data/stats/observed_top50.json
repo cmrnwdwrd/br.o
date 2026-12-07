@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-07T16:12:25.174712+00:00",
+  "updatedAt": "2026-12-07T16:22:21.946268+00:00",
   "summary": {
-    "totalPlays": 31614,
+    "totalPlays": 31617,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1796659630
+    "lastObserved": 1796660369
   },
   "topSongs": [
     {
@@ -362,6 +362,17 @@
       }
     },
     {
+      "artist": "The Smashing Pumpkins",
+      "title": "Beautiful - Remastered 2012",
+      "album": "Mellon Collie And The Infinite Sadness (Remastered)",
+      "count": 41,
+      "first": 1789095484,
+      "last": 1796660369,
+      "playlists": {
+        "1default": 41
+      }
+    },
+    {
       "artist": "John Grant",
       "title": "It Doesn't Matter to Him",
       "album": "Pale Green Ghosts",
@@ -414,6 +425,28 @@
       "last": 1796594571,
       "playlists": {
         "1default": 41
+      }
+    },
+    {
+      "artist": "The Ephinjis",
+      "title": "Hot to Go!",
+      "album": "Hot to Go!",
+      "count": 40,
+      "first": 1789033065,
+      "last": 1796660180,
+      "playlists": {
+        "1default": 40
+      }
+    },
+    {
+      "artist": "Hotel Ugly",
+      "title": "Shut up My Moms Calling",
+      "album": "Shut up My Moms Calling",
+      "count": 40,
+      "first": 1788969130,
+      "last": 1796660016,
+      "playlists": {
+        "1default": 40
       }
     },
     {
@@ -555,39 +588,6 @@
       "count": 40,
       "first": 1788989909,
       "last": 1796593549,
-      "playlists": {
-        "1default": 40
-      }
-    },
-    {
-      "artist": "Japanese Breakfast",
-      "title": "Everybody Wants to Love You",
-      "album": "Psychopomp",
-      "count": 40,
-      "first": 1789032729,
-      "last": 1796589806,
-      "playlists": {
-        "1default": 40
-      }
-    },
-    {
-      "artist": "Led Zeppelin",
-      "title": "Dazed and Confused - 1990 Remaster",
-      "album": "Led Zeppelin",
-      "count": 40,
-      "first": 1789062336,
-      "last": 1796556013,
-      "playlists": {
-        "1default": 40
-      }
-    },
-    {
-      "artist": "The Smashing Pumpkins",
-      "title": "Beautiful - Remastered 2012",
-      "album": "Mellon Collie And The Infinite Sadness (Remastered)",
-      "count": 40,
-      "first": 1789095484,
-      "last": 1796553603,
       "playlists": {
         "1default": 40
       }
@@ -3435,6 +3435,47 @@
       ]
     },
     {
+      "artist": "The Ephinjis",
+      "count": 114,
+      "first": 1788973998,
+      "last": 1796660180,
+      "songs": [
+        {
+          "artist": "The Ephinjis",
+          "title": "Hot to Go!",
+          "album": "Hot to Go!",
+          "count": 40,
+          "first": 1789033065,
+          "last": 1796660180,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "The Ephinjis",
+          "title": "Knives",
+          "album": "Knives",
+          "count": 40,
+          "first": 1788973998,
+          "last": 1796604501,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "The Ephinjis",
+          "title": "Humungus Fungus",
+          "album": "Part V",
+          "count": 34,
+          "first": 1789226629,
+          "last": 1796235173,
+          "playlists": {
+            "1default": 34
+          }
+        }
+      ]
+    },
+    {
       "artist": "Your Smith",
       "count": 114,
       "first": 1788947368,
@@ -3471,47 +3512,6 @@
           "last": 1796588256,
           "playlists": {
             "1default": 36
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Ephinjis",
-      "count": 113,
-      "first": 1788973998,
-      "last": 1796612335,
-      "songs": [
-        {
-          "artist": "The Ephinjis",
-          "title": "Knives",
-          "album": "Knives",
-          "count": 40,
-          "first": 1788973998,
-          "last": 1796604501,
-          "playlists": {
-            "1default": 40
-          }
-        },
-        {
-          "artist": "The Ephinjis",
-          "title": "Hot to Go!",
-          "album": "Hot to Go!",
-          "count": 39,
-          "first": 1789033065,
-          "last": 1796612335,
-          "playlists": {
-            "1default": 39
-          }
-        },
-        {
-          "artist": "The Ephinjis",
-          "title": "Humungus Fungus",
-          "album": "Part V",
-          "count": 34,
-          "first": 1789226629,
-          "last": 1796235173,
-          "playlists": {
-            "1default": 34
           }
         }
       ]
@@ -8238,9 +8238,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 14494,
+      "count": 14497,
       "first": 1788901564,
-      "last": 1796659630,
+      "last": 1796660369,
       "songs": [
         {
           "artist": "Tele Novella",
