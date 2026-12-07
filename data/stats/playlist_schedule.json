@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T06:57:20.136655+00:00",
+  "updatedAt": "2026-12-07T07:37:39.022033+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1105,
+    "sessionCount": 1107,
     "firstObserved": 1788901564,
-    "lastObserved": 1796624646
+    "lastObserved": 1796628314
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 410,
-      "playCount": 14464,
+      "sessionCount": 411,
+      "playCount": 14465,
       "firstObserved": 1788901564,
-      "lastObserved": 1796617244,
-      "typicalStartMinute": 389,
-      "typicalDurationMinutes": 51,
+      "lastObserved": 1796628098,
+      "typicalStartMinute": 385,
+      "typicalDurationMinutes": 49,
       "confidence": "Low",
       "heatmapMinutes": [
         [
-          10.1,
+          13.7,
           513.0,
           719.0,
           654.8,
@@ -206,7 +206,7 @@
       "quarterHeatmapMinutes": [
         [
           5.0,
-          5.1,
+          8.7,
           0.0,
           0.0,
           0.9,
@@ -893,7 +893,7 @@
       ],
       "startHeatmap": [
         [
-          3,
+          4,
           12,
           0,
           0,
@@ -1078,9 +1078,9 @@
       "likelyWindows": [
         {
           "weekday": 0,
-          "sessions": 44,
-          "typicalStartMinute": 70,
-          "typicalDurationMinutes": 208,
+          "sessions": 45,
+          "typicalStartMinute": 62,
+          "typicalDurationMinutes": 207,
           "confidence": "Low"
         },
         {
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796628098,
+          "end": 1796628314,
+          "durationMinutes": 4,
+          "playCount": 1
+        },
         {
           "start": 1796617244,
           "end": 1796624638,
@@ -1240,12 +1246,6 @@
           "end": 1796296444,
           "durationMinutes": 31,
           "playCount": 8
-        },
-        {
-          "start": 1796273878,
-          "end": 1796277470,
-          "durationMinutes": 60,
-          "playCount": 16
         }
       ]
     },
@@ -8546,7 +8546,7 @@
     {
       "playlist": "EPL4a",
       "sessionCount": 26,
-      "playCount": 531,
+      "playCount": 539,
       "firstObserved": 1788930925,
       "lastObserved": 1796624646,
       "typicalStartMinute": 1396,
@@ -8554,7 +8554,7 @@
       "confidence": "High",
       "heatmapMinutes": [
         [
-          169.1,
+          190.7,
           0.0,
           0.0,
           0.0,
@@ -8733,13 +8733,13 @@
           0.0,
           0.0,
           0.0,
-          586.2
+          587.9
         ]
       ],
       "quarterHeatmapMinutes": [
         [
-          168.4,
-          0.6,
+          183.4,
+          7.3,
           0.0,
           0.0,
           0.0,
@@ -9421,7 +9421,7 @@
           20.1,
           177.8,
           195.0,
-          193.4
+          195.0
         ]
       ],
       "startHeatmap": [
@@ -9627,9 +9627,9 @@
       "recentSessions": [
         {
           "start": 1796624646,
-          "end": 1796626704,
-          "durationMinutes": 34,
-          "playCount": 12
+          "end": 1796628098,
+          "durationMinutes": 58,
+          "playCount": 20
         },
         {
           "start": 1796192664,
@@ -9749,16 +9749,16 @@
     },
     {
       "playlist": "UPBEAT HPOP",
-      "sessionCount": 25,
-      "playCount": 378,
+      "sessionCount": 26,
+      "playCount": 382,
       "firstObserved": 1788934494,
-      "lastObserved": 1796196358,
+      "lastObserved": 1796628314,
       "typicalStartMinute": 17,
-      "typicalDurationMinutes": 63,
+      "typicalDurationMinutes": 62,
       "confidence": "High",
       "heatmapMinutes": [
         [
-          538.9,
+          553.7,
           207.0,
           0.0,
           0.0,
@@ -9943,8 +9943,8 @@
       "quarterHeatmapMinutes": [
         [
           5.3,
-          173.5,
-          180.0,
+          178.3,
+          190.0,
           180.0,
           179.1,
           27.9,
@@ -10630,7 +10630,7 @@
       ],
       "startHeatmap": [
         [
-          12,
+          13,
           0,
           0,
           0,
@@ -10815,7 +10815,7 @@
       "likelyWindows": [
         {
           "weekday": 0,
-          "sessions": 12,
+          "sessions": 13,
           "typicalStartMinute": 15,
           "typicalDurationMinutes": 63,
           "confidence": "High"
@@ -10829,6 +10829,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1796628314,
+          "end": 1796629202,
+          "durationMinutes": 15,
+          "playCount": 4
+        },
         {
           "start": 1796196358,
           "end": 1796200155,
@@ -10942,12 +10948,6 @@
           "end": 1790752474,
           "durationMinutes": 58,
           "playCount": 16
-        },
-        {
-          "start": 1790576070,
-          "end": 1790579866,
-          "durationMinutes": 63,
-          "playCount": 17
         }
       ]
     },
