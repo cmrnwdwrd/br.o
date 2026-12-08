@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-08T10:26:51.155472+00:00",
+  "updatedAt": "2026-12-08T11:06:53.712128+00:00",
   "summary": {
-    "totalPlays": 31827,
+    "totalPlays": 31836,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1796725544
+    "lastObserved": 1796727904
   },
   "topSongs": [
     {
@@ -538,6 +538,17 @@
       }
     },
     {
+      "artist": "Blue Rain Boots",
+      "title": "Oh My God You Are Fine",
+      "album": "Oh My God You Are Fine",
+      "count": 40,
+      "first": 1788914549,
+      "last": 1796727416,
+      "playlists": {
+        "1default": 40
+      }
+    },
+    {
       "artist": "The Palmer Squares",
       "title": "Dip",
       "album": "Planet of the Shapes",
@@ -577,17 +588,6 @@
       "count": 40,
       "first": 1788967329,
       "last": 1796699905,
-      "playlists": {
-        "1default": 40
-      }
-    },
-    {
-      "artist": "Bad Bad Hats",
-      "title": "Walkman",
-      "album": "Walkman",
-      "count": 40,
-      "first": 1788963606,
-      "last": 1796699428,
       "playlists": {
         "1default": 40
       }
@@ -1088,9 +1088,9 @@
     },
     {
       "artist": "Lil Darkie",
-      "count": 611,
+      "count": 612,
       "first": 1788910325,
-      "last": 1796706026,
+      "last": 1796726640,
       "songs": [
         {
           "artist": "Lil Darkie",
@@ -1183,6 +1183,17 @@
         },
         {
           "artist": "Lil Darkie",
+          "title": "show me a sign",
+          "album": "THE FUTURE IS DARK",
+          "count": 38,
+          "first": 1788975770,
+          "last": 1796726640,
+          "playlists": {
+            "1default": 38
+          }
+        },
+        {
+          "artist": "Lil Darkie",
           "title": "gangster rapper punk rockstar",
           "album": "boros",
           "count": 38,
@@ -1212,17 +1223,6 @@
           "last": 1796500683,
           "playlists": {
             "1default": 38
-          }
-        },
-        {
-          "artist": "Lil Darkie",
-          "title": "show me a sign",
-          "album": "THE FUTURE IS DARK",
-          "count": 37,
-          "first": 1788975770,
-          "last": 1796618815,
-          "playlists": {
-            "1default": 37
           }
         },
         {
@@ -1636,10 +1636,21 @@
     },
     {
       "artist": "Opium",
-      "count": 302,
+      "count": 303,
       "first": 1788927400,
-      "last": 1796706215,
+      "last": 1796726920,
       "songs": [
+        {
+          "artist": "Opium",
+          "title": "Rainfall",
+          "album": "PHANTOMS",
+          "count": 39,
+          "first": 1789064095,
+          "last": 1796726920,
+          "playlists": {
+            "1default": 39
+          }
+        },
         {
           "artist": "Opium",
           "title": "Brainsick",
@@ -1691,17 +1702,6 @@
           "count": 38,
           "first": 1789057319,
           "last": 1796660860,
-          "playlists": {
-            "1default": 38
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Rainfall",
-          "album": "PHANTOMS",
-          "count": 38,
-          "first": 1789064095,
-          "last": 1796599159,
           "playlists": {
             "1default": 38
           }
@@ -5689,10 +5689,21 @@
     {
       "artist": "Opium",
       "album": "PHANTOMS",
-      "count": 224,
+      "count": 225,
       "first": 1788927400,
-      "last": 1796698341,
+      "last": 1796726920,
       "songs": [
+        {
+          "artist": "Opium",
+          "title": "Rainfall",
+          "album": "PHANTOMS",
+          "count": 39,
+          "first": 1789064095,
+          "last": 1796726920,
+          "playlists": {
+            "1default": 39
+          }
+        },
         {
           "artist": "Opium",
           "title": "No Pulse",
@@ -5722,17 +5733,6 @@
           "count": 38,
           "first": 1789057319,
           "last": 1796660860,
-          "playlists": {
-            "1default": 38
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Rainfall",
-          "album": "PHANTOMS",
-          "count": 38,
-          "first": 1789064095,
-          "last": 1796599159,
           "playlists": {
             "1default": 38
           }
@@ -7414,6 +7414,37 @@
       ]
     },
     {
+      "artist": "Lil Darkie",
+      "album": "THE FUTURE IS DARK",
+      "count": 78,
+      "first": 1788913884,
+      "last": 1796726640,
+      "songs": [
+        {
+          "artist": "Lil Darkie",
+          "title": "THE FUTURE IS DARK",
+          "album": "THE FUTURE IS DARK",
+          "count": 40,
+          "first": 1788913884,
+          "last": 1796656320,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "Lil Darkie",
+          "title": "show me a sign",
+          "album": "THE FUTURE IS DARK",
+          "count": 38,
+          "first": 1788975770,
+          "last": 1796726640,
+          "playlists": {
+            "1default": 38
+          }
+        }
+      ]
+    },
+    {
       "artist": "Pixies",
       "album": "Doolittle",
       "count": 78,
@@ -7518,30 +7549,30 @@
       ]
     },
     {
-      "artist": "Lil Darkie",
-      "album": "THE FUTURE IS DARK",
-      "count": 77,
-      "first": 1788913884,
-      "last": 1796656320,
+      "artist": "Juno Rossa",
+      "album": "Chasing Animals",
+      "count": 76,
+      "first": 1789166634,
+      "last": 1796727190,
       "songs": [
         {
-          "artist": "Lil Darkie",
-          "title": "THE FUTURE IS DARK",
-          "album": "THE FUTURE IS DARK",
-          "count": 40,
-          "first": 1788913884,
-          "last": 1796656320,
+          "artist": "Juno Rossa",
+          "title": "Paris For The Summer",
+          "album": "Chasing Animals",
+          "count": 39,
+          "first": 1789166634,
+          "last": 1796727190,
           "playlists": {
-            "1default": 40
+            "1default": 39
           }
         },
         {
-          "artist": "Lil Darkie",
-          "title": "show me a sign",
-          "album": "THE FUTURE IS DARK",
+          "artist": "Juno Rossa",
+          "title": "Like A Lover",
+          "album": "Chasing Animals",
           "count": 37,
-          "first": 1788975770,
-          "last": 1796618815,
+          "first": 1789167660,
+          "last": 1796704184,
           "playlists": {
             "1default": 37
           }
@@ -7573,37 +7604,6 @@
           "count": 37,
           "first": 1788947080,
           "last": 1796682522,
-          "playlists": {
-            "1default": 37
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Juno Rossa",
-      "album": "Chasing Animals",
-      "count": 75,
-      "first": 1789166634,
-      "last": 1796704184,
-      "songs": [
-        {
-          "artist": "Juno Rossa",
-          "title": "Paris For The Summer",
-          "album": "Chasing Animals",
-          "count": 38,
-          "first": 1789166634,
-          "last": 1796274759,
-          "playlists": {
-            "1default": 38
-          }
-        },
-        {
-          "artist": "Juno Rossa",
-          "title": "Like A Lover",
-          "album": "Chasing Animals",
-          "count": 37,
-          "first": 1789167660,
-          "last": 1796704184,
           "playlists": {
             "1default": 37
           }
@@ -7910,6 +7910,37 @@
       ]
     },
     {
+      "artist": "Kasper Marott",
+      "album": "Full Circle",
+      "count": 66,
+      "first": 1788941505,
+      "last": 1796726066,
+      "songs": [
+        {
+          "artist": "Kasper Marott",
+          "title": "Mere",
+          "album": "Full Circle",
+          "count": 33,
+          "first": 1788941505,
+          "last": 1796726066,
+          "playlists": {
+            "breakbeat": 33
+          }
+        },
+        {
+          "artist": "Kasper Marott",
+          "title": "Pling",
+          "album": "Full Circle",
+          "count": 33,
+          "first": 1789018934,
+          "last": 1796712380,
+          "playlists": {
+            "breakbeat": 33
+          }
+        }
+      ]
+    },
+    {
       "artist": "Clap! Clap!, Domenico Candellori, TOROZEBU",
       "album": "TOROZEBU",
       "count": 65,
@@ -7965,37 +7996,6 @@
           "count": 32,
           "first": 1789029996,
           "last": 1796282679,
-          "playlists": {
-            "breakbeat": 32
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Kasper Marott",
-      "album": "Full Circle",
-      "count": 65,
-      "first": 1788941505,
-      "last": 1796712380,
-      "songs": [
-        {
-          "artist": "Kasper Marott",
-          "title": "Pling",
-          "album": "Full Circle",
-          "count": 33,
-          "first": 1789018934,
-          "last": 1796712380,
-          "playlists": {
-            "breakbeat": 33
-          }
-        },
-        {
-          "artist": "Kasper Marott",
-          "title": "Mere",
-          "album": "Full Circle",
-          "count": 32,
-          "first": 1788941505,
-          "last": 1796373617,
           "playlists": {
             "breakbeat": 32
           }
@@ -8227,9 +8227,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 14651,
+      "count": 14657,
       "first": 1788901564,
-      "last": 1796709095,
+      "last": 1796727904,
       "songs": [
         {
           "artist": "Tele Novella",
@@ -8290,9 +8290,9 @@
     },
     {
       "playlist": "breakbeat",
-      "count": 2693,
+      "count": 2696,
       "first": 1788938278,
-      "last": 1796725544,
+      "last": 1796726416,
       "songs": [
         {
           "artist": "clipping., Daveed Diggs, Jonathan Snipes, William Hutson",
