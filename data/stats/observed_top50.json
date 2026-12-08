@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-08T03:21:51.361650+00:00",
+  "updatedAt": "2026-12-08T03:31:56.078315+00:00",
   "summary": {
-    "totalPlays": 31744,
+    "totalPlays": 31747,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1796699905
+    "lastObserved": 1796700581
   },
   "topSongs": [
     {
@@ -254,6 +254,18 @@
       }
     },
     {
+      "artist": "Mitski",
+      "title": "My Love Mine All Mine",
+      "album": "The Land Is Inhospitable and So Are We",
+      "count": 46,
+      "first": 1789130394,
+      "last": 1796700203,
+      "playlists": {
+        "1default": 42,
+        "jack johnson hackiesack friday afternoon": 4
+      }
+    },
+    {
       "artist": "Arlie",
       "title": "didya think",
       "album": "Wait",
@@ -287,18 +299,6 @@
       "playlists": {
         "1default": 42,
         "jack johnson hackiesack friday afternoon": 3
-      }
-    },
-    {
-      "artist": "Mitski",
-      "title": "My Love Mine All Mine",
-      "album": "The Land Is Inhospitable and So Are We",
-      "count": 45,
-      "first": 1789130394,
-      "last": 1796590490,
-      "playlists": {
-        "1default": 41,
-        "jack johnson hackiesack friday afternoon": 4
       }
     },
     {
@@ -516,6 +516,17 @@
       }
     },
     {
+      "artist": "Surfaces",
+      "title": "Heaven Falls / Fall On Me",
+      "album": "Sunday Best (Japan Exclusive)",
+      "count": 40,
+      "first": 1789048876,
+      "last": 1796700341,
+      "playlists": {
+        "1default": 40
+      }
+    },
+    {
       "artist": "Smash Mouth",
       "title": "Walkin' On The Sun",
       "album": "Fush Yu Mang (20th Anniversary Edition)",
@@ -577,17 +588,6 @@
       "count": 40,
       "first": 1788901564,
       "last": 1796696186,
-      "playlists": {
-        "1default": 40
-      }
-    },
-    {
-      "artist": "Radiohead",
-      "title": "If You Say the Word",
-      "album": "If You Say the Word",
-      "count": 40,
-      "first": 1789033884,
-      "last": 1796695287,
       "playlists": {
         "1default": 40
       }
@@ -1449,19 +1449,19 @@
     },
     {
       "artist": "Mitski",
-      "count": 339,
+      "count": 340,
       "first": 1788920128,
-      "last": 1796600433,
+      "last": 1796700203,
       "songs": [
         {
           "artist": "Mitski",
           "title": "My Love Mine All Mine",
           "album": "The Land Is Inhospitable and So Are We",
-          "count": 45,
+          "count": 46,
           "first": 1789130394,
-          "last": 1796590490,
+          "last": 1796700203,
           "playlists": {
-            "1default": 41,
+            "1default": 42,
             "jack johnson hackiesack friday afternoon": 4
           }
         },
@@ -6196,19 +6196,19 @@
     {
       "artist": "Mitski",
       "album": "The Land Is Inhospitable and So Are We",
-      "count": 134,
+      "count": 135,
       "first": 1789102597,
-      "last": 1796590490,
+      "last": 1796700203,
       "songs": [
         {
           "artist": "Mitski",
           "title": "My Love Mine All Mine",
           "album": "The Land Is Inhospitable and So Are We",
-          "count": 45,
+          "count": 46,
           "first": 1789130394,
-          "last": 1796590490,
+          "last": 1796700203,
           "playlists": {
-            "1default": 41,
+            "1default": 42,
             "jack johnson hackiesack friday afternoon": 4
           }
         },
@@ -7910,6 +7910,59 @@
       ]
     },
     {
+      "artist": "Chappell Roan",
+      "album": "The Rise and Fall of a Midwest Princess",
+      "count": 65,
+      "first": 1788973776,
+      "last": 1796700581,
+      "songs": [
+        {
+          "artist": "Chappell Roan",
+          "title": "My Kink Is Karma",
+          "album": "The Rise and Fall of a Midwest Princess",
+          "count": 36,
+          "first": 1788973776,
+          "last": 1796700581,
+          "playlists": {
+            "1default": 36
+          }
+        },
+        {
+          "artist": "Chappell Roan",
+          "title": "Super Graphic Ultra Modern Girl",
+          "album": "The Rise and Fall of a Midwest Princess",
+          "count": 25,
+          "first": 1789428359,
+          "last": 1796342764,
+          "playlists": {
+            "anti-capitalist weekday afternoon #1": 25
+          }
+        },
+        {
+          "artist": "Chappell Roan",
+          "title": "Red Wine Supernova",
+          "album": "The Rise and Fall of a Midwest Princess",
+          "count": 2,
+          "first": 1792902960,
+          "last": 1796536089,
+          "playlists": {
+            "sad girl no friends saturday": 2
+          }
+        },
+        {
+          "artist": "Chappell Roan",
+          "title": "Pink Pony Club",
+          "album": "The Rise and Fall of a Midwest Princess",
+          "count": 2,
+          "first": 1789883353,
+          "last": 1793509800,
+          "playlists": {
+            "sad girl no friends saturday": 2
+          }
+        }
+      ]
+    },
+    {
       "artist": "Tele Novella",
       "album": "Poet's Tooth",
       "count": 65,
@@ -8000,59 +8053,6 @@
           "playlists": {
             "1default": 47,
             "anti-capitalist weekday afternoon #1": 17
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Chappell Roan",
-      "album": "The Rise and Fall of a Midwest Princess",
-      "count": 64,
-      "first": 1788973776,
-      "last": 1796536089,
-      "songs": [
-        {
-          "artist": "Chappell Roan",
-          "title": "My Kink Is Karma",
-          "album": "The Rise and Fall of a Midwest Princess",
-          "count": 35,
-          "first": 1788973776,
-          "last": 1796231715,
-          "playlists": {
-            "1default": 35
-          }
-        },
-        {
-          "artist": "Chappell Roan",
-          "title": "Super Graphic Ultra Modern Girl",
-          "album": "The Rise and Fall of a Midwest Princess",
-          "count": 25,
-          "first": 1789428359,
-          "last": 1796342764,
-          "playlists": {
-            "anti-capitalist weekday afternoon #1": 25
-          }
-        },
-        {
-          "artist": "Chappell Roan",
-          "title": "Red Wine Supernova",
-          "album": "The Rise and Fall of a Midwest Princess",
-          "count": 2,
-          "first": 1792902960,
-          "last": 1796536089,
-          "playlists": {
-            "sad girl no friends saturday": 2
-          }
-        },
-        {
-          "artist": "Chappell Roan",
-          "title": "Pink Pony Club",
-          "album": "The Rise and Fall of a Midwest Princess",
-          "count": 2,
-          "first": 1789883353,
-          "last": 1793509800,
-          "playlists": {
-            "sad girl no friends saturday": 2
           }
         }
       ]
@@ -8227,9 +8227,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 14624,
+      "count": 14627,
       "first": 1788901564,
-      "last": 1796699905,
+      "last": 1796700581,
       "songs": [
         {
           "artist": "Tele Novella",
