@@ -1,56 +1,8 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-08T05:21:53.566218+00:00",
+  "updatedAt": "2026-12-08T06:21:55.952535+00:00",
   "lastSampleSource": "cron-fallback",
   "recentSamples": [
-    {
-      "timestamp": "2026-09-09T05:25:37.031317+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:30:40.759281+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:35:36.023155+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:40:37.945893+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:45:36.827469+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:50:38.006432+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:55:36.247581+00:00",
-      "listeners": 1
-    },
-    {
-      "timestamp": "2026-09-09T06:00:47.888214+00:00",
-      "listeners": 1
-    },
-    {
-      "timestamp": "2026-09-09T06:05:35.244578+00:00",
-      "listeners": 1
-    },
-    {
-      "timestamp": "2026-09-09T06:11:04.398063+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T06:16:04.508227+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T06:21:03.023563+00:00",
-      "listeners": 1
-    },
     {
       "timestamp": "2026-09-09T06:26:01.771748+00:00",
       "listeners": 2
@@ -81959,60 +81911,17 @@
     },
     {
       "timestamp": "2026-12-08T05:21:53.566218+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
+    },
+    {
+      "timestamp": "2026-12-08T06:21:55.952535+00:00",
       "listeners": 1,
       "source": "cron-fallback"
     }
   ],
   "samples": [
     {
-      "timestamp": "2026-09-09T05:25:37.031317+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:30:40.759281+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:35:36.023155+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:40:37.945893+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:45:36.827469+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:50:38.006432+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T05:55:36.247581+00:00",
-      "listeners": 1
-    },
-    {
-      "timestamp": "2026-09-09T06:00:47.888214+00:00",
-      "listeners": 1
-    },
-    {
-      "timestamp": "2026-09-09T06:05:35.244578+00:00",
-      "listeners": 1
-    },
-    {
-      "timestamp": "2026-09-09T06:11:04.398063+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T06:16:04.508227+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-09T06:21:03.023563+00:00",
-      "listeners": 1
-    },
-    {
       "timestamp": "2026-09-09T06:26:01.771748+00:00",
       "listeners": 2
     },
@@ -163920,6 +163829,11 @@
     },
     {
       "timestamp": "2026-12-08T05:21:53.566218+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
+    },
+    {
+      "timestamp": "2026-12-08T06:21:55.952535+00:00",
       "listeners": 1,
       "source": "cron-fallback"
     }
@@ -163929,9 +163843,17 @@
       "date": "2026-09-08",
       "min": 1,
       "max": 4,
-      "sum": 31,
-      "count": 15,
-      "avg": 2.066666666666667
+      "sum": 44,
+      "count": 22,
+      "avg": 2.0
+    },
+    {
+      "date": "2026-09-09",
+      "min": 1,
+      "max": 2,
+      "sum": 7,
+      "count": 5,
+      "avg": 1.4
     }
   ],
   "hourBins": [
@@ -164098,8 +164020,8 @@
     },
     {
       "hour": 23,
-      "sum": 794,
-      "count": 662,
+      "sum": 795,
+      "count": 663,
       "min": 1,
       "max": 4
     }
@@ -164114,12 +164036,12 @@
       "timestamp": "2026-12-05T23:57:15.573592+00:00"
     },
     "highestDailyAverage": {
-      "date": "2026-10-26",
+      "date": "2026-09-08",
       "min": 1,
-      "max": 6,
-      "sum": 457,
-      "count": 235,
-      "avg": 1.9446808510638298
+      "max": 4,
+      "sum": 44,
+      "count": 22,
+      "avg": 2.0
     },
     "highestDailyMax": {
       "date": "2026-12-05",
