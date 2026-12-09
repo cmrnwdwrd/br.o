@@ -1,16 +1,8 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-09T00:56:53.684732+00:00",
-  "lastSampleSource": "primary",
+  "updatedAt": "2026-12-09T01:31:59.917240+00:00",
+  "lastSampleSource": "cron-fallback",
   "recentSamples": [
-    {
-      "timestamp": "2026-09-10T01:25:24.435064+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-10T01:30:24.749023+00:00",
-      "listeners": 2
-    },
     {
       "timestamp": "2026-09-10T01:35:23.634356+00:00",
       "listeners": 2
@@ -81219,18 +81211,15 @@
       "timestamp": "2026-12-09T00:56:53.684732+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-09T01:31:59.917240+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
     }
   ],
   "samples": [
     {
-      "timestamp": "2026-09-10T01:25:24.435064+00:00",
-      "listeners": 2
-    },
-    {
-      "timestamp": "2026-09-10T01:30:24.749023+00:00",
-      "listeners": 2
-    },
-    {
       "timestamp": "2026-09-10T01:35:23.634356+00:00",
       "listeners": 2
     },
@@ -162438,6 +162427,11 @@
       "timestamp": "2026-12-09T00:56:53.684732+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-09T01:31:59.917240+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
     }
   ],
   "dailySummaries": [
@@ -162453,9 +162447,9 @@
       "date": "2026-09-09",
       "min": 1,
       "max": 5,
-      "sum": 331,
-      "count": 226,
-      "avg": 1.4646017699115044
+      "sum": 335,
+      "count": 228,
+      "avg": 1.469298245614035
     }
   ],
   "hourBins": [
@@ -162587,8 +162581,8 @@
     },
     {
       "hour": 18,
-      "sum": 897,
-      "count": 694,
+      "sum": 898,
+      "count": 695,
       "min": 1,
       "max": 4
     },
