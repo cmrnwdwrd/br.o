@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T16:16:51.044672+00:00",
+  "updatedAt": "2026-12-09T16:26:56.772774+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1095,
-    "firstObserved": 1789057143,
+    "sessionCount": 1096,
+    "firstObserved": 1789057712,
     "lastObserved": 1796771871
   },
   "playlists": [
     {
       "playlist": "1default",
       "sessionCount": 407,
-      "playCount": 14544,
-      "firstObserved": 1789057143,
+      "playCount": 14540,
+      "firstObserved": 1789057751,
       "lastObserved": 1796771198,
       "typicalStartMinute": 394,
       "typicalDurationMinutes": 55,
@@ -109,7 +109,7 @@
           4.2,
           353.2,
           332.7,
-          701.0,
+          690.8,
           702.9,
           684.1,
           720.0,
@@ -540,7 +540,7 @@
           137.8,
           165.0,
           165.0,
-          175.9,
+          165.8,
           180.0,
           180.0,
           180.0,
@@ -1100,7 +1100,7 @@
         {
           "weekday": 3,
           "sessions": 59,
-          "typicalStartMinute": 657,
+          "typicalStartMinute": 660,
           "typicalDurationMinutes": 46,
           "confidence": "Low"
         },
@@ -38891,11 +38891,11 @@
     },
     {
       "playlist": "rage commute",
-      "sessionCount": 10,
-      "playCount": 182,
-      "firstObserved": 1789655518,
+      "sessionCount": 11,
+      "playCount": 183,
+      "firstObserved": 1789057712,
       "lastObserved": 1796313934,
-      "typicalStartMinute": 516,
+      "typicalStartMinute": 526,
       "typicalDurationMinutes": 59,
       "confidence": "High",
       "heatmapMinutes": [
@@ -38988,7 +38988,7 @@
           0.0,
           240.7,
           320.8,
-          0.0,
+          1.0,
           0.0,
           0.0,
           0.0,
@@ -39419,7 +39419,7 @@
           26.4,
           0.0,
           0.0,
-          0.0,
+          1.0,
           0.0,
           0.0,
           0.0,
@@ -39860,7 +39860,7 @@
           0,
           9,
           1,
-          0,
+          1,
           0,
           0,
           0,
@@ -39957,8 +39957,8 @@
       "likelyWindows": [
         {
           "weekday": 3,
-          "sessions": 10,
-          "typicalStartMinute": 516,
+          "sessions": 11,
+          "typicalStartMinute": 526,
           "typicalDurationMinutes": 59,
           "confidence": "High"
         }
@@ -40023,6 +40023,12 @@
           "end": 1789659191,
           "durationMinutes": 61,
           "playCount": 18
+        },
+        {
+          "start": 1789057712,
+          "end": 1789057772,
+          "durationMinutes": 1,
+          "playCount": 1
         }
       ]
     },
