@@ -1,28 +1,8 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-09T05:16:49.569947+00:00",
-  "lastSampleSource": "primary",
+  "updatedAt": "2026-12-09T06:22:02.602149+00:00",
+  "lastSampleSource": "cron-fallback",
   "recentSamples": [
-    {
-      "timestamp": "2026-09-10T05:24:12.271106+00:00",
-      "listeners": 2,
-      "source": "page-fallback"
-    },
-    {
-      "timestamp": "2026-09-10T05:38:29.317921+00:00",
-      "listeners": 2,
-      "source": "page-fallback"
-    },
-    {
-      "timestamp": "2026-09-10T05:53:36.042645+00:00",
-      "listeners": 2,
-      "source": "page-fallback"
-    },
-    {
-      "timestamp": "2026-09-10T06:10:21.647048+00:00",
-      "listeners": 2,
-      "source": "page-fallback"
-    },
     {
       "timestamp": "2026-09-10T06:26:38.063890+00:00",
       "listeners": 2,
@@ -81152,30 +81132,15 @@
       "timestamp": "2026-12-09T05:16:49.569947+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-09T06:22:02.602149+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
     }
   ],
   "samples": [
     {
-      "timestamp": "2026-09-10T05:24:12.271106+00:00",
-      "listeners": 2,
-      "source": "page-fallback"
-    },
-    {
-      "timestamp": "2026-09-10T05:38:29.317921+00:00",
-      "listeners": 2,
-      "source": "page-fallback"
-    },
-    {
-      "timestamp": "2026-09-10T05:53:36.042645+00:00",
-      "listeners": 2,
-      "source": "page-fallback"
-    },
-    {
-      "timestamp": "2026-09-10T06:10:21.647048+00:00",
-      "listeners": 2,
-      "source": "page-fallback"
-    },
-    {
       "timestamp": "2026-09-10T06:26:38.063890+00:00",
       "listeners": 2,
       "source": "page-fallback"
@@ -162304,6 +162269,11 @@
       "timestamp": "2026-12-09T05:16:49.569947+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-09T06:22:02.602149+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
     }
   ],
   "dailySummaries": [
@@ -162319,9 +162289,17 @@
       "date": "2026-09-09",
       "min": 1,
       "max": 5,
-      "sum": 365,
-      "count": 250,
-      "avg": 1.46
+      "sum": 371,
+      "count": 253,
+      "avg": 1.466403162055336
+    },
+    {
+      "date": "2026-09-10",
+      "min": 2,
+      "max": 2,
+      "sum": 2,
+      "count": 1,
+      "avg": 2.0
     }
   ],
   "hourBins": [
@@ -162488,8 +162466,8 @@
     },
     {
       "hour": 23,
-      "sum": 797,
-      "count": 665,
+      "sum": 798,
+      "count": 666,
       "min": 1,
       "max": 4
     }
