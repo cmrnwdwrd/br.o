@@ -1,18 +1,8 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-11T12:37:46.645377+00:00",
+  "updatedAt": "2026-12-11T12:47:43.262356+00:00",
   "lastSampleSource": "primary",
   "recentSamples": [
-    {
-      "timestamp": "2026-09-12T12:41:09.688613+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-12T12:46:14.888442+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
     {
       "timestamp": "2026-09-12T12:51:07.070643+00:00",
       "listeners": 1,
@@ -78526,21 +78516,16 @@
     {
       "timestamp": "2026-12-11T12:37:46.645377+00:00",
       "listeners": 2,
+      "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-11T12:47:43.262356+00:00",
+      "listeners": 3,
       "source": "primary"
     }
   ],
   "samples": [
     {
-      "timestamp": "2026-09-12T12:41:09.688613+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-12T12:46:14.888442+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
       "timestamp": "2026-09-12T12:51:07.070643+00:00",
       "listeners": 1,
       "source": "primary"
@@ -157053,6 +157038,11 @@
     {
       "timestamp": "2026-12-11T12:37:46.645377+00:00",
       "listeners": 2,
+      "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-11T12:47:43.262356+00:00",
+      "listeners": 3,
       "source": "primary"
     }
   ],
@@ -157093,9 +157083,9 @@
       "date": "2026-09-12",
       "min": 1,
       "max": 2,
-      "sum": 95,
-      "count": 80,
-      "avg": 1.1875
+      "sum": 97,
+      "count": 82,
+      "avg": 1.1829268292682926
     }
   ],
   "hourBins": [
@@ -157136,8 +157126,8 @@
     },
     {
       "hour": 5,
-      "sum": 816,
-      "count": 711,
+      "sum": 819,
+      "count": 712,
       "min": 1,
       "max": 3
     },
