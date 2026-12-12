@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T21:22:49.095181+00:00",
+  "updatedAt": "2026-12-12T22:02:51.375946+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1065,
-    "firstObserved": 1789334571,
-    "lastObserved": 1797109342
+    "sessionCount": 1066,
+    "firstObserved": 1789337089,
+    "lastObserved": 1797112922
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 398,
-      "playCount": 14224,
-      "firstObserved": 1789334571,
-      "lastObserved": 1797108599,
-      "typicalStartMinute": 382,
-      "typicalDurationMinutes": 55,
+      "sessionCount": 399,
+      "playCount": 14214,
+      "firstObserved": 1789337089,
+      "lastObserved": 1797112922,
+      "typicalStartMinute": 385,
+      "typicalDurationMinutes": 54,
       "confidence": "Low",
       "heatmapMinutes": [
         [
@@ -166,7 +166,7 @@
           720.0,
           72.9,
           2.4,
-          0.0,
+          2.9,
           2.5,
           6.8,
           2.0,
@@ -192,8 +192,8 @@
           320.6,
           720.0,
           720.0,
-          757.1,
-          780.0,
+          720.0,
+          775.2,
           780.0,
           780.0,
           780.0,
@@ -755,7 +755,7 @@
           0.0,
           0.0,
           0.0,
-          0.0,
+          2.9,
           0.0,
           0.0,
           0.0,
@@ -854,10 +854,10 @@
           180.0,
           180.0,
           180.0,
-          187.2,
-          195.0,
-          195.0,
-          195.0,
+          180.0,
+          180.0,
+          180.0,
+          190.2,
           195.0,
           195.0,
           195.0,
@@ -1038,7 +1038,7 @@
           0,
           2,
           0,
-          0,
+          1,
           1,
           1,
           1,
@@ -1064,8 +1064,8 @@
           12,
           0,
           0,
-          1,
           0,
+          1,
           0,
           0,
           0,
@@ -1113,20 +1113,26 @@
         },
         {
           "weekday": 5,
-          "sessions": 46,
-          "typicalStartMinute": 525,
-          "typicalDurationMinutes": 144,
+          "sessions": 47,
+          "typicalStartMinute": 594,
+          "typicalDurationMinutes": 140,
           "confidence": "Low"
         },
         {
           "weekday": 6,
           "sessions": 58,
-          "typicalStartMinute": 477,
+          "typicalStartMinute": 476,
           "typicalDurationMinutes": 11,
           "confidence": "Low"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797112922,
+          "end": 1797113095,
+          "durationMinutes": 3,
+          "playCount": 1
+        },
         {
           "start": 1797108599,
           "end": 1797109342,
@@ -1240,12 +1246,6 @@
           "end": 1796624638,
           "durationMinutes": 123,
           "playCount": 25
-        },
-        {
-          "start": 1796586119,
-          "end": 1796614373,
-          "durationMinutes": 471,
-          "playCount": 117
         }
       ]
     },
@@ -18118,7 +18118,7 @@
     {
       "playlist": "constitution't",
       "sessionCount": 15,
-      "playCount": 357,
+      "playCount": 370,
       "firstObserved": 1789844509,
       "lastObserved": 1797109342,
       "typicalStartMinute": 797,
@@ -18270,8 +18270,8 @@
           0.0,
           0.0,
           646.0,
-          635.5,
-          45.5,
+          671.5,
+          45.9,
           0.0,
           0.0,
           0.0,
@@ -18857,10 +18857,10 @@
           170.6,
           170.0,
           170.7,
-          159.0,
-          150.0,
-          155.8,
-          44.5,
+          165.0,
+          165.0,
+          170.8,
+          44.9,
           1.0,
           0.0,
           0.0,
@@ -19192,9 +19192,9 @@
       "recentSessions": [
         {
           "start": 1797109342,
-          "end": 1797110638,
-          "durationMinutes": 22,
-          "playCount": 6
+          "end": 1797112824,
+          "durationMinutes": 58,
+          "playCount": 19
         },
         {
           "start": 1797107995,
