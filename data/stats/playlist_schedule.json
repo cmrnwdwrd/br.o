@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T09:12:48.785196+00:00",
+  "updatedAt": "2026-12-12T09:23:00.070382+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1062,
+    "sessionCount": 1063,
     "firstObserved": 1789292094,
-    "lastObserved": 1797066443
+    "lastObserved": 1797067161
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 396,
-      "playCount": 14184,
+      "sessionCount": 397,
+      "playCount": 14185,
       "firstObserved": 1789292094,
-      "lastObserved": 1796883928,
-      "typicalStartMinute": 378,
-      "typicalDurationMinutes": 55,
+      "lastObserved": 1797067161,
+      "typicalStartMinute": 375,
+      "typicalDurationMinutes": 54,
       "confidence": "Low",
       "heatmapMinutes": [
         [
@@ -153,7 +153,7 @@
         [
           0.0,
           0.0,
-          0.0,
+          4.3,
           0.0,
           222.0,
           656.1,
@@ -704,7 +704,7 @@
           0.0,
           0.0,
           0.0,
-          0.0,
+          4.3,
           0.0,
           0.0,
           0.0,
@@ -1025,7 +1025,7 @@
         [
           0,
           0,
-          0,
+          1,
           0,
           10,
           1,
@@ -1113,9 +1113,9 @@
         },
         {
           "weekday": 5,
-          "sessions": 40,
-          "typicalStartMinute": 302,
-          "typicalDurationMinutes": 149,
+          "sessions": 41,
+          "typicalStartMinute": 219,
+          "typicalDurationMinutes": 148,
           "confidence": "Low"
         },
         {
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797067161,
+          "end": 1797067419,
+          "durationMinutes": 4,
+          "playCount": 1
+        },
         {
           "start": 1796883928,
           "end": 1796884473,
@@ -1240,12 +1246,6 @@
           "end": 1796525726,
           "durationMinutes": 38,
           "playCount": 10
-        },
-        {
-          "start": 1796492739,
-          "end": 1796501792,
-          "durationMinutes": 151,
-          "playCount": 40
         }
       ]
     },
@@ -10947,7 +10947,7 @@
     {
       "playlist": "for the girls driving 85",
       "sessionCount": 23,
-      "playCount": 962,
+      "playCount": 963,
       "firstObserved": 1789702255,
       "lastObserved": 1797066443,
       "typicalStartMinute": 1348,
@@ -11087,7 +11087,7 @@
         [
           660.0,
           660.0,
-          215.6,
+          219.1,
           0.0,
           0.0,
           0.0,
@@ -11638,7 +11638,7 @@
           165.0,
           165.0,
           172.6,
-          43.1,
+          46.5,
           0.0,
           0.0,
           0.0,
@@ -12028,16 +12028,16 @@
           "weekday": 5,
           "sessions": 1,
           "typicalStartMinute": 127,
-          "typicalDurationMinutes": 8,
+          "typicalDurationMinutes": 11,
           "confidence": "Low"
         }
       ],
       "recentSessions": [
         {
           "start": 1797066443,
-          "end": 1797066899,
-          "durationMinutes": 8,
-          "playCount": 1
+          "end": 1797067107,
+          "durationMinutes": 11,
+          "playCount": 2
         },
         {
           "start": 1796451253,
