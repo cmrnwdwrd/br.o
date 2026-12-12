@@ -1,23 +1,8 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-12T15:57:48.105684+00:00",
+  "updatedAt": "2026-12-12T16:12:50.571817+00:00",
   "lastSampleSource": "primary",
   "recentSamples": [
-    {
-      "timestamp": "2026-09-13T16:01:19.850327+00:00",
-      "listeners": 5,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-13T16:06:04.398518+00:00",
-      "listeners": 5,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-13T16:11:15.371232+00:00",
-      "listeners": 3,
-      "source": "primary"
-    },
     {
       "timestamp": "2026-09-13T16:16:07.192562+00:00",
       "listeners": 3,
@@ -77560,27 +77545,17 @@
     },
     {
       "timestamp": "2026-12-12T15:57:48.105684+00:00",
+      "listeners": 1,
+      "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-12T16:12:50.571817+00:00",
       "listeners": 1,
       "source": "primary"
     }
   ],
   "samples": [
     {
-      "timestamp": "2026-09-13T16:01:19.850327+00:00",
-      "listeners": 5,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-13T16:06:04.398518+00:00",
-      "listeners": 5,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-13T16:11:15.371232+00:00",
-      "listeners": 3,
-      "source": "primary"
-    },
-    {
       "timestamp": "2026-09-13T16:16:07.192562+00:00",
       "listeners": 3,
       "source": "primary"
@@ -155122,6 +155097,11 @@
     },
     {
       "timestamp": "2026-12-12T15:57:48.105684+00:00",
+      "listeners": 1,
+      "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-12T16:12:50.571817+00:00",
       "listeners": 1,
       "source": "primary"
     }
@@ -155170,10 +155150,10 @@
     {
       "date": "2026-09-13",
       "min": 1,
-      "max": 3,
-      "sum": 72,
-      "count": 68,
-      "avg": 1.0588235294117647
+      "max": 5,
+      "sum": 85,
+      "count": 71,
+      "avg": 1.1971830985915493
     }
   ],
   "hourBins": [
@@ -155242,8 +155222,8 @@
     },
     {
       "hour": 9,
-      "sum": 1047,
-      "count": 716,
+      "sum": 1048,
+      "count": 717,
       "min": 1,
       "max": 5
     },
