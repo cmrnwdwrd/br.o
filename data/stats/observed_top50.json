@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-13T02:12:50.724748+00:00",
+  "updatedAt": "2026-12-13T03:47:48.651270+00:00",
   "summary": {
-    "totalPlays": 32277,
+    "totalPlays": 32292,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797127785
+    "lastObserved": 1797133405
   },
   "topSongs": [
     {
@@ -483,6 +483,39 @@
       }
     },
     {
+      "artist": "Tally Hall",
+      "title": "The Bidding",
+      "album": "Marvin's Marvelous Mechanical Museum",
+      "count": 41,
+      "first": 1788927573,
+      "last": 1797132360,
+      "playlists": {
+        "1default": 41
+      }
+    },
+    {
+      "artist": "Radiohead",
+      "title": "If You Say the Word",
+      "album": "If You Say the Word",
+      "count": 41,
+      "first": 1789033884,
+      "last": 1797131868,
+      "playlists": {
+        "1default": 41
+      }
+    },
+    {
+      "artist": "boygenius, Julien Baker, Phoebe Bridgers, Lucy Dacus",
+      "title": "Not Strong Enough",
+      "album": "the record",
+      "count": 41,
+      "first": 1788986031,
+      "last": 1797131138,
+      "playlists": {
+        "1default": 41
+      }
+    },
+    {
       "artist": "Lil Darkie",
       "title": "THE FUTURE IS DARK",
       "album": "THE FUTURE IS DARK",
@@ -555,39 +588,6 @@
       "count": 41,
       "first": 1788965930,
       "last": 1797099563,
-      "playlists": {
-        "1default": 41
-      }
-    },
-    {
-      "artist": "Richy Mitch & The Coal Miners",
-      "title": "WET SOCKS",
-      "album": "Subliming",
-      "count": 41,
-      "first": 1788926758,
-      "last": 1797098849,
-      "playlists": {
-        "1default": 41
-      }
-    },
-    {
-      "artist": "N.E.R.D",
-      "title": "Run To The Sun",
-      "album": "In Search Of...",
-      "count": 41,
-      "first": 1788901564,
-      "last": 1797098097,
-      "playlists": {
-        "1default": 41
-      }
-    },
-    {
-      "artist": "Opium",
-      "title": "Dirge",
-      "album": "Dirge",
-      "count": 41,
-      "first": 1789064784,
-      "last": 1797091667,
       "playlists": {
         "1default": 41
       }
@@ -3250,19 +3250,19 @@
     },
     {
       "artist": "Radiohead",
-      "count": 122,
+      "count": 123,
       "first": 1788973066,
-      "last": 1796746834,
+      "last": 1797131868,
       "songs": [
         {
           "artist": "Radiohead",
           "title": "If You Say the Word",
           "album": "If You Say the Word",
-          "count": 40,
+          "count": 41,
           "first": 1789033884,
-          "last": 1796695287,
+          "last": 1797131868,
           "playlists": {
-            "1default": 40
+            "1default": 41
           }
         },
         {
@@ -7548,6 +7548,37 @@
       ]
     },
     {
+      "artist": "Jethro Tull",
+      "album": "Stand Up",
+      "count": 77,
+      "first": 1788947080,
+      "last": 1797131373,
+      "songs": [
+        {
+          "artist": "Jethro Tull",
+          "title": "Nothing Is Easy",
+          "album": "Stand Up",
+          "count": 39,
+          "first": 1788968380,
+          "last": 1796634240,
+          "playlists": {
+            "1default": 39
+          }
+        },
+        {
+          "artist": "Jethro Tull",
+          "title": "A New Day Yesterday",
+          "album": "Stand Up",
+          "count": 38,
+          "first": 1788947080,
+          "last": 1797131373,
+          "playlists": {
+            "1default": 38
+          }
+        }
+      ]
+    },
+    {
       "artist": "botch",
       "album": "pear",
       "count": 77,
@@ -7636,37 +7667,6 @@
           "last": 1796668572,
           "playlists": {
             "1default": 38
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Jethro Tull",
-      "album": "Stand Up",
-      "count": 76,
-      "first": 1788947080,
-      "last": 1796682522,
-      "songs": [
-        {
-          "artist": "Jethro Tull",
-          "title": "Nothing Is Easy",
-          "album": "Stand Up",
-          "count": 39,
-          "first": 1788968380,
-          "last": 1796634240,
-          "playlists": {
-            "1default": 39
-          }
-        },
-        {
-          "artist": "Jethro Tull",
-          "title": "A New Day Yesterday",
-          "album": "Stand Up",
-          "count": 37,
-          "first": 1788947080,
-          "last": 1796682522,
-          "playlists": {
-            "1default": 37
           }
         }
       ]
@@ -8226,9 +8226,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 14914,
+      "count": 14922,
       "first": 1788901564,
-      "last": 1797127785,
+      "last": 1797133405,
       "songs": [
         {
           "artist": "Tele Novella",
@@ -8604,9 +8604,9 @@
     },
     {
       "playlist": "throwbacks",
-      "count": 918,
+      "count": 925,
       "first": 1789263760,
-      "last": 1796585888,
+      "last": 1797133154,
       "songs": [
         {
           "artist": "JAY-Z, T.I., Kanye West, Lil Wayne",
@@ -8617,6 +8617,28 @@
           "last": 1794156370,
           "playlists": {
             "throwbacks": 5
+          }
+        },
+        {
+          "artist": "DMX",
+          "title": "Ruff Ryders' Anthem - Re-Recorded",
+          "album": "Greatest Hits with a Twist - Deluxe Edition",
+          "count": 4,
+          "first": 1789266646,
+          "last": 1797132129,
+          "playlists": {
+            "throwbacks": 4
+          }
+        },
+        {
+          "artist": "T.I.",
+          "title": "Whatever You Like",
+          "album": "Paper Trail",
+          "count": 4,
+          "first": 1789271875,
+          "last": 1797130888,
+          "playlists": {
+            "throwbacks": 4
           }
         },
         {
@@ -8637,28 +8659,6 @@
           "count": 4,
           "first": 1790531812,
           "last": 1796585265,
-          "playlists": {
-            "throwbacks": 4
-          }
-        },
-        {
-          "artist": "Jlin",
-          "title": "Never Created, Never Destroyed",
-          "album": "Black Origami",
-          "count": 4,
-          "first": 1789921656,
-          "last": 1796583675,
-          "playlists": {
-            "throwbacks": 4
-          }
-        },
-        {
-          "artist": "Little Beaver",
-          "title": "I Can Dig It Baby",
-          "album": "The Very Best Of Little Beaver",
-          "count": 4,
-          "first": 1789265031,
-          "last": 1796583322,
           "playlists": {
             "throwbacks": 4
           }
