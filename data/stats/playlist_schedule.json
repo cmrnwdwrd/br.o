@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T01:57:47.434090+00:00",
+  "updatedAt": "2026-12-13T02:12:50.763834+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1074,
-    "firstObserved": 1789351096,
-    "lastObserved": 1797123041
+    "sessionCount": 1075,
+    "firstObserved": 1789352088,
+    "lastObserved": 1797127480
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 402,
-      "playCount": 14164,
-      "firstObserved": 1789351096,
-      "lastObserved": 1797122457,
-      "typicalStartMinute": 386,
-      "typicalDurationMinutes": 51,
+      "sessionCount": 403,
+      "playCount": 14163,
+      "firstObserved": 1789352088,
+      "lastObserved": 1797127480,
+      "typicalStartMinute": 385,
+      "typicalDurationMinutes": 49,
       "confidence": "Low",
       "heatmapMinutes": [
         [
@@ -170,7 +170,7 @@
           2.5,
           29.1,
           2.0,
-          411.1,
+          420.3,
           0.0,
           0.0,
           0.0,
@@ -196,8 +196,8 @@
           720.0,
           720.0,
           720.0,
-          721.7,
-          752.9,
+          720.0,
+          738.1,
           759.3,
           736.6,
           157.2
@@ -771,7 +771,7 @@
           0.4,
           0.0,
           0.0,
-          112.9,
+          122.1,
           151.2,
           136.6,
           10.4,
@@ -872,8 +872,8 @@
           180.0,
           180.0,
           180.0,
-          181.7,
-          195.0,
+          180.0,
+          180.2,
           195.0,
           182.9,
           180.0,
@@ -1042,7 +1042,7 @@
           1,
           3,
           1,
-          11,
+          12,
           0,
           0,
           0,
@@ -1068,8 +1068,8 @@
           0,
           0,
           0,
-          1,
           0,
+          1,
           1,
           0,
           1
@@ -1113,8 +1113,8 @@
         },
         {
           "weekday": 5,
-          "sessions": 50,
-          "typicalStartMinute": 779,
+          "sessions": 51,
+          "typicalStartMinute": 837,
           "typicalDurationMinutes": 42,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797127480,
+          "end": 1797128031,
+          "durationMinutes": 9,
+          "playCount": 2
+        },
         {
           "start": 1797122457,
           "end": 1797123041,
@@ -1240,12 +1246,6 @@
           "end": 1796672411,
           "durationMinutes": 268,
           "playCount": 62
-        },
-        {
-          "start": 1796639354,
-          "end": 1796641944,
-          "durationMinutes": 43,
-          "playCount": 11
         }
       ]
     },
@@ -14552,11 +14552,11 @@
     {
       "playlist": "texting your situationship",
       "sessionCount": 19,
-      "playCount": 375,
+      "playCount": 376,
       "firstObserved": 1789858892,
       "lastObserved": 1797123041,
       "typicalStartMinute": 1045,
-      "typicalDurationMinutes": 69,
+      "typicalDurationMinutes": 73,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -14708,8 +14708,8 @@
           0.0,
           0.0,
           631.9,
-          690.9,
-          38.3,
+          691.2,
+          41.8,
           0.0,
           0.0,
           0.0,
@@ -15309,8 +15309,8 @@
           174.5,
           167.3,
           176.5,
-          172.5,
-          36.2,
+          172.8,
+          39.7,
           2.1,
           0.0,
           0.0,
@@ -15619,16 +15619,16 @@
           "weekday": 5,
           "sessions": 19,
           "typicalStartMinute": 1045,
-          "typicalDurationMinutes": 69,
+          "typicalDurationMinutes": 73,
           "confidence": "High"
         }
       ],
       "recentSessions": [
         {
           "start": 1797123041,
-          "end": 1797127182,
-          "durationMinutes": 69,
-          "playCount": 20
+          "end": 1797127409,
+          "durationMinutes": 73,
+          "playCount": 21
         },
         {
           "start": 1797121829,
