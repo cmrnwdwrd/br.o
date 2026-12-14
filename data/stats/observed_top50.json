@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-14T03:07:22.601150+00:00",
+  "updatedAt": "2026-12-14T03:12:25.622364+00:00",
   "summary": {
-    "totalPlays": 32604,
+    "totalPlays": 32606,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797217458
+    "lastObserved": 1797217830
   },
   "topSongs": [
     {
@@ -417,6 +417,17 @@
       }
     },
     {
+      "artist": "Olivia Rodrigo",
+      "title": "brutal",
+      "album": "SOUR",
+      "count": 42,
+      "first": 1789057000,
+      "last": 1797217686,
+      "playlists": {
+        "1default": 42
+      }
+    },
+    {
       "artist": "Bad Bad Hats",
       "title": "Walkman",
       "album": "Walkman",
@@ -577,17 +588,6 @@
       "count": 42,
       "first": 1789057143,
       "last": 1797198042,
-      "playlists": {
-        "1default": 42
-      }
-    },
-    {
-      "artist": "John Grant",
-      "title": "It Doesn't Matter to Him",
-      "album": "Pale Green Ghosts",
-      "count": 42,
-      "first": 1788964915,
-      "last": 1797155327,
       "playlists": {
         "1default": 42
       }
@@ -5411,6 +5411,58 @@
       ]
     },
     {
+      "artist": "Olivia Rodrigo",
+      "count": 80,
+      "first": 1789057000,
+      "last": 1797217686,
+      "songs": [
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "brutal",
+          "album": "SOUR",
+          "count": 42,
+          "first": 1789057000,
+          "last": 1797217686,
+          "playlists": {
+            "1default": 42
+          }
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "all-american bitch",
+          "album": "GUTS",
+          "count": 25,
+          "first": 1789081344,
+          "last": 1796774702,
+          "playlists": {
+            "anti-capitalist weekday afternoon #1": 25
+          }
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "bad idea right?",
+          "album": "GUTS",
+          "count": 11,
+          "first": 1789259545,
+          "last": 1797124559,
+          "playlists": {
+            "texting your situationship": 11
+          }
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "the grudge",
+          "album": "GUTS",
+          "count": 2,
+          "first": 1791696144,
+          "last": 1795327864,
+          "playlists": {
+            "sad girl no friends saturday": 2
+          }
+        }
+      ]
+    },
+    {
       "artist": "Yumi Zouma",
       "count": 80,
       "first": 1789054681,
@@ -5466,58 +5518,6 @@
           "last": 1797211666,
           "playlists": {
             "1default": 39
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Olivia Rodrigo",
-      "count": 79,
-      "first": 1789057000,
-      "last": 1797192956,
-      "songs": [
-        {
-          "artist": "Olivia Rodrigo",
-          "title": "brutal",
-          "album": "SOUR",
-          "count": 41,
-          "first": 1789057000,
-          "last": 1797192956,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Olivia Rodrigo",
-          "title": "all-american bitch",
-          "album": "GUTS",
-          "count": 25,
-          "first": 1789081344,
-          "last": 1796774702,
-          "playlists": {
-            "anti-capitalist weekday afternoon #1": 25
-          }
-        },
-        {
-          "artist": "Olivia Rodrigo",
-          "title": "bad idea right?",
-          "album": "GUTS",
-          "count": 11,
-          "first": 1789259545,
-          "last": 1797124559,
-          "playlists": {
-            "texting your situationship": 11
-          }
-        },
-        {
-          "artist": "Olivia Rodrigo",
-          "title": "the grudge",
-          "album": "GUTS",
-          "count": 2,
-          "first": 1791696144,
-          "last": 1795327864,
-          "playlists": {
-            "sad girl no friends saturday": 2
           }
         }
       ]
@@ -8205,9 +8205,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15109,
+      "count": 15111,
       "first": 1788901564,
-      "last": 1797217458,
+      "last": 1797217830,
       "songs": [
         {
           "artist": "Tele Novella",
