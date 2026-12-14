@@ -1,38 +1,8 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-14T06:17:16.158596+00:00",
-  "lastSampleSource": "primary",
+  "updatedAt": "2026-12-14T06:47:19.197049+00:00",
+  "lastSampleSource": "github-fallback",
   "recentSamples": [
-    {
-      "timestamp": "2026-09-15T06:22:20.237300+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:26:07.002372+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:31:13.451816+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:36:08.567652+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:41:10.535754+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:46:08.446647+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
     {
       "timestamp": "2026-09-15T06:51:10.289131+00:00",
       "listeners": 1,
@@ -75607,40 +75577,15 @@
       "timestamp": "2026-12-14T06:17:16.158596+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-14T06:47:19.197049+00:00",
+      "listeners": 1,
+      "source": "github-fallback"
     }
   ],
   "samples": [
     {
-      "timestamp": "2026-09-15T06:22:20.237300+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:26:07.002372+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:31:13.451816+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:36:08.567652+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:41:10.535754+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-15T06:46:08.446647+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
       "timestamp": "2026-09-15T06:51:10.289131+00:00",
       "listeners": 1,
       "source": "primary"
@@ -151214,6 +151159,11 @@
       "timestamp": "2026-12-14T06:17:16.158596+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-14T06:47:19.197049+00:00",
+      "listeners": 1,
+      "source": "github-fallback"
     }
   ],
   "dailySummaries": [
@@ -151277,8 +151227,8 @@
       "date": "2026-09-15",
       "min": 1,
       "max": 1,
-      "sum": 4,
-      "count": 4,
+      "sum": 10,
+      "count": 10,
       "avg": 1.0
     }
   ],
@@ -151446,8 +151396,8 @@
     },
     {
       "hour": 23,
-      "sum": 807,
-      "count": 675,
+      "sum": 808,
+      "count": 676,
       "min": 1,
       "max": 4
     }
