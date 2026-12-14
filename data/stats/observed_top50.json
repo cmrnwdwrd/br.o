@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-14T13:47:17.515907+00:00",
+  "updatedAt": "2026-12-14T14:12:28.666502+00:00",
   "summary": {
-    "totalPlays": 32771,
+    "totalPlays": 32777,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797255964
+    "lastObserved": 1797257528
   },
   "topSongs": [
     {
@@ -472,6 +472,17 @@
       }
     },
     {
+      "artist": "Cage The Elephant",
+      "title": "Social Cues",
+      "album": "Social Cues",
+      "count": 42,
+      "first": 1788990244,
+      "last": 1797256164,
+      "playlists": {
+        "1default": 42
+      }
+    },
+    {
       "artist": "Lil Darkie",
       "title": "THE FUTURE IS DARK",
       "album": "THE FUTURE IS DARK",
@@ -578,17 +589,6 @@
       "count": 42,
       "first": 1789033065,
       "last": 1797218918,
-      "playlists": {
-        "1default": 42
-      }
-    },
-    {
-      "artist": "Sjowgren",
-      "title": "Now & Then",
-      "album": "Now & Then",
-      "count": 42,
-      "first": 1788965724,
-      "last": 1797218167,
       "playlists": {
         "1default": 42
       }
@@ -3932,19 +3932,19 @@
     },
     {
       "artist": "Cage The Elephant",
-      "count": 99,
+      "count": 100,
       "first": 1788928254,
-      "last": 1797087913,
+      "last": 1797256164,
       "songs": [
         {
           "artist": "Cage The Elephant",
           "title": "Social Cues",
           "album": "Social Cues",
-          "count": 41,
+          "count": 42,
           "first": 1788990244,
-          "last": 1797087913,
+          "last": 1797256164,
           "playlists": {
-            "1default": 41
+            "1default": 42
           }
         },
         {
@@ -8206,9 +8206,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15232,
+      "count": 15234,
       "first": 1788901564,
-      "last": 1797255734,
+      "last": 1797256726,
       "songs": [
         {
           "artist": "Tele Novella",
@@ -8395,10 +8395,21 @@
     },
     {
       "playlist": "carhartts",
-      "count": 1514,
+      "count": 1518,
       "first": 1788955289,
-      "last": 1797255964,
+      "last": 1797257528,
       "songs": [
+        {
+          "artist": "ROLE MODEL",
+          "title": "notice me - acoustic",
+          "album": "notice me (acoustic)",
+          "count": 6,
+          "first": 1789565780,
+          "last": 1797257135,
+          "playlists": {
+            "carhartts": 6
+          }
+        },
         {
           "artist": "Hollow Coves",
           "title": "The Woods - Acoustic",
@@ -8411,45 +8422,34 @@
           }
         },
         {
+          "artist": "Ray LaMontagne",
+          "title": "Jolene",
+          "album": "Trouble",
+          "count": 5,
+          "first": 1788958330,
+          "last": 1797256884,
+          "playlists": {
+            "carhartts": 5
+          }
+        },
+        {
+          "artist": "M83",
+          "title": "Wait",
+          "album": "Hurry Up, We're Dreaming",
+          "count": 5,
+          "first": 1790083106,
+          "last": 1797256383,
+          "playlists": {
+            "carhartts": 5
+          }
+        },
+        {
           "artist": "Noah Pope",
           "title": "Closer",
           "album": "Closer",
           "count": 5,
           "first": 1790252635,
           "last": 1797254571,
-          "playlists": {
-            "carhartts": 5
-          }
-        },
-        {
-          "artist": "Lord Huron, Allison Ponthier",
-          "title": "I Lied (with Allison Ponthier)",
-          "album": "Long Lost",
-          "count": 5,
-          "first": 1789475217,
-          "last": 1797253876,
-          "playlists": {
-            "carhartts": 5
-          }
-        },
-        {
-          "artist": "The Paper Kites",
-          "title": "Paint",
-          "album": "Young North - EP",
-          "count": 5,
-          "first": 1788958139,
-          "last": 1796739295,
-          "playlists": {
-            "carhartts": 5
-          }
-        },
-        {
-          "artist": "Ryn Weaver",
-          "title": "Pierre",
-          "album": "The Fool",
-          "count": 5,
-          "first": 1788959882,
-          "last": 1796738590,
           "playlists": {
             "carhartts": 5
           }
