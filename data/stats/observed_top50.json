@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-14T04:27:20.170941+00:00",
+  "updatedAt": "2026-12-14T04:52:20.689757+00:00",
   "summary": {
-    "totalPlays": 32627,
+    "totalPlays": 32634,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797222410
+    "lastObserved": 1797223853
   },
   "topSongs": [
     {
@@ -428,6 +428,28 @@
       }
     },
     {
+      "artist": "Sexy Coyote",
+      "title": "Run, Rabbit, Run",
+      "album": "Dead",
+      "count": 42,
+      "first": 1788921570,
+      "last": 1797223614,
+      "playlists": {
+        "1default": 42
+      }
+    },
+    {
+      "artist": "Opium",
+      "title": "Dirge",
+      "album": "Dirge",
+      "count": 42,
+      "first": 1789064784,
+      "last": 1797222592,
+      "playlists": {
+        "1default": 42
+      }
+    },
+    {
       "artist": "The Ephinjis",
       "title": "Hot to Go!",
       "album": "Hot to Go!",
@@ -566,28 +588,6 @@
       "count": 42,
       "first": 1789057927,
       "last": 1797206430,
-      "playlists": {
-        "1default": 42
-      }
-    },
-    {
-      "artist": "Tennis",
-      "title": "Need Your Love",
-      "album": "Swimmer",
-      "count": 42,
-      "first": 1789058225,
-      "last": 1797206021,
-      "playlists": {
-        "1default": 42
-      }
-    },
-    {
-      "artist": "isobel",
-      "title": "laundry",
-      "album": "laundry",
-      "count": 42,
-      "first": 1788902953,
-      "last": 1797205264,
       "playlists": {
         "1default": 42
       }
@@ -1636,10 +1636,21 @@
     },
     {
       "artist": "Opium",
-      "count": 313,
+      "count": 314,
       "first": 1788927400,
-      "last": 1797217071,
+      "last": 1797222592,
       "songs": [
+        {
+          "artist": "Opium",
+          "title": "Dirge",
+          "album": "Dirge",
+          "count": 42,
+          "first": 1789064784,
+          "last": 1797222592,
+          "playlists": {
+            "1default": 42
+          }
+        },
         {
           "artist": "Opium",
           "title": "Brainsick",
@@ -1647,17 +1658,6 @@
           "count": 41,
           "first": 1789063255,
           "last": 1797217071,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Dirge",
-          "album": "Dirge",
-          "count": 41,
-          "first": 1789064784,
-          "last": 1797091667,
           "playlists": {
             "1default": 41
           }
@@ -2859,19 +2859,19 @@
     },
     {
       "artist": "Sexy Coyote",
-      "count": 156,
+      "count": 157,
       "first": 1788917492,
-      "last": 1797203778,
+      "last": 1797223614,
       "songs": [
         {
           "artist": "Sexy Coyote",
           "title": "Run, Rabbit, Run",
           "album": "Dead",
-          "count": 41,
+          "count": 42,
           "first": 1788921570,
-          "last": 1797088133,
+          "last": 1797223614,
           "playlists": {
-            "1default": 41
+            "1default": 42
           }
         },
         {
@@ -6474,19 +6474,19 @@
     {
       "artist": "Sexy Coyote",
       "album": "Dead",
-      "count": 117,
+      "count": 118,
       "first": 1788917492,
-      "last": 1797203778,
+      "last": 1797223614,
       "songs": [
         {
           "artist": "Sexy Coyote",
           "title": "Run, Rabbit, Run",
           "album": "Dead",
-          "count": 41,
+          "count": 42,
           "first": 1788921570,
-          "last": 1797088133,
+          "last": 1797223614,
           "playlists": {
-            "1default": 41
+            "1default": 42
           }
         },
         {
@@ -8205,9 +8205,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15132,
+      "count": 15139,
       "first": 1788901564,
-      "last": 1797222410,
+      "last": 1797223853,
       "songs": [
         {
           "artist": "Tele Novella",
