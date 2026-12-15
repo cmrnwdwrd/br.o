@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-15T20:42:26.801862+00:00",
+  "updatedAt": "2026-12-15T22:02:22.112046+00:00",
   "summary": {
-    "totalPlays": 33222,
+    "totalPlays": 33236,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797367194
+    "lastObserved": 1797371944
   },
   "topSongs": [
     {
@@ -314,6 +314,18 @@
       }
     },
     {
+      "artist": "Weezer",
+      "title": "Say It Ain't So",
+      "album": "Weezer",
+      "count": 46,
+      "first": 1788946510,
+      "last": 1797370281,
+      "playlists": {
+        "1default": 42,
+        "jack johnson hackiesack friday afternoon": 4
+      }
+    },
+    {
       "artist": "Meeting House",
       "title": "Black Clouds",
       "album": "Couch Surfer",
@@ -346,18 +358,6 @@
       "last": 1797309479,
       "playlists": {
         "1default": 45
-      }
-    },
-    {
-      "artist": "Weezer",
-      "title": "Say It Ain't So",
-      "album": "Weezer",
-      "count": 45,
-      "first": 1788946510,
-      "last": 1797254826,
-      "playlists": {
-        "1default": 41,
-        "jack johnson hackiesack friday afternoon": 4
       }
     },
     {
@@ -458,6 +458,17 @@
       "playlists": {
         "1default": 41,
         "country music was never for republicans": 3
+      }
+    },
+    {
+      "artist": "The Ephinjis",
+      "title": "Hot to Go!",
+      "album": "Hot to Go!",
+      "count": 43,
+      "first": 1789033065,
+      "last": 1797369381,
+      "playlists": {
+        "1default": 43
       }
     },
     {
@@ -577,17 +588,6 @@
       "count": 43,
       "first": 1788991170,
       "last": 1797333233,
-      "playlists": {
-        "1default": 43
-      }
-    },
-    {
-      "artist": "Lil Darkie",
-      "title": "LA LA UNDERBELLY",
-      "album": "SWAMP",
-      "count": 43,
-      "first": 1789058454,
-      "last": 1797311586,
       "playlists": {
         "1default": 43
       }
@@ -2911,10 +2911,21 @@
     },
     {
       "artist": "Psychedelic Porn Crumpets",
-      "count": 155,
+      "count": 156,
       "first": 1788915065,
-      "last": 1797361538,
+      "last": 1797370079,
       "songs": [
+        {
+          "artist": "Psychedelic Porn Crumpets",
+          "title": "Tally-Ho",
+          "album": "Tally-Ho",
+          "count": 40,
+          "first": 1789085431,
+          "last": 1797370079,
+          "playlists": {
+            "1default": 40
+          }
+        },
         {
           "artist": "Psychedelic Porn Crumpets",
           "title": "Mr. Prism",
@@ -2924,17 +2935,6 @@
           "last": 1797361538,
           "playlists": {
             "1default": 40
-          }
-        },
-        {
-          "artist": "Psychedelic Porn Crumpets",
-          "title": "Tally-Ho",
-          "album": "Tally-Ho",
-          "count": 39,
-          "first": 1789085431,
-          "last": 1797267729,
-          "playlists": {
-            "1default": 39
           }
         },
         {
@@ -3111,19 +3111,19 @@
     },
     {
       "artist": "Weezer",
-      "count": 131,
+      "count": 132,
       "first": 1788946510,
-      "last": 1797360622,
+      "last": 1797370281,
       "songs": [
         {
           "artist": "Weezer",
           "title": "Say It Ain't So",
           "album": "Weezer",
-          "count": 45,
+          "count": 46,
           "first": 1788946510,
-          "last": 1797254826,
+          "last": 1797370281,
           "playlists": {
-            "1default": 41,
+            "1default": 42,
             "jack johnson hackiesack friday afternoon": 4
           }
         },
@@ -3312,6 +3312,47 @@
       ]
     },
     {
+      "artist": "The Ephinjis",
+      "count": 125,
+      "first": 1788973998,
+      "last": 1797369381,
+      "songs": [
+        {
+          "artist": "The Ephinjis",
+          "title": "Knives",
+          "album": "Knives",
+          "count": 44,
+          "first": 1788973998,
+          "last": 1797309829,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "The Ephinjis",
+          "title": "Hot to Go!",
+          "album": "Hot to Go!",
+          "count": 43,
+          "first": 1789033065,
+          "last": 1797369381,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "The Ephinjis",
+          "title": "Humungus Fungus",
+          "album": "Part V",
+          "count": 38,
+          "first": 1789226629,
+          "last": 1797362218,
+          "playlists": {
+            "1default": 38
+          }
+        }
+      ]
+    },
+    {
       "artist": "The Salesmen",
       "count": 125,
       "first": 1788917230,
@@ -3348,47 +3389,6 @@
           "last": 1797318691,
           "playlists": {
             "1default": 40
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Ephinjis",
-      "count": 124,
-      "first": 1788973998,
-      "last": 1797362218,
-      "songs": [
-        {
-          "artist": "The Ephinjis",
-          "title": "Knives",
-          "album": "Knives",
-          "count": 44,
-          "first": 1788973998,
-          "last": 1797309829,
-          "playlists": {
-            "1default": 44
-          }
-        },
-        {
-          "artist": "The Ephinjis",
-          "title": "Hot to Go!",
-          "album": "Hot to Go!",
-          "count": 42,
-          "first": 1789033065,
-          "last": 1797218918,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "The Ephinjis",
-          "title": "Humungus Fungus",
-          "album": "Part V",
-          "count": 38,
-          "first": 1789226629,
-          "last": 1797362218,
-          "playlists": {
-            "1default": 38
           }
         }
       ]
@@ -3435,6 +3435,47 @@
       ]
     },
     {
+      "artist": "Jesus Christ Taxi Driver",
+      "count": 122,
+      "first": 1788919863,
+      "last": 1797370831,
+      "songs": [
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Pawn Shop Prada",
+          "album": "Lick My Soul",
+          "count": 42,
+          "first": 1788919863,
+          "last": 1797283559,
+          "playlists": {
+            "1default": 42
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "STUPIDMOTHERFUCKER",
+          "album": "Lick My Soul",
+          "count": 41,
+          "first": 1788989164,
+          "last": 1797219471,
+          "playlists": {
+            "1default": 41
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Diabolical Catholic",
+          "album": "Lick My Soul",
+          "count": 39,
+          "first": 1789139069,
+          "last": 1797370831,
+          "playlists": {
+            "1default": 39
+          }
+        }
+      ]
+    },
+    {
       "artist": "Your Smith",
       "count": 121,
       "first": 1788947368,
@@ -3469,47 +3510,6 @@
           "count": 38,
           "first": 1789086174,
           "last": 1797088346,
-          "playlists": {
-            "1default": 38
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Jesus Christ Taxi Driver",
-      "count": 121,
-      "first": 1788919863,
-      "last": 1797283559,
-      "songs": [
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Pawn Shop Prada",
-          "album": "Lick My Soul",
-          "count": 42,
-          "first": 1788919863,
-          "last": 1797283559,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "STUPIDMOTHERFUCKER",
-          "album": "Lick My Soul",
-          "count": 41,
-          "first": 1788989164,
-          "last": 1797219471,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Diabolical Catholic",
-          "album": "Lick My Soul",
-          "count": 38,
-          "first": 1789139069,
-          "last": 1797226791,
           "playlists": {
             "1default": 38
           }
@@ -6267,6 +6267,48 @@
       ]
     },
     {
+      "artist": "Jesus Christ Taxi Driver",
+      "album": "Lick My Soul",
+      "count": 122,
+      "first": 1788919863,
+      "last": 1797370831,
+      "songs": [
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Pawn Shop Prada",
+          "album": "Lick My Soul",
+          "count": 42,
+          "first": 1788919863,
+          "last": 1797283559,
+          "playlists": {
+            "1default": 42
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "STUPIDMOTHERFUCKER",
+          "album": "Lick My Soul",
+          "count": 41,
+          "first": 1788989164,
+          "last": 1797219471,
+          "playlists": {
+            "1default": 41
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Diabolical Catholic",
+          "album": "Lick My Soul",
+          "count": 39,
+          "first": 1789139069,
+          "last": 1797370831,
+          "playlists": {
+            "1default": 39
+          }
+        }
+      ]
+    },
+    {
       "artist": "Your Smith",
       "album": "Bad Habit",
       "count": 121,
@@ -6302,48 +6344,6 @@
           "count": 38,
           "first": 1789086174,
           "last": 1797088346,
-          "playlists": {
-            "1default": 38
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Jesus Christ Taxi Driver",
-      "album": "Lick My Soul",
-      "count": 121,
-      "first": 1788919863,
-      "last": 1797283559,
-      "songs": [
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Pawn Shop Prada",
-          "album": "Lick My Soul",
-          "count": 42,
-          "first": 1788919863,
-          "last": 1797283559,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "STUPIDMOTHERFUCKER",
-          "album": "Lick My Soul",
-          "count": 41,
-          "first": 1788989164,
-          "last": 1797219471,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Diabolical Catholic",
-          "album": "Lick My Soul",
-          "count": 38,
-          "first": 1789139069,
-          "last": 1797226791,
           "playlists": {
             "1default": 38
           }
@@ -8094,9 +8094,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15543,
+      "count": 15557,
       "first": 1788901564,
-      "last": 1797367194,
+      "last": 1797371944,
       "songs": [
         {
           "artist": "Tele Novella",
