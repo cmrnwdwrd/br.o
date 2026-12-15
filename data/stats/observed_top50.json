@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-15T19:27:32.592972+00:00",
+  "updatedAt": "2026-12-15T20:37:25.163486+00:00",
   "summary": {
-    "totalPlays": 33207,
+    "totalPlays": 33221,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797362698
+    "lastObserved": 1797366891
   },
   "topSongs": [
     {
@@ -98,14 +98,26 @@
       }
     },
     {
+      "artist": "Viagra Boys",
+      "title": "Worms",
+      "album": "Street Worms",
+      "count": 65,
+      "first": 1788991593,
+      "last": 1797364299,
+      "playlists": {
+        "1default": 47,
+        "anti-capitalist weekday afternoon #1": 18
+      }
+    },
+    {
       "artist": "Colfax Speed Queen",
       "title": "Jesus Loves Rock N' Roll",
       "album": "Satisfaction Intended",
-      "count": 64,
+      "count": 65,
       "first": 1788926155,
-      "last": 1797261595,
+      "last": 1797363805,
       "playlists": {
-        "1default": 50,
+        "1default": 51,
         "anti-capitalist weekday afternoon #1": 14
       }
     },
@@ -119,18 +131,6 @@
       "playlists": {
         "1default": 47,
         "anti-capitalist weekday afternoon #1": 17
-      }
-    },
-    {
-      "artist": "Viagra Boys",
-      "title": "Worms",
-      "album": "Street Worms",
-      "count": 64,
-      "first": 1788991593,
-      "last": 1797207934,
-      "playlists": {
-        "1default": 46,
-        "anti-capitalist weekday afternoon #1": 18
       }
     },
     {
@@ -461,6 +461,17 @@
       }
     },
     {
+      "artist": "Kate Bollinger",
+      "title": "A Couple Things",
+      "album": "A word becomes a sound",
+      "count": 43,
+      "first": 1788915657,
+      "last": 1797365249,
+      "playlists": {
+        "1default": 43
+      }
+    },
+    {
       "artist": "Fine Young Cannibals",
       "title": "Good Thing",
       "album": "The Raw & The Cooked",
@@ -577,17 +588,6 @@
       "count": 43,
       "first": 1789058454,
       "last": 1797311586,
-      "playlists": {
-        "1default": 43
-      }
-    },
-    {
-      "artist": "Opium",
-      "title": "Dirge",
-      "album": "Dirge",
-      "count": 43,
-      "first": 1789064784,
-      "last": 1797307741,
       "playlists": {
         "1default": 43
       }
@@ -1636,9 +1636,9 @@
     },
     {
       "artist": "Opium",
-      "count": 323,
+      "count": 324,
       "first": 1788927400,
-      "last": 1797353803,
+      "last": 1797366314,
       "songs": [
         {
           "artist": "Opium",
@@ -1649,6 +1649,17 @@
           "last": 1797307741,
           "playlists": {
             "1default": 43
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Rainfall",
+          "album": "PHANTOMS",
+          "count": 42,
+          "first": 1789064095,
+          "last": 1797366314,
+          "playlists": {
+            "1default": 42
           }
         },
         {
@@ -1669,17 +1680,6 @@
           "count": 41,
           "first": 1789109880,
           "last": 1797342364,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Rainfall",
-          "album": "PHANTOMS",
-          "count": 41,
-          "first": 1789064095,
-          "last": 1797236665,
           "playlists": {
             "1default": 41
           }
@@ -3059,10 +3059,21 @@
     },
     {
       "artist": "The Cranberries",
-      "count": 135,
+      "count": 136,
       "first": 1788916461,
-      "last": 1797335661,
+      "last": 1797366584,
       "songs": [
+        {
+          "artist": "The Cranberries",
+          "title": "Zombie",
+          "album": "No Need To Argue",
+          "count": 41,
+          "first": 1788916461,
+          "last": 1797366584,
+          "playlists": {
+            "1default": 41
+          }
+        },
         {
           "artist": "The Cranberries",
           "title": "Linger",
@@ -3083,17 +3094,6 @@
           "last": 1797305717,
           "playlists": {
             "1default": 41
-          }
-        },
-        {
-          "artist": "The Cranberries",
-          "title": "Zombie",
-          "album": "No Need To Argue",
-          "count": 40,
-          "first": 1788916461,
-          "last": 1797290360,
-          "playlists": {
-            "1default": 40
           }
         },
         {
@@ -5271,6 +5271,36 @@
       ]
     },
     {
+      "artist": "Kate Bollinger",
+      "count": 82,
+      "first": 1788915657,
+      "last": 1797365249,
+      "songs": [
+        {
+          "artist": "Kate Bollinger",
+          "title": "A Couple Things",
+          "album": "A word becomes a sound",
+          "count": 43,
+          "first": 1788915657,
+          "last": 1797365249,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Kate Bollinger",
+          "title": "Talk About It",
+          "album": "Talk About It (B-Side)",
+          "count": 39,
+          "first": 1788983449,
+          "last": 1797248764,
+          "playlists": {
+            "1default": 39
+          }
+        }
+      ]
+    },
+    {
       "artist": "Jay Som",
       "count": 82,
       "first": 1789069956,
@@ -5370,58 +5400,6 @@
           }
         }
       ]
-    },
-    {
-      "artist": "Olivia Rodrigo",
-      "count": 81,
-      "first": 1789057000,
-      "last": 1797349723,
-      "songs": [
-        {
-          "artist": "Olivia Rodrigo",
-          "title": "brutal",
-          "album": "SOUR",
-          "count": 43,
-          "first": 1789057000,
-          "last": 1797349723,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Olivia Rodrigo",
-          "title": "all-american bitch",
-          "album": "GUTS",
-          "count": 25,
-          "first": 1789081344,
-          "last": 1796774702,
-          "playlists": {
-            "anti-capitalist weekday afternoon #1": 25
-          }
-        },
-        {
-          "artist": "Olivia Rodrigo",
-          "title": "bad idea right?",
-          "album": "GUTS",
-          "count": 11,
-          "first": 1789259545,
-          "last": 1797124559,
-          "playlists": {
-            "texting your situationship": 11
-          }
-        },
-        {
-          "artist": "Olivia Rodrigo",
-          "title": "the grudge",
-          "album": "GUTS",
-          "count": 2,
-          "first": 1791696144,
-          "last": 1795327864,
-          "playlists": {
-            "sad girl no friends saturday": 2
-          }
-        }
-      ]
     }
   ],
   "topAlbums": [
@@ -5503,10 +5481,21 @@
     {
       "artist": "Opium",
       "album": "PHANTOMS",
-      "count": 239,
+      "count": 240,
       "first": 1788927400,
-      "last": 1797353803,
+      "last": 1797366314,
       "songs": [
+        {
+          "artist": "Opium",
+          "title": "Rainfall",
+          "album": "PHANTOMS",
+          "count": 42,
+          "first": 1789064095,
+          "last": 1797366314,
+          "playlists": {
+            "1default": 42
+          }
+        },
         {
           "artist": "Opium",
           "title": "No Pulse",
@@ -5525,17 +5514,6 @@
           "count": 41,
           "first": 1789109880,
           "last": 1797342364,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Rainfall",
-          "album": "PHANTOMS",
-          "count": 41,
-          "first": 1789064095,
-          "last": 1797236665,
           "playlists": {
             "1default": 41
           }
@@ -8092,22 +8070,22 @@
       ]
     },
     {
-      "artist": "Colfax Speed Queen",
-      "album": "Satisfaction Intended",
-      "count": 64,
-      "first": 1788926155,
-      "last": 1797261595,
+      "artist": "Viagra Boys",
+      "album": "Street Worms",
+      "count": 65,
+      "first": 1788991593,
+      "last": 1797364299,
       "songs": [
         {
-          "artist": "Colfax Speed Queen",
-          "title": "Jesus Loves Rock N' Roll",
-          "album": "Satisfaction Intended",
-          "count": 64,
-          "first": 1788926155,
-          "last": 1797261595,
+          "artist": "Viagra Boys",
+          "title": "Worms",
+          "album": "Street Worms",
+          "count": 65,
+          "first": 1788991593,
+          "last": 1797364299,
           "playlists": {
-            "1default": 50,
-            "anti-capitalist weekday afternoon #1": 14
+            "1default": 47,
+            "anti-capitalist weekday afternoon #1": 18
           }
         }
       ]
@@ -8116,9 +8094,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15528,
+      "count": 15542,
       "first": 1788901564,
-      "last": 1797362698,
+      "last": 1797366891,
       "songs": [
         {
           "artist": "Tele Novella",
@@ -8135,11 +8113,11 @@
           "artist": "Colfax Speed Queen",
           "title": "Jesus Loves Rock N' Roll",
           "album": "Satisfaction Intended",
-          "count": 50,
+          "count": 51,
           "first": 1788926155,
-          "last": 1797261595,
+          "last": 1797363805,
           "playlists": {
-            "1default": 50
+            "1default": 51
           }
         },
         {
