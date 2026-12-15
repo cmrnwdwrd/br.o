@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-15T22:02:22.112046+00:00",
+  "updatedAt": "2026-12-15T22:42:26.174016+00:00",
   "summary": {
-    "totalPlays": 33236,
+    "totalPlays": 33248,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797371944
+    "lastObserved": 1797374370
   },
   "topSongs": [
     {
@@ -194,6 +194,18 @@
       }
     },
     {
+      "artist": "Nat & Alex Wolff",
+      "title": "Rollin' Around",
+      "album": "Public Places",
+      "count": 52,
+      "first": 1788971807,
+      "last": 1797373271,
+      "playlists": {
+        "1default": 45,
+        "texting your situationship": 7
+      }
+    },
+    {
       "artist": "Mallory Graham",
       "title": "MOP",
       "album": "MOP",
@@ -215,18 +227,6 @@
       "playlists": {
         "1default": 45,
         "landlockd surfrock": 6
-      }
-    },
-    {
-      "artist": "Nat & Alex Wolff",
-      "title": "Rollin' Around",
-      "album": "Public Places",
-      "count": 51,
-      "first": 1788971807,
-      "last": 1797126535,
-      "playlists": {
-        "1default": 44,
-        "texting your situationship": 7
       }
     },
     {
@@ -2859,9 +2859,9 @@
     },
     {
       "artist": "Sexy Coyote",
-      "count": 161,
+      "count": 162,
       "first": 1788917492,
-      "last": 1797367194,
+      "last": 1797374370,
       "songs": [
         {
           "artist": "Sexy Coyote",
@@ -2887,22 +2887,22 @@
         },
         {
           "artist": "Sexy Coyote",
+          "title": "DEAD (Yeah!)",
+          "album": "Dead",
+          "count": 40,
+          "first": 1789224883,
+          "last": 1797374370,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "Sexy Coyote",
           "title": "What's for Dinner????",
           "album": "Dead",
           "count": 39,
           "first": 1788917492,
           "last": 1797348492,
-          "playlists": {
-            "1default": 39
-          }
-        },
-        {
-          "artist": "Sexy Coyote",
-          "title": "DEAD (Yeah!)",
-          "album": "Dead",
-          "count": 39,
-          "first": 1789224883,
-          "last": 1797203778,
           "playlists": {
             "1default": 39
           }
@@ -5107,6 +5107,58 @@
       ]
     },
     {
+      "artist": "Pixies",
+      "count": 85,
+      "first": 1788972865,
+      "last": 1797372164,
+      "songs": [
+        {
+          "artist": "Pixies",
+          "title": "Debaser",
+          "album": "Doolittle",
+          "count": 41,
+          "first": 1789214521,
+          "last": 1797372164,
+          "playlists": {
+            "1default": 41
+          }
+        },
+        {
+          "artist": "Pixies",
+          "title": "Here Comes Your Man",
+          "album": "Doolittle",
+          "count": 40,
+          "first": 1788972865,
+          "last": 1797260989,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "Pixies",
+          "title": "Where Is My Mind? - 2007 Remaster",
+          "album": "Surfer Rosa (2007 Remaster)",
+          "count": 3,
+          "first": 1790484376,
+          "last": 1794725497,
+          "playlists": {
+            "sad girl no friends saturday": 3
+          }
+        },
+        {
+          "artist": "Pixies",
+          "title": "Wave Of Mutilation",
+          "album": "Doolittle",
+          "count": 1,
+          "first": 1792298434,
+          "last": 1792298434,
+          "playlists": {
+            "sad girl no friends saturday": 1
+          }
+        }
+      ]
+    },
+    {
       "artist": "Orion Sun",
       "count": 85,
       "first": 1788985030,
@@ -5184,58 +5236,6 @@
           "last": 1795321200,
           "playlists": {
             "throwbacks": 2
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Pixies",
-      "count": 84,
-      "first": 1788972865,
-      "last": 1797260989,
-      "songs": [
-        {
-          "artist": "Pixies",
-          "title": "Here Comes Your Man",
-          "album": "Doolittle",
-          "count": 40,
-          "first": 1788972865,
-          "last": 1797260989,
-          "playlists": {
-            "1default": 40
-          }
-        },
-        {
-          "artist": "Pixies",
-          "title": "Debaser",
-          "album": "Doolittle",
-          "count": 40,
-          "first": 1789214521,
-          "last": 1797084138,
-          "playlists": {
-            "1default": 40
-          }
-        },
-        {
-          "artist": "Pixies",
-          "title": "Where Is My Mind? - 2007 Remaster",
-          "album": "Surfer Rosa (2007 Remaster)",
-          "count": 3,
-          "first": 1790484376,
-          "last": 1794725497,
-          "playlists": {
-            "sad girl no friends saturday": 3
-          }
-        },
-        {
-          "artist": "Pixies",
-          "title": "Wave Of Mutilation",
-          "album": "Doolittle",
-          "count": 1,
-          "first": 1792298434,
-          "last": 1792298434,
-          "playlists": {
-            "sad girl no friends saturday": 1
           }
         }
       ]
@@ -6309,6 +6309,48 @@
       ]
     },
     {
+      "artist": "Sexy Coyote",
+      "album": "Dead",
+      "count": 121,
+      "first": 1788917492,
+      "last": 1797374370,
+      "songs": [
+        {
+          "artist": "Sexy Coyote",
+          "title": "Run, Rabbit, Run",
+          "album": "Dead",
+          "count": 42,
+          "first": 1788921570,
+          "last": 1797223614,
+          "playlists": {
+            "1default": 42
+          }
+        },
+        {
+          "artist": "Sexy Coyote",
+          "title": "DEAD (Yeah!)",
+          "album": "Dead",
+          "count": 40,
+          "first": 1789224883,
+          "last": 1797374370,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "Sexy Coyote",
+          "title": "What's for Dinner????",
+          "album": "Dead",
+          "count": 39,
+          "first": 1788917492,
+          "last": 1797348492,
+          "playlists": {
+            "1default": 39
+          }
+        }
+      ]
+    },
+    {
       "artist": "Your Smith",
       "album": "Bad Habit",
       "count": 121,
@@ -6346,48 +6388,6 @@
           "last": 1797088346,
           "playlists": {
             "1default": 38
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Sexy Coyote",
-      "album": "Dead",
-      "count": 120,
-      "first": 1788917492,
-      "last": 1797348492,
-      "songs": [
-        {
-          "artist": "Sexy Coyote",
-          "title": "Run, Rabbit, Run",
-          "album": "Dead",
-          "count": 42,
-          "first": 1788921570,
-          "last": 1797223614,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Sexy Coyote",
-          "title": "What's for Dinner????",
-          "album": "Dead",
-          "count": 39,
-          "first": 1788917492,
-          "last": 1797348492,
-          "playlists": {
-            "1default": 39
-          }
-        },
-        {
-          "artist": "Sexy Coyote",
-          "title": "DEAD (Yeah!)",
-          "album": "Dead",
-          "count": 39,
-          "first": 1789224883,
-          "last": 1797203778,
-          "playlists": {
-            "1default": 39
           }
         }
       ]
@@ -7281,6 +7281,48 @@
       ]
     },
     {
+      "artist": "Pixies",
+      "album": "Doolittle",
+      "count": 82,
+      "first": 1788972865,
+      "last": 1797372164,
+      "songs": [
+        {
+          "artist": "Pixies",
+          "title": "Debaser",
+          "album": "Doolittle",
+          "count": 41,
+          "first": 1789214521,
+          "last": 1797372164,
+          "playlists": {
+            "1default": 41
+          }
+        },
+        {
+          "artist": "Pixies",
+          "title": "Here Comes Your Man",
+          "album": "Doolittle",
+          "count": 40,
+          "first": 1788972865,
+          "last": 1797260989,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "Pixies",
+          "title": "Wave Of Mutilation",
+          "album": "Doolittle",
+          "count": 1,
+          "first": 1792298434,
+          "last": 1792298434,
+          "playlists": {
+            "sad girl no friends saturday": 1
+          }
+        }
+      ]
+    },
+    {
       "artist": "Sjowgren",
       "album": "win'20",
       "count": 82,
@@ -7369,48 +7411,6 @@
           "last": 1797245675,
           "playlists": {
             "1default": 39
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Pixies",
-      "album": "Doolittle",
-      "count": 81,
-      "first": 1788972865,
-      "last": 1797260989,
-      "songs": [
-        {
-          "artist": "Pixies",
-          "title": "Here Comes Your Man",
-          "album": "Doolittle",
-          "count": 40,
-          "first": 1788972865,
-          "last": 1797260989,
-          "playlists": {
-            "1default": 40
-          }
-        },
-        {
-          "artist": "Pixies",
-          "title": "Debaser",
-          "album": "Doolittle",
-          "count": 40,
-          "first": 1789214521,
-          "last": 1797084138,
-          "playlists": {
-            "1default": 40
-          }
-        },
-        {
-          "artist": "Pixies",
-          "title": "Wave Of Mutilation",
-          "album": "Doolittle",
-          "count": 1,
-          "first": 1792298434,
-          "last": 1792298434,
-          "playlists": {
-            "sad girl no friends saturday": 1
           }
         }
       ]
@@ -8094,9 +8094,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15557,
+      "count": 15569,
       "first": 1788901564,
-      "last": 1797371944,
+      "last": 1797374370,
       "songs": [
         {
           "artist": "Tele Novella",
