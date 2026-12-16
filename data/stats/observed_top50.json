@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-16T01:02:22.930744+00:00",
+  "updatedAt": "2026-12-16T01:52:22.454323+00:00",
   "summary": {
-    "totalPlays": 33289,
+    "totalPlays": 33302,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797382811
+    "lastObserved": 1797385901
   },
   "topSongs": [
     {
@@ -461,6 +461,28 @@
       }
     },
     {
+      "artist": "Fatboy Slim",
+      "title": "Weapon of Choice",
+      "album": "The Greatest Hits: Why Try Harder",
+      "count": 43,
+      "first": 1788984231,
+      "last": 1797385554,
+      "playlists": {
+        "1default": 43
+      }
+    },
+    {
+      "artist": "COIN",
+      "title": "Chapstick",
+      "album": "Chapstick",
+      "count": 43,
+      "first": 1788903373,
+      "last": 1797384907,
+      "playlists": {
+        "1default": 43
+      }
+    },
+    {
       "artist": "Jaguar Stevens",
       "title": "Dying Dance",
       "album": "Jaguar Stevens",
@@ -567,28 +589,6 @@
       "count": 43,
       "first": 1789033665,
       "last": 1797353584,
-      "playlists": {
-        "1default": 43
-      }
-    },
-    {
-      "artist": "Gorillaz, Fatoumata Diawara",
-      "title": "Désolé (feat. Fatoumata Diawara)",
-      "album": "Song Machine Episode 2",
-      "count": 43,
-      "first": 1788967094,
-      "last": 1797353039,
-      "playlists": {
-        "1default": 43
-      }
-    },
-    {
-      "artist": "Olivia Rodrigo",
-      "title": "brutal",
-      "album": "SOUR",
-      "count": 43,
-      "first": 1789057000,
-      "last": 1797349723,
       "playlists": {
         "1default": 43
       }
@@ -2912,9 +2912,9 @@
     },
     {
       "artist": "Psychedelic Porn Crumpets",
-      "count": 156,
+      "count": 157,
       "first": 1788915065,
-      "last": 1797370079,
+      "last": 1797383078,
       "songs": [
         {
           "artist": "Psychedelic Porn Crumpets",
@@ -2940,22 +2940,22 @@
         },
         {
           "artist": "Psychedelic Porn Crumpets",
+          "title": "Lava Lamp Pisco",
+          "album": "Lava Lamp Pisco",
+          "count": 39,
+          "first": 1788915065,
+          "last": 1797383078,
+          "playlists": {
+            "1default": 39
+          }
+        },
+        {
+          "artist": "Psychedelic Porn Crumpets",
           "title": "Bill's Mandolin",
           "album": "And Now for the Whatchamacallit",
           "count": 38,
           "first": 1789234972,
           "last": 1797334794,
-          "playlists": {
-            "1default": 38
-          }
-        },
-        {
-          "artist": "Psychedelic Porn Crumpets",
-          "title": "Lava Lamp Pisco",
-          "album": "Lava Lamp Pisco",
-          "count": 38,
-          "first": 1788915065,
-          "last": 1797249461,
           "playlists": {
             "1default": 38
           }
@@ -3251,9 +3251,9 @@
     },
     {
       "artist": "Radiohead",
-      "count": 129,
+      "count": 130,
       "first": 1788973066,
-      "last": 1797347790,
+      "last": 1797383676,
       "songs": [
         {
           "artist": "Radiohead",
@@ -3268,22 +3268,22 @@
         },
         {
           "artist": "Radiohead",
+          "title": "Just",
+          "album": "The Bends",
+          "count": 42,
+          "first": 1788984450,
+          "last": 1797383676,
+          "playlists": {
+            "1default": 42
+          }
+        },
+        {
+          "artist": "Radiohead",
           "title": "Follow Me Around",
           "album": "Follow Me Around",
           "count": 41,
           "first": 1788973066,
           "last": 1797316901,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "Just",
-          "album": "The Bends",
-          "count": 41,
-          "first": 1788984450,
-          "last": 1797198974,
           "playlists": {
             "1default": 41
           }
@@ -7408,6 +7408,37 @@
       ]
     },
     {
+      "artist": "Juno Rossa",
+      "album": "Chasing Animals",
+      "count": 81,
+      "first": 1789166634,
+      "last": 1797385350,
+      "songs": [
+        {
+          "artist": "Juno Rossa",
+          "title": "Paris For The Summer",
+          "album": "Chasing Animals",
+          "count": 41,
+          "first": 1789166634,
+          "last": 1797295177,
+          "playlists": {
+            "1default": 41
+          }
+        },
+        {
+          "artist": "Juno Rossa",
+          "title": "Like A Lover",
+          "album": "Chasing Animals",
+          "count": 40,
+          "first": 1789167660,
+          "last": 1797385350,
+          "playlists": {
+            "1default": 40
+          }
+        }
+      ]
+    },
+    {
       "artist": "Vampire Weekend",
       "album": "Father of the Bride",
       "count": 81,
@@ -7494,37 +7525,6 @@
           "count": 39,
           "first": 1788920755,
           "last": 1797222216,
-          "playlists": {
-            "1default": 39
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Juno Rossa",
-      "album": "Chasing Animals",
-      "count": 80,
-      "first": 1789166634,
-      "last": 1797295177,
-      "songs": [
-        {
-          "artist": "Juno Rossa",
-          "title": "Paris For The Summer",
-          "album": "Chasing Animals",
-          "count": 41,
-          "first": 1789166634,
-          "last": 1797295177,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Juno Rossa",
-          "title": "Like A Lover",
-          "album": "Chasing Animals",
-          "count": 39,
-          "first": 1789167660,
-          "last": 1797264560,
           "playlists": {
             "1default": 39
           }
@@ -8117,9 +8117,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15590,
+      "count": 15603,
       "first": 1788901564,
-      "last": 1797382811,
+      "last": 1797385901,
       "songs": [
         {
           "artist": "Tele Novella",
