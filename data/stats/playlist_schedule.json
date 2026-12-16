@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T04:47:27.909621+00:00",
+  "updatedAt": "2026-12-16T06:27:23.079874+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1109,
-    "firstObserved": 1789620540,
-    "lastObserved": 1797381206
+    "sessionCount": 1112,
+    "firstObserved": 1789626531,
+    "lastObserved": 1797402076
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 423,
-      "playCount": 14205,
+      "sessionCount": 425,
+      "playCount": 14214,
       "firstObserved": 1789637448,
-      "lastObserved": 1797381206,
-      "typicalStartMinute": 370,
+      "lastObserved": 1797401351,
+      "typicalStartMinute": 363,
       "typicalDurationMinutes": 46,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -69,8 +69,8 @@
           720.0,
           720.0,
           708.1,
-          528.1,
-          16.7
+          545.8,
+          29.3
         ],
         [
           9.2,
@@ -393,10 +393,10 @@
           168.1,
           165.0,
           165.0,
-          165.0,
-          33.1,
-          13.9,
-          2.7,
+          167.7,
+          48.1,
+          20.3,
+          9.0,
           0.0,
           0.0
         ],
@@ -941,8 +941,8 @@
           0,
           0,
           0,
-          0,
-          5
+          1,
+          6
         ],
         [
           3,
@@ -1085,8 +1085,8 @@
         },
         {
           "weekday": 1,
-          "sessions": 54,
-          "typicalStartMinute": 258,
+          "sessions": 56,
+          "typicalStartMinute": 204,
           "typicalDurationMinutes": 31,
           "confidence": "Low"
         },
@@ -1127,6 +1127,18 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797401351,
+          "end": 1797402075,
+          "durationMinutes": 12,
+          "playCount": 4
+        },
+        {
+          "start": 1797399739,
+          "end": 1797400835,
+          "durationMinutes": 18,
+          "playCount": 5
+        },
         {
           "start": 1797381206,
           "end": 1797396484,
@@ -1234,18 +1246,6 @@
           "end": 1797246500,
           "durationMinutes": 178,
           "playCount": 45
-        },
-        {
-          "start": 1797234407,
-          "end": 1797235020,
-          "durationMinutes": 10,
-          "playCount": 3
-        },
-        {
-          "start": 1797232465,
-          "end": 1797233705,
-          "durationMinutes": 21,
-          "playCount": 5
         }
       ]
     },
@@ -4906,10 +4906,10 @@
     {
       "playlist": "breakbeat",
       "sessionCount": 51,
-      "playCount": 2475,
-      "firstObserved": 1789623139,
+      "playCount": 2454,
+      "firstObserved": 1789626531,
       "lastObserved": 1797318914,
-      "typicalStartMinute": 30,
+      "typicalStartMinute": 31,
       "typicalDurationMinutes": 139,
       "confidence": "Medium",
       "heatmapMinutes": [
@@ -4989,10 +4989,10 @@
           0.0,
           0.0,
           0.0,
-          291.5
+          263.8
         ],
         [
-          660.0,
+          631.1,
           660.0,
           660.0,
           328.7,
@@ -5388,12 +5388,12 @@
           0.0,
           0.0,
           0.0,
-          126.5,
-          165.0
+          113.8,
+          150.0
         ],
         [
-          165.0,
-          165.0,
+          150.0,
+          151.2,
           165.0,
           165.0,
           165.0,
@@ -5861,10 +5861,10 @@
           0,
           0,
           0,
-          11
+          10
         ],
         [
-          0,
+          1,
           0,
           0,
           0,
@@ -5985,10 +5985,17 @@
         },
         {
           "weekday": 2,
-          "sessions": 22,
-          "typicalStartMinute": 26,
-          "typicalDurationMinutes": 176,
+          "sessions": 21,
+          "typicalStartMinute": 28,
+          "typicalDurationMinutes": 137,
           "confidence": "Medium"
+        },
+        {
+          "weekday": 3,
+          "sessions": 1,
+          "typicalStartMinute": 28,
+          "typicalDurationMinutes": 182,
+          "confidence": "Low"
         },
         {
           "weekday": 4,
@@ -6124,11 +6131,11 @@
     {
       "playlist": "more home alone",
       "sessionCount": 36,
-      "playCount": 452,
-      "firstObserved": 1789620540,
-      "lastObserved": 1796883473,
+      "playCount": 442,
+      "firstObserved": 1790052534,
+      "lastObserved": 1797400835,
       "typicalStartMinute": 1370,
-      "typicalDurationMinutes": 42,
+      "typicalDurationMinutes": 41,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -6181,7 +6188,7 @@
           0.0,
           0.0,
           120.8,
-          123.9
+          132.5
         ],
         [
           0.0,
@@ -6206,8 +6213,8 @@
           0.0,
           0.0,
           0.0,
-          130.1,
-          350.6
+          119.1,
+          318.2
         ],
         [
           0.0,
@@ -6506,7 +6513,7 @@
           0.0,
           0.0,
           120.8,
-          118.3,
+          126.9,
           5.7,
           0.0,
           0.0
@@ -6603,10 +6610,10 @@
           0.0,
           0.0,
           0.0,
-          130.1,
-          172.6,
-          160.9,
-          17.1,
+          119.1,
+          157.6,
+          145.9,
+          14.8,
           0.0
         ],
         [
@@ -7053,7 +7060,7 @@
           0,
           0,
           11,
-          0
+          1
         ],
         [
           0,
@@ -7078,7 +7085,7 @@
           0,
           0,
           0,
-          12,
+          11,
           1
         ],
         [
@@ -7196,20 +7203,26 @@
         },
         {
           "weekday": 1,
-          "sessions": 11,
-          "typicalStartMinute": 1368,
+          "sessions": 12,
+          "typicalStartMinute": 1369,
           "typicalDurationMinutes": 23,
           "confidence": "High"
         },
         {
           "weekday": 2,
-          "sessions": 13,
+          "sessions": 12,
           "typicalStartMinute": 1371,
-          "typicalDurationMinutes": 43,
+          "typicalDurationMinutes": 42,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797400835,
+          "end": 1797401351,
+          "durationMinutes": 9,
+          "playCount": 3
+        },
         {
           "start": 1796883473,
           "end": 1796883928,
@@ -7323,12 +7336,6 @@
           "end": 1793164280,
           "durationMinutes": 22,
           "playCount": 10
-        },
-        {
-          "start": 1793076422,
-          "end": 1793079077,
-          "durationMinutes": 44,
-          "playCount": 15
         }
       ]
     },
@@ -8538,12 +8545,12 @@
     },
     {
       "playlist": "EPL4a",
-      "sessionCount": 25,
-      "playCount": 481,
+      "sessionCount": 26,
+      "playCount": 484,
       "firstObserved": 1789967584,
-      "lastObserved": 1797231907,
+      "lastObserved": 1797402076,
       "typicalStartMinute": 1398,
-      "typicalDurationMinutes": 60,
+      "typicalDurationMinutes": 59,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -8596,7 +8603,7 @@
           0.0,
           0.0,
           0.0,
-          465.6
+          473.3
         ],
         [
           143.5,
@@ -8922,7 +8929,7 @@
           0.0,
           0.0,
           18.0,
-          140.6,
+          148.3,
           150.0,
           157.0
         ],
@@ -9468,7 +9475,7 @@
           0,
           0,
           0,
-          11
+          12
         ],
         [
           0,
@@ -9611,9 +9618,9 @@
         },
         {
           "weekday": 1,
-          "sessions": 11,
-          "typicalStartMinute": 1397,
-          "typicalDurationMinutes": 61,
+          "sessions": 12,
+          "typicalStartMinute": 1398,
+          "typicalDurationMinutes": 60,
           "confidence": "High"
         },
         {
@@ -9625,6 +9632,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797402076,
+          "end": 1797402536,
+          "durationMinutes": 8,
+          "playCount": 3
+        },
         {
           "start": 1797231907,
           "end": 1797232386,
@@ -9737,12 +9750,6 @@
           "start": 1791781989,
           "end": 1791785643,
           "durationMinutes": 61,
-          "playCount": 22
-        },
-        {
-          "start": 1791350019,
-          "end": 1791353559,
-          "durationMinutes": 59,
           "playCount": 22
         }
       ]
