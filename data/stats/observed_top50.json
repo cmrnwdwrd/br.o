@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-16T03:07:23.826935+00:00",
+  "updatedAt": "2026-12-16T03:27:20.388433+00:00",
   "summary": {
-    "totalPlays": 33316,
+    "totalPlays": 33321,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797390253
+    "lastObserved": 1797391448
   },
   "topSongs": [
     {
@@ -218,6 +218,18 @@
       }
     },
     {
+      "artist": "Los Narwhals",
+      "title": "Surfer Babe",
+      "album": "Lagrimas de Agave",
+      "count": 51,
+      "first": 1788972740,
+      "last": 1797390753,
+      "playlists": {
+        "1default": 44,
+        "landlockd surfrock": 7
+      }
+    },
+    {
       "artist": "Tennis",
       "title": "Traveling",
       "album": "Young & Old",
@@ -239,18 +251,6 @@
       "playlists": {
         "1default": 45,
         "texting your situationship": 5
-      }
-    },
-    {
-      "artist": "Los Narwhals",
-      "title": "Surfer Babe",
-      "album": "Lagrimas de Agave",
-      "count": 50,
-      "first": 1788972740,
-      "last": 1797282505,
-      "playlists": {
-        "1default": 43,
-        "landlockd surfrock": 7
       }
     },
     {
@@ -358,6 +358,17 @@
       "last": 1797309479,
       "playlists": {
         "1default": 45
+      }
+    },
+    {
+      "artist": "John Grant",
+      "title": "It Doesn't Matter to Him",
+      "album": "Pale Green Ghosts",
+      "count": 44,
+      "first": 1788964915,
+      "last": 1797391062,
+      "playlists": {
+        "1default": 44
       }
     },
     {
@@ -472,6 +483,17 @@
       }
     },
     {
+      "artist": "Mystee",
+      "title": "hard candy",
+      "album": "hard candy",
+      "count": 43,
+      "first": 1788915475,
+      "last": 1797390878,
+      "playlists": {
+        "1default": 43
+      }
+    },
+    {
       "artist": "Sexy Coyote",
       "title": "Run, Rabbit, Run",
       "album": "Dead",
@@ -567,28 +589,6 @@
       "count": 43,
       "first": 1789033065,
       "last": 1797369381,
-      "playlists": {
-        "1default": 43
-      }
-    },
-    {
-      "artist": "Kate Bollinger",
-      "title": "A Couple Things",
-      "album": "A word becomes a sound",
-      "count": 43,
-      "first": 1788915657,
-      "last": 1797365249,
-      "playlists": {
-        "1default": 43
-      }
-    },
-    {
-      "artist": "Fine Young Cannibals",
-      "title": "Good Thing",
-      "album": "The Raw & The Cooked",
-      "count": 43,
-      "first": 1788974590,
-      "last": 1797361773,
       "playlists": {
         "1default": 43
       }
@@ -2201,9 +2201,9 @@
     },
     {
       "artist": "The Czars",
-      "count": 235,
+      "count": 236,
       "first": 1788963949,
-      "last": 1797358748,
+      "last": 1797390466,
       "songs": [
         {
           "artist": "The Czars",
@@ -2218,6 +2218,17 @@
         },
         {
           "artist": "The Czars",
+          "title": "Angel Eyes",
+          "album": "Best Of",
+          "count": 40,
+          "first": 1789218669,
+          "last": 1797390466,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "The Czars",
           "title": "Paint the Moon",
           "album": "Best Of",
           "count": 40,
@@ -2225,17 +2236,6 @@
           "last": 1797182287,
           "playlists": {
             "1default": 40
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Angel Eyes",
-          "album": "Best Of",
-          "count": 39,
-          "first": 1789218669,
-          "last": 1797219951,
-          "playlists": {
-            "1default": 39
           }
         },
         {
@@ -2807,6 +2807,58 @@
       ]
     },
     {
+      "artist": "botch",
+      "count": 164,
+      "first": 1788920755,
+      "last": 1797391448,
+      "songs": [
+        {
+          "artist": "botch",
+          "title": "a machine as big as a city with a concert at the center",
+          "album": "a machine as big as a city with a concert at the center",
+          "count": 43,
+          "first": 1788972349,
+          "last": 1797199652,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "underthebasement",
+          "album": "a machine as big as a city with a concert at the center",
+          "count": 41,
+          "first": 1788997306,
+          "last": 1797391448,
+          "playlists": {
+            "1default": 41
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "takeadrag",
+          "album": "pear",
+          "count": 41,
+          "first": 1788963025,
+          "last": 1797306543,
+          "playlists": {
+            "1default": 41
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "gettingyoutobelieve",
+          "album": "pear",
+          "count": 39,
+          "first": 1788920755,
+          "last": 1797222216,
+          "playlists": {
+            "1default": 39
+          }
+        }
+      ]
+    },
+    {
       "artist": "Sexy Coyote",
       "count": 163,
       "first": 1788917492,
@@ -2852,58 +2904,6 @@
           "count": 39,
           "first": 1788917492,
           "last": 1797348492,
-          "playlists": {
-            "1default": 39
-          }
-        }
-      ]
-    },
-    {
-      "artist": "botch",
-      "count": 163,
-      "first": 1788920755,
-      "last": 1797306543,
-      "songs": [
-        {
-          "artist": "botch",
-          "title": "a machine as big as a city with a concert at the center",
-          "album": "a machine as big as a city with a concert at the center",
-          "count": 43,
-          "first": 1788972349,
-          "last": 1797199652,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "takeadrag",
-          "album": "pear",
-          "count": 41,
-          "first": 1788963025,
-          "last": 1797306543,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "underthebasement",
-          "album": "a machine as big as a city with a concert at the center",
-          "count": 40,
-          "first": 1788997306,
-          "last": 1797299309,
-          "playlists": {
-            "1default": 40
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "gettingyoutobelieve",
-          "album": "pear",
-          "count": 39,
-          "first": 1788920755,
-          "last": 1797222216,
           "playlists": {
             "1default": 39
           }
@@ -5579,9 +5579,9 @@
     {
       "artist": "The Czars",
       "album": "Best Of",
-      "count": 235,
+      "count": 236,
       "first": 1788963949,
-      "last": 1797358748,
+      "last": 1797390466,
       "songs": [
         {
           "artist": "The Czars",
@@ -5596,6 +5596,17 @@
         },
         {
           "artist": "The Czars",
+          "title": "Angel Eyes",
+          "album": "Best Of",
+          "count": 40,
+          "first": 1789218669,
+          "last": 1797390466,
+          "playlists": {
+            "1default": 40
+          }
+        },
+        {
+          "artist": "The Czars",
           "title": "Paint the Moon",
           "album": "Best Of",
           "count": 40,
@@ -5603,17 +5614,6 @@
           "last": 1797182287,
           "playlists": {
             "1default": 40
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Angel Eyes",
-          "album": "Best Of",
-          "count": 39,
-          "first": 1789218669,
-          "last": 1797219951,
-          "playlists": {
-            "1default": 39
           }
         },
         {
@@ -7275,9 +7275,9 @@
     {
       "artist": "botch",
       "album": "a machine as big as a city with a concert at the center",
-      "count": 83,
+      "count": 84,
       "first": 1788972349,
-      "last": 1797299309,
+      "last": 1797391448,
       "songs": [
         {
           "artist": "botch",
@@ -7294,11 +7294,11 @@
           "artist": "botch",
           "title": "underthebasement",
           "album": "a machine as big as a city with a concert at the center",
-          "count": 40,
+          "count": 41,
           "first": 1788997306,
-          "last": 1797299309,
+          "last": 1797391448,
           "playlists": {
-            "1default": 40
+            "1default": 41
           }
         }
       ]
@@ -8117,9 +8117,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15617,
+      "count": 15622,
       "first": 1788901564,
-      "last": 1797390253,
+      "last": 1797391448,
       "songs": [
         {
           "artist": "Tele Novella",
