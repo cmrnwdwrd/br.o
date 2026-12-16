@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-16T18:27:20.770038+00:00",
+  "updatedAt": "2026-12-16T18:32:29.232318+00:00",
   "summary": {
-    "totalPlays": 33546,
+    "totalPlays": 33548,
     "unknownPlays": 1146,
     "uniqueTracks": 2756,
     "uniqueArtists": 1715,
     "uniqueAlbums": 2236,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797445383
+    "lastObserved": 1797445937
   },
   "topSongs": [
     {
@@ -528,6 +528,17 @@
       }
     },
     {
+      "artist": "Juno Rossa",
+      "title": "Paris For The Summer",
+      "album": "Chasing Animals",
+      "count": 43,
+      "first": 1789166634,
+      "last": 1797445937,
+      "playlists": {
+        "1default": 43
+      }
+    },
+    {
       "artist": "N.E.R.D",
       "title": "Run To The Sun",
       "album": "In Search Of...",
@@ -578,17 +589,6 @@
       "count": 43,
       "first": 1788904525,
       "last": 1797442532,
-      "playlists": {
-        "1default": 43
-      }
-    },
-    {
-      "artist": "Doechii",
-      "title": "NISSAN ALTIMA",
-      "album": "Alligator Bites Never Heal",
-      "count": 43,
-      "first": 1788914421,
-      "last": 1797440878,
       "playlists": {
         "1default": 43
       }
@@ -5242,6 +5242,36 @@
       ]
     },
     {
+      "artist": "Juno Rossa",
+      "count": 83,
+      "first": 1789166634,
+      "last": 1797445937,
+      "songs": [
+        {
+          "artist": "Juno Rossa",
+          "title": "Paris For The Summer",
+          "album": "Chasing Animals",
+          "count": 43,
+          "first": 1789166634,
+          "last": 1797445937,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Juno Rossa",
+          "title": "Like A Lover",
+          "album": "Chasing Animals",
+          "count": 40,
+          "first": 1789167660,
+          "last": 1797385350,
+          "playlists": {
+            "1default": 40
+          }
+        }
+      ]
+    },
+    {
       "artist": "Kate Bollinger",
       "count": 83,
       "first": 1788915657,
@@ -5297,36 +5327,6 @@
           "last": 1797217458,
           "playlists": {
             "1default": 41
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Juno Rossa",
-      "count": 82,
-      "first": 1789166634,
-      "last": 1797401850,
-      "songs": [
-        {
-          "artist": "Juno Rossa",
-          "title": "Paris For The Summer",
-          "album": "Chasing Animals",
-          "count": 42,
-          "first": 1789166634,
-          "last": 1797401850,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Juno Rossa",
-          "title": "Like A Lover",
-          "album": "Chasing Animals",
-          "count": 40,
-          "first": 1789167660,
-          "last": 1797385350,
-          "playlists": {
-            "1default": 40
           }
         }
       ]
@@ -7324,6 +7324,37 @@
       ]
     },
     {
+      "artist": "Juno Rossa",
+      "album": "Chasing Animals",
+      "count": 83,
+      "first": 1789166634,
+      "last": 1797445937,
+      "songs": [
+        {
+          "artist": "Juno Rossa",
+          "title": "Paris For The Summer",
+          "album": "Chasing Animals",
+          "count": 43,
+          "first": 1789166634,
+          "last": 1797445937,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Juno Rossa",
+          "title": "Like A Lover",
+          "album": "Chasing Animals",
+          "count": 40,
+          "first": 1789167660,
+          "last": 1797385350,
+          "playlists": {
+            "1default": 40
+          }
+        }
+      ]
+    },
+    {
       "artist": "Sjowgren",
       "album": "win'20",
       "count": 83,
@@ -7379,37 +7410,6 @@
           "count": 40,
           "first": 1788920755,
           "last": 1797402218,
-          "playlists": {
-            "1default": 40
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Juno Rossa",
-      "album": "Chasing Animals",
-      "count": 82,
-      "first": 1789166634,
-      "last": 1797401850,
-      "songs": [
-        {
-          "artist": "Juno Rossa",
-          "title": "Paris For The Summer",
-          "album": "Chasing Animals",
-          "count": 42,
-          "first": 1789166634,
-          "last": 1797401850,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Juno Rossa",
-          "title": "Like A Lover",
-          "album": "Chasing Animals",
-          "count": 40,
-          "first": 1789167660,
-          "last": 1797385350,
           "playlists": {
             "1default": 40
           }
@@ -8106,9 +8106,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15733,
+      "count": 15735,
       "first": 1788901564,
-      "last": 1797445383,
+      "last": 1797445937,
       "songs": [
         {
           "artist": "Tele Novella",
