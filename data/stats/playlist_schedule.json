@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T10:12:30.870288+00:00",
+  "updatedAt": "2026-12-16T10:47:21.755930+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1121,
-    "firstObserved": 1789639998,
-    "lastObserved": 1797411938
+    "sessionCount": 1122,
+    "firstObserved": 1789642060,
+    "lastObserved": 1797417168
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 429,
-      "playCount": 14225,
+      "sessionCount": 430,
+      "playCount": 14229,
       "firstObserved": 1789653705,
-      "lastObserved": 1797411332,
-      "typicalStartMinute": 347,
+      "lastObserved": 1797417168,
+      "typicalStartMinute": 345,
       "typicalDurationMinutes": 46,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -76,7 +76,7 @@
           26.0,
           58.2,
           5.6,
-          268.4,
+          283.4,
           29.8,
           0.0,
           0.0,
@@ -415,8 +415,8 @@
           0.0,
           0.0,
           0.0,
-          126.7,
-          141.8,
+          138.9,
+          144.5,
           29.8,
           0.0,
           0.0,
@@ -948,7 +948,7 @@
           5,
           6,
           0,
-          11,
+          12,
           0,
           0,
           0,
@@ -1092,9 +1092,9 @@
         },
         {
           "weekday": 2,
-          "sessions": 77,
-          "typicalStartMinute": 68,
-          "typicalDurationMinutes": 32,
+          "sessions": 78,
+          "typicalStartMinute": 89,
+          "typicalDurationMinutes": 31,
           "confidence": "Low"
         },
         {
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797417168,
+          "end": 1797418065,
+          "durationMinutes": 15,
+          "playCount": 4
+        },
         {
           "start": 1797411332,
           "end": 1797411937,
@@ -1240,19 +1246,13 @@
           "end": 1797290180,
           "durationMinutes": 175,
           "playCount": 47
-        },
-        {
-          "start": 1797260568,
-          "end": 1797272885,
-          "durationMinutes": 205,
-          "playCount": 60
         }
       ]
     },
     {
       "playlist": "breakbeat",
       "sessionCount": 53,
-      "playCount": 2429,
+      "playCount": 2434,
       "firstObserved": 1789715795,
       "lastObserved": 1797411938,
       "typicalStartMinute": 36,
@@ -1315,7 +1315,7 @@
           0.0,
           471.5,
           712.8,
-          342.1,
+          357.4,
           0.0,
           0.0,
           0.0,
@@ -1653,8 +1653,8 @@
           180.0,
           178.4,
           165.0,
-          151.5,
-          25.6,
+          165.0,
+          27.4,
           0.0,
           0.0,
           0.0,
@@ -2347,9 +2347,9 @@
       "recentSessions": [
         {
           "start": 1797411938,
-          "end": 1797416188,
-          "durationMinutes": 71,
-          "playCount": 22
+          "end": 1797417106,
+          "durationMinutes": 86,
+          "playCount": 27
         },
         {
           "start": 1797410726,
@@ -3688,10 +3688,10 @@
     {
       "playlist": "freestyle beats to crash your car to",
       "sessionCount": 52,
-      "playCount": 1504,
-      "firstObserved": 1789639998,
+      "playCount": 1492,
+      "firstObserved": 1789642060,
       "lastObserved": 1797336405,
-      "typicalStartMinute": 251,
+      "typicalStartMinute": 252,
       "typicalDurationMinutes": 119,
       "confidence": "High",
       "heatmapMinutes": [
@@ -3778,7 +3778,7 @@
           0.0,
           0.0,
           0.0,
-          609.2,
+          574.8,
           660.0,
           37.3,
           0.0,
@@ -4190,10 +4190,10 @@
           0.0,
           0.0,
           0.0,
-          114.2,
-          165.0,
-          165.0,
-          165.0,
+          112.5,
+          150.0,
+          150.0,
+          162.3,
           165.0,
           165.0,
           165.0,
@@ -4775,7 +4775,7 @@
         {
           "weekday": 3,
           "sessions": 11,
-          "typicalStartMinute": 244,
+          "typicalStartMinute": 247,
           "typicalDurationMinutes": 120,
           "confidence": "High"
         }
