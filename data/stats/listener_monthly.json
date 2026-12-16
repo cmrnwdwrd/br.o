@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T18:07:27.012951+00:00",
-  "lastProcessedTimestamp": "2026-12-16T18:07:27.012951+00:00",
+  "updatedAt": "2026-12-16T18:27:20.987866+00:00",
+  "lastProcessedTimestamp": "2026-12-16T18:27:20.987866+00:00",
   "months": [
     {
       "month": "2026-09",
@@ -172,21 +172,22 @@
     },
     {
       "month": "2026-12",
-      "sampleCount": 758,
-      "sum": 936,
+      "sampleCount": 759,
+      "sum": 940,
       "min": 0,
       "max": 10,
       "firstSampleAt": "2026-12-01T08:32:33.687958+00:00",
-      "lastSampleAt": "2026-12-16T18:07:27.012951+00:00",
+      "lastSampleAt": "2026-12-16T18:27:20.987866+00:00",
       "listenerDistribution": {
         "1": 611,
         "2": 117,
         "3": 27,
         "10": 1,
-        "0": 2
+        "0": 2,
+        "4": 1
       },
       "sourceCounts": {
-        "primary": 729,
+        "primary": 730,
         "cron-fallback": 27,
         "github-fallback": 2
       },
@@ -208,8 +209,8 @@
         "2026-12-15",
         "2026-12-16"
       ],
-      "average": 1.2348284960422165,
-      "median": 1.0,
+      "average": 1.238471673254282,
+      "median": 1,
       "daysRepresented": 16
     }
   ]
