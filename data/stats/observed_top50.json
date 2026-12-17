@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-17T19:17:15.185178+00:00",
+  "updatedAt": "2026-12-17T19:27:21.660759+00:00",
   "summary": {
-    "totalPlays": 33914,
+    "totalPlays": 33917,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797534930
+    "lastObserved": 1797535610
   },
   "topSongs": [
     {
@@ -25,6 +25,18 @@
       }
     },
     {
+      "artist": "Tele Novella",
+      "title": "Funeral",
+      "album": "Poet's Tooth",
+      "count": 71,
+      "first": 1788996940,
+      "last": 1797535074,
+      "playlists": {
+        "1default": 53,
+        "anti-capitalist weekday afternoon #1": 18
+      }
+    },
+    {
       "artist": "George Harrison",
       "title": "I Dig Love (2020 Mix)",
       "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
@@ -35,18 +47,6 @@
         "1default": 48,
         "anti-capitalist weekday afternoon #1": 18,
         "jack johnson hackiesack friday afternoon": 4
-      }
-    },
-    {
-      "artist": "Tele Novella",
-      "title": "Funeral",
-      "album": "Poet's Tooth",
-      "count": 70,
-      "first": 1788996940,
-      "last": 1797380878,
-      "playlists": {
-        "1default": 52,
-        "anti-capitalist weekday afternoon #1": 18
       }
     },
     {
@@ -450,6 +450,17 @@
       }
     },
     {
+      "artist": "Led Zeppelin",
+      "title": "Dazed and Confused - 1990 Remaster",
+      "album": "Led Zeppelin",
+      "count": 44,
+      "first": 1789062336,
+      "last": 1797535610,
+      "playlists": {
+        "1default": 44
+      }
+    },
+    {
       "artist": "Olivia Rodrigo",
       "title": "brutal",
       "album": "SOUR",
@@ -577,17 +588,6 @@
       "count": 44,
       "first": 1788965724,
       "last": 1797490751,
-      "playlists": {
-        "1default": 44
-      }
-    },
-    {
-      "artist": "Charli xcx, Troye Sivan",
-      "title": "Talk talk featuring troye sivan",
-      "album": "Brat and it's completely different but also still brat",
-      "count": 44,
-      "first": 1789085260,
-      "last": 1797482189,
       "playlists": {
         "1default": 44
       }
@@ -7746,6 +7746,27 @@
       ]
     },
     {
+      "artist": "Tele Novella",
+      "album": "Poet's Tooth",
+      "count": 71,
+      "first": 1788996940,
+      "last": 1797535074,
+      "songs": [
+        {
+          "artist": "Tele Novella",
+          "title": "Funeral",
+          "album": "Poet's Tooth",
+          "count": 71,
+          "first": 1788996940,
+          "last": 1797535074,
+          "playlists": {
+            "1default": 53,
+            "anti-capitalist weekday afternoon #1": 18
+          }
+        }
+      ]
+    },
+    {
       "artist": "George Harrison",
       "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
       "count": 70,
@@ -7816,27 +7837,6 @@
           "last": 1793509800,
           "playlists": {
             "sad girl no friends saturday": 2
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Tele Novella",
-      "album": "Poet's Tooth",
-      "count": 70,
-      "first": 1788996940,
-      "last": 1797380878,
-      "songs": [
-        {
-          "artist": "Tele Novella",
-          "title": "Funeral",
-          "album": "Poet's Tooth",
-          "count": 70,
-          "first": 1788996940,
-          "last": 1797380878,
-          "playlists": {
-            "1default": 52,
-            "anti-capitalist weekday afternoon #1": 18
           }
         }
       ]
@@ -8105,10 +8105,21 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15916,
+      "count": 15919,
       "first": 1788901564,
-      "last": 1797534930,
+      "last": 1797535610,
       "songs": [
+        {
+          "artist": "Tele Novella",
+          "title": "Funeral",
+          "album": "Poet's Tooth",
+          "count": 53,
+          "first": 1788996940,
+          "last": 1797535074,
+          "playlists": {
+            "1default": 53
+          }
+        },
         {
           "artist": "Colfax Speed Queen",
           "title": "Jesus Loves Rock N' Roll",
@@ -8116,17 +8127,6 @@
           "count": 52,
           "first": 1788926155,
           "last": 1797450582,
-          "playlists": {
-            "1default": 52
-          }
-        },
-        {
-          "artist": "Tele Novella",
-          "title": "Funeral",
-          "album": "Poet's Tooth",
-          "count": 52,
-          "first": 1788996940,
-          "last": 1797317219,
           "playlists": {
             "1default": 52
           }
