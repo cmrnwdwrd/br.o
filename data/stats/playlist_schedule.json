@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T20:47:13.323927+00:00",
+  "updatedAt": "2026-12-17T23:22:14.044748+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1147,
-    "firstObserved": 1789764460,
-    "lastObserved": 1797525158
+    "sessionCount": 1149,
+    "firstObserved": 1789773823,
+    "lastObserved": 1797549300
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 444,
-      "playCount": 14262,
-      "firstObserved": 1789768886,
-      "lastObserved": 1797525158,
-      "typicalStartMinute": 355,
+      "sessionCount": 445,
+      "playCount": 14252,
+      "firstObserved": 1789773862,
+      "lastObserved": 1797546782,
+      "typicalStartMinute": 356,
       "typicalDurationMinutes": 44,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -114,8 +114,8 @@
           624.1,
           649.4,
           600.0,
-          593.1,
-          48.0,
+          620.1,
+          63.0,
           264.1,
           597.6,
           248.7,
@@ -141,8 +141,8 @@
           4.3,
           0.0,
           0.0,
-          583.9,
-          648.6,
+          525.3,
+          624.2,
           180.1,
           0.0,
           0.0,
@@ -561,9 +561,9 @@
           150.0,
           150.0,
           150.0,
-          150.0,
-          143.2,
-          39.1,
+          162.0,
+          158.2,
+          54.1,
           8.9,
           0.0,
           0.0,
@@ -661,12 +661,12 @@
           0.0,
           0.0,
           0.0,
-          129.0,
-          154.9,
-          150.0,
-          150.0,
-          160.6,
-          165.0,
+          115.4,
+          139.9,
+          135.0,
+          135.0,
+          145.6,
+          155.6,
           165.0,
           157.9,
           150.0,
@@ -986,7 +986,7 @@
           1,
           0,
           0,
-          0,
+          1,
           0,
           9,
           1,
@@ -1013,8 +1013,8 @@
           1,
           0,
           0,
-          11,
-          1,
+          10,
+          2,
           0,
           0,
           0,
@@ -1099,15 +1099,15 @@
         },
         {
           "weekday": 3,
-          "sessions": 57,
-          "typicalStartMinute": 435,
-          "typicalDurationMinutes": 44,
+          "sessions": 58,
+          "typicalStartMinute": 455,
+          "typicalDurationMinutes": 43,
           "confidence": "Low"
         },
         {
           "weekday": 4,
           "sessions": 54,
-          "typicalStartMinute": 351,
+          "typicalStartMinute": 346,
           "typicalDurationMinutes": 48,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797546782,
+          "end": 1797549300,
+          "durationMinutes": 42,
+          "playCount": 12
+        },
         {
           "start": 1797525158,
           "end": 1797540561,
@@ -1240,12 +1246,6 @@
           "end": 1797435394,
           "durationMinutes": 31,
           "playCount": 8
-        },
-        {
-          "start": 1797428570,
-          "end": 1797429214,
-          "durationMinutes": 11,
-          "playCount": 3
         }
       ]
     },
@@ -4912,10 +4912,10 @@
     },
     {
       "playlist": "anti-capitalist weekday afternoon #1",
-      "sessionCount": 53,
-      "playCount": 1036,
+      "sessionCount": 54,
+      "playCount": 1039,
       "firstObserved": 1790029745,
-      "lastObserved": 1797465038,
+      "lastObserved": 1797549300,
       "typicalStartMinute": 971,
       "typicalDurationMinutes": 88,
       "confidence": "High",
@@ -5015,7 +5015,7 @@
           0.0,
           0.0,
           0.0,
-          468.3,
+          479.7,
           243.9,
           0.0,
           0.0,
@@ -5464,7 +5464,7 @@
           0.0,
           0.0,
           95.8,
-          126.1,
+          137.4,
           126.4,
           120.0,
           124.1,
@@ -5887,7 +5887,7 @@
           0,
           0,
           0,
-          9,
+          10,
           1,
           0,
           0,
@@ -5999,13 +5999,19 @@
         },
         {
           "weekday": 3,
-          "sessions": 10,
-          "typicalStartMinute": 970,
-          "typicalDurationMinutes": 88,
+          "sessions": 11,
+          "typicalStartMinute": 971,
+          "typicalDurationMinutes": 87,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797549300,
+          "end": 1797549981,
+          "durationMinutes": 11,
+          "playCount": 3
+        },
         {
           "start": 1797465038,
           "end": 1797467698,
@@ -6119,12 +6125,6 @@
           "end": 1794526585,
           "durationMinutes": 36,
           "playCount": 9
-        },
-        {
-          "start": 1794438131,
-          "end": 1794443545,
-          "durationMinutes": 90,
-          "playCount": 24
         }
       ]
     },
@@ -34345,12 +34345,12 @@
     {
       "playlist": "escaping from cu boulder by giselle",
       "sessionCount": 11,
-      "playCount": 441,
-      "firstObserved": 1789764460,
+      "playCount": 424,
+      "firstObserved": 1789773823,
       "lastObserved": 1796416708,
-      "typicalStartMinute": 809,
+      "typicalStartMinute": 820,
       "typicalDurationMinutes": 164,
-      "confidence": "High",
+      "confidence": "Medium",
       "heatmapMinutes": [
         [
           0.0,
@@ -34471,10 +34471,10 @@
           0.0,
           0.0,
           385.2,
-          612.3,
-          660.0,
-          35.9,
-          0.0,
+          600.0,
+          600.0,
+          34.4,
+          1.0,
           0.0,
           0.0,
           0.0,
@@ -34988,17 +34988,17 @@
           150.0,
           150.0,
           150.0,
-          162.3,
-          165.0,
-          165.0,
-          165.0,
-          165.0,
-          35.9,
+          150.0,
+          150.0,
+          150.0,
+          150.0,
+          150.0,
+          34.4,
           0.0,
           0.0,
           0.0,
           0.0,
-          0.0,
+          1.0,
           0.0,
           0.0,
           0.0,
@@ -35343,10 +35343,10 @@
           0,
           0,
           10,
+          0,
+          0,
+          0,
           1,
-          0,
-          0,
-          0,
           0,
           0,
           0,
@@ -35411,9 +35411,9 @@
         {
           "weekday": 4,
           "sessions": 11,
-          "typicalStartMinute": 809,
+          "typicalStartMinute": 820,
           "typicalDurationMinutes": 164,
-          "confidence": "High"
+          "confidence": "Medium"
         }
       ],
       "recentSessions": [
@@ -35478,10 +35478,10 @@
           "playCount": 43
         },
         {
-          "start": 1789764460,
-          "end": 1789768886,
-          "durationMinutes": 74,
-          "playCount": 18
+          "start": 1789773823,
+          "end": 1789773883,
+          "durationMinutes": 1,
+          "playCount": 1
         }
       ]
     },
