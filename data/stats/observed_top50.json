@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-18T01:02:23.233480+00:00",
+  "updatedAt": "2026-12-18T02:27:14.403638+00:00",
   "summary": {
-    "totalPlays": 33978,
+    "totalPlays": 33992,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797555574
+    "lastObserved": 1797560815
   },
   "topSongs": [
     {
@@ -194,6 +194,18 @@
       }
     },
     {
+      "artist": "Nat & Alex Wolff",
+      "title": "Rollin' Around",
+      "album": "Public Places",
+      "count": 53,
+      "first": 1788971807,
+      "last": 1797559846,
+      "playlists": {
+        "1default": 46,
+        "texting your situationship": 7
+      }
+    },
+    {
       "artist": "Mallory Graham",
       "title": "MOP",
       "album": "MOP",
@@ -239,18 +251,6 @@
       "playlists": {
         "1default": 45,
         "landlockd surfrock": 7
-      }
-    },
-    {
-      "artist": "Nat & Alex Wolff",
-      "title": "Rollin' Around",
-      "album": "Public Places",
-      "count": 52,
-      "first": 1788971807,
-      "last": 1797373271,
-      "playlists": {
-        "1default": 45,
-        "texting your situationship": 7
       }
     },
     {
@@ -450,6 +450,28 @@
       }
     },
     {
+      "artist": "Hotel Ugly",
+      "title": "Shut up My Moms Calling",
+      "album": "Shut up My Moms Calling",
+      "count": 44,
+      "first": 1788969130,
+      "last": 1797558934,
+      "playlists": {
+        "1default": 44
+      }
+    },
+    {
+      "artist": "isobel",
+      "title": "laundry",
+      "album": "laundry",
+      "count": 44,
+      "first": 1788902953,
+      "last": 1797558273,
+      "playlists": {
+        "1default": 44
+      }
+    },
+    {
       "artist": "Gorillaz, Beck",
       "title": "The Valley of The Pagans (feat. Beck)",
       "album": "Song Machine, Season One: Strange Timez (Deluxe)",
@@ -566,28 +588,6 @@
       "count": 44,
       "first": 1789064784,
       "last": 1797525158,
-      "playlists": {
-        "1default": 44
-      }
-    },
-    {
-      "artist": "Kate Bollinger",
-      "title": "A Couple Things",
-      "album": "A word becomes a sound",
-      "count": 44,
-      "first": 1788915657,
-      "last": 1797523587,
-      "playlists": {
-        "1default": 44
-      }
-    },
-    {
-      "artist": "boygenius, Julien Baker, Phoebe Bridgers, Lucy Dacus",
-      "title": "Not Strong Enough",
-      "album": "the record",
-      "count": 44,
-      "first": 1788986031,
-      "last": 1797507331,
       "playlists": {
         "1default": 44
       }
@@ -1828,19 +1828,19 @@
     },
     {
       "artist": "My Chemical Romance",
-      "count": 311,
+      "count": 312,
       "first": 1788965302,
-      "last": 1797553651,
+      "last": 1797559408,
       "songs": [
         {
           "artist": "My Chemical Romance",
           "title": "Planetary (GO!)",
           "album": "Danger Days: The True Lives of the Fabulous Killjoys",
-          "count": 42,
+          "count": 43,
           "first": 1788965302,
-          "last": 1797315976,
+          "last": 1797559408,
           "playlists": {
-            "1default": 42
+            "1default": 43
           }
         },
         {
@@ -3716,9 +3716,9 @@
     },
     {
       "artist": "Ramones",
-      "count": 111,
+      "count": 112,
       "first": 1788968644,
-      "last": 1797491211,
+      "last": 1797560815,
       "songs": [
         {
           "artist": "Ramones",
@@ -3736,11 +3736,11 @@
           "artist": "Ramones",
           "title": "Blitzkrieg Bop - 2016 Remaster",
           "album": "Ramones (40th Anniversary Deluxe Edition; 2016 Remaster)",
-          "count": 42,
+          "count": 43,
           "first": 1788997171,
-          "last": 1797301691,
+          "last": 1797560815,
           "playlists": {
-            "1default": 42
+            "1default": 43
           }
         }
       ]
@@ -4285,6 +4285,47 @@
       ]
     },
     {
+      "artist": "Vampire Weekend",
+      "count": 90,
+      "first": 1788990464,
+      "last": 1797559099,
+      "songs": [
+        {
+          "artist": "Vampire Weekend",
+          "title": "How Long?",
+          "album": "Father of the Bride",
+          "count": 42,
+          "first": 1788990464,
+          "last": 1797537551,
+          "playlists": {
+            "1default": 42
+          }
+        },
+        {
+          "artist": "Vampire Weekend",
+          "title": "Harmony Hall",
+          "album": "Father of the Bride",
+          "count": 41,
+          "first": 1789108965,
+          "last": 1797559099,
+          "playlists": {
+            "1default": 41
+          }
+        },
+        {
+          "artist": "Vampire Weekend",
+          "title": "Campus",
+          "album": "Vampire Weekend",
+          "count": 7,
+          "first": 1789762855,
+          "last": 1795213995,
+          "playlists": {
+            "escaping from cu boulder by giselle": 7
+          }
+        }
+      ]
+    },
+    {
       "artist": "Sophie Truax",
       "count": 90,
       "first": 1788931104,
@@ -4343,47 +4384,6 @@
           "last": 1796195838,
           "playlists": {
             "EPL4a": 17
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Vampire Weekend",
-      "count": 89,
-      "first": 1788990464,
-      "last": 1797537551,
-      "songs": [
-        {
-          "artist": "Vampire Weekend",
-          "title": "How Long?",
-          "album": "Father of the Bride",
-          "count": 42,
-          "first": 1788990464,
-          "last": 1797537551,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Vampire Weekend",
-          "title": "Harmony Hall",
-          "album": "Father of the Bride",
-          "count": 40,
-          "first": 1789108965,
-          "last": 1797382354,
-          "playlists": {
-            "1default": 40
-          }
-        },
-        {
-          "artist": "Vampire Weekend",
-          "title": "Campus",
-          "album": "Vampire Weekend",
-          "count": 7,
-          "first": 1789762855,
-          "last": 1795213995,
-          "playlists": {
-            "escaping from cu boulder by giselle": 7
           }
         }
       ]
@@ -6448,9 +6448,9 @@
     {
       "artist": "Ramones",
       "album": "Ramones (40th Anniversary Deluxe Edition; 2016 Remaster)",
-      "count": 111,
+      "count": 112,
       "first": 1788968644,
-      "last": 1797491211,
+      "last": 1797560815,
       "songs": [
         {
           "artist": "Ramones",
@@ -6468,11 +6468,11 @@
           "artist": "Ramones",
           "title": "Blitzkrieg Bop - 2016 Remaster",
           "album": "Ramones (40th Anniversary Deluxe Edition; 2016 Remaster)",
-          "count": 42,
+          "count": 43,
           "first": 1788997171,
-          "last": 1797301691,
+          "last": 1797560815,
           "playlists": {
-            "1default": 42
+            "1default": 43
           }
         }
       ]
@@ -7069,6 +7069,92 @@
       ]
     },
     {
+      "artist": "My Chemical Romance",
+      "album": "Danger Days: The True Lives of the Fabulous Killjoys",
+      "count": 89,
+      "first": 1788965302,
+      "last": 1797559408,
+      "songs": [
+        {
+          "artist": "My Chemical Romance",
+          "title": "Planetary (GO!)",
+          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
+          "count": 43,
+          "first": 1788965302,
+          "last": 1797559408,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "My Chemical Romance",
+          "title": "The Kids from Yesterday",
+          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
+          "count": 9,
+          "first": 1789613349,
+          "last": 1797475514,
+          "playlists": {
+            "MCR wednesday wind down": 9
+          }
+        },
+        {
+          "artist": "My Chemical Romance",
+          "title": "Summertime",
+          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
+          "count": 9,
+          "first": 1789609459,
+          "last": 1797474765,
+          "playlists": {
+            "MCR wednesday wind down": 9
+          }
+        },
+        {
+          "artist": "My Chemical Romance",
+          "title": "DESTROYA",
+          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
+          "count": 8,
+          "first": 1789001125,
+          "last": 1796266241,
+          "playlists": {
+            "MCR wednesday wind down": 8
+          }
+        },
+        {
+          "artist": "My Chemical Romance",
+          "title": "Vampire Money",
+          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
+          "count": 7,
+          "first": 1789003997,
+          "last": 1796266023,
+          "playlists": {
+            "MCR wednesday wind down": 7
+          }
+        },
+        {
+          "artist": "My Chemical Romance",
+          "title": "Na Na Na (Na Na Na Na Na Na Na Na Na)",
+          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
+          "count": 7,
+          "first": 1789612120,
+          "last": 1796265157,
+          "playlists": {
+            "MCR wednesday wind down": 7
+          }
+        },
+        {
+          "artist": "My Chemical Romance",
+          "title": "Bulletproof Heart",
+          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
+          "count": 6,
+          "first": 1789008538,
+          "last": 1795056571,
+          "playlists": {
+            "MCR wednesday wind down": 6
+          }
+        }
+      ]
+    },
+    {
       "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
       "album": "The Highwomen",
       "count": 89,
@@ -7170,92 +7256,6 @@
           "last": 1796457626,
           "playlists": {
             "for the girls driving 85": 21
-          }
-        }
-      ]
-    },
-    {
-      "artist": "My Chemical Romance",
-      "album": "Danger Days: The True Lives of the Fabulous Killjoys",
-      "count": 88,
-      "first": 1788965302,
-      "last": 1797475514,
-      "songs": [
-        {
-          "artist": "My Chemical Romance",
-          "title": "Planetary (GO!)",
-          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
-          "count": 42,
-          "first": 1788965302,
-          "last": 1797315976,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "My Chemical Romance",
-          "title": "The Kids from Yesterday",
-          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
-          "count": 9,
-          "first": 1789613349,
-          "last": 1797475514,
-          "playlists": {
-            "MCR wednesday wind down": 9
-          }
-        },
-        {
-          "artist": "My Chemical Romance",
-          "title": "Summertime",
-          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
-          "count": 9,
-          "first": 1789609459,
-          "last": 1797474765,
-          "playlists": {
-            "MCR wednesday wind down": 9
-          }
-        },
-        {
-          "artist": "My Chemical Romance",
-          "title": "DESTROYA",
-          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
-          "count": 8,
-          "first": 1789001125,
-          "last": 1796266241,
-          "playlists": {
-            "MCR wednesday wind down": 8
-          }
-        },
-        {
-          "artist": "My Chemical Romance",
-          "title": "Vampire Money",
-          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
-          "count": 7,
-          "first": 1789003997,
-          "last": 1796266023,
-          "playlists": {
-            "MCR wednesday wind down": 7
-          }
-        },
-        {
-          "artist": "My Chemical Romance",
-          "title": "Na Na Na (Na Na Na Na Na Na Na Na Na)",
-          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
-          "count": 7,
-          "first": 1789612120,
-          "last": 1796265157,
-          "playlists": {
-            "MCR wednesday wind down": 7
-          }
-        },
-        {
-          "artist": "My Chemical Romance",
-          "title": "Bulletproof Heart",
-          "album": "Danger Days: The True Lives of the Fabulous Killjoys",
-          "count": 6,
-          "first": 1789008538,
-          "last": 1795056571,
-          "playlists": {
-            "MCR wednesday wind down": 6
           }
         }
       ]
@@ -7427,6 +7427,37 @@
       ]
     },
     {
+      "artist": "Vampire Weekend",
+      "album": "Father of the Bride",
+      "count": 83,
+      "first": 1788990464,
+      "last": 1797559099,
+      "songs": [
+        {
+          "artist": "Vampire Weekend",
+          "title": "How Long?",
+          "album": "Father of the Bride",
+          "count": 42,
+          "first": 1788990464,
+          "last": 1797537551,
+          "playlists": {
+            "1default": 42
+          }
+        },
+        {
+          "artist": "Vampire Weekend",
+          "title": "Harmony Hall",
+          "album": "Father of the Bride",
+          "count": 41,
+          "first": 1789108965,
+          "last": 1797559099,
+          "playlists": {
+            "1default": 41
+          }
+        }
+      ]
+    },
+    {
       "artist": "Mitski",
       "album": "Laurel Hell",
       "count": 83,
@@ -7451,37 +7482,6 @@
           "count": 40,
           "first": 1789055950,
           "last": 1797546782,
-          "playlists": {
-            "1default": 40
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Vampire Weekend",
-      "album": "Father of the Bride",
-      "count": 82,
-      "first": 1788990464,
-      "last": 1797537551,
-      "songs": [
-        {
-          "artist": "Vampire Weekend",
-          "title": "How Long?",
-          "album": "Father of the Bride",
-          "count": 42,
-          "first": 1788990464,
-          "last": 1797537551,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Vampire Weekend",
-          "title": "Harmony Hall",
-          "album": "Father of the Bride",
-          "count": 40,
-          "first": 1789108965,
-          "last": 1797382354,
           "playlists": {
             "1default": 40
           }
@@ -8084,9 +8084,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 15964,
+      "count": 15978,
       "first": 1788901564,
-      "last": 1797555574,
+      "last": 1797560815,
       "songs": [
         {
           "artist": "Tele Novella",
