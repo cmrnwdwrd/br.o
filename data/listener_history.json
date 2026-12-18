@@ -1,23 +1,8 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-18T06:47:12.706801+00:00",
+  "updatedAt": "2026-12-18T07:02:14.320758+00:00",
   "lastSampleSource": "primary",
   "recentSamples": [
-    {
-      "timestamp": "2026-09-19T06:50:32.087477+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-19T06:55:35.988788+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-19T07:00:34.831726+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
     {
       "timestamp": "2026-09-19T07:05:28.532279+00:00",
       "listeners": 1,
@@ -70810,27 +70795,17 @@
     },
     {
       "timestamp": "2026-12-18T06:47:12.706801+00:00",
+      "listeners": 1,
+      "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-18T07:02:14.320758+00:00",
       "listeners": 1,
       "source": "primary"
     }
   ],
   "samples": [
     {
-      "timestamp": "2026-09-19T06:50:32.087477+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-19T06:55:35.988788+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-09-19T07:00:34.831726+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
       "timestamp": "2026-09-19T07:05:28.532279+00:00",
       "listeners": 1,
       "source": "primary"
@@ -141622,6 +141597,11 @@
     },
     {
       "timestamp": "2026-12-18T06:47:12.706801+00:00",
+      "listeners": 1,
+      "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-18T07:02:14.320758+00:00",
       "listeners": 1,
       "source": "primary"
     }
@@ -141719,16 +141699,16 @@
       "date": "2026-09-19",
       "min": 1,
       "max": 2,
-      "sum": 18,
-      "count": 10,
-      "avg": 1.8
+      "sum": 21,
+      "count": 13,
+      "avg": 1.6153846153846154
     }
   ],
   "hourBins": [
     {
       "hour": 0,
-      "sum": 805,
-      "count": 687,
+      "sum": 806,
+      "count": 688,
       "min": 1,
       "max": 4
     },
@@ -141919,6 +141899,6 @@
       "count": 44,
       "avg": 1.6136363636363635
     },
-    "daysRecorded": 101
+    "daysRecorded": 102
   }
 }
