@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-19T14:32:24.048778+00:00",
+  "updatedAt": "2026-12-19T15:12:25.534336+00:00",
   "summary": {
-    "totalPlays": 34454,
+    "totalPlays": 34464,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797690705
+    "lastObserved": 1797693108
   },
   "topSongs": [
     {
@@ -373,6 +373,17 @@
       }
     },
     {
+      "artist": "The Shivas",
+      "title": "You Make Me Wanna Die",
+      "album": "You Know What to Do",
+      "count": 46,
+      "first": 1788975450,
+      "last": 1797691653,
+      "playlists": {
+        "1default": 46
+      }
+    },
+    {
       "artist": "Lil Darkie",
       "title": "TRAP METAL",
       "album": "TRAP METAL",
@@ -578,17 +589,6 @@
       "count": 45,
       "first": 1789085260,
       "last": 1797602196,
-      "playlists": {
-        "1default": 45
-      }
-    },
-    {
-      "artist": "Hazel English",
-      "title": "Five and Dime",
-      "album": "Wake UP!",
-      "count": 45,
-      "first": 1789065292,
-      "last": 1797601024,
       "playlists": {
         "1default": 45
       }
@@ -1637,9 +1637,9 @@
     },
     {
       "artist": "Opium",
-      "count": 338,
+      "count": 339,
       "first": 1788927400,
-      "last": 1797680281,
+      "last": 1797691823,
       "songs": [
         {
           "artist": "Opium",
@@ -1650,6 +1650,17 @@
           "last": 1797600783,
           "playlists": {
             "1default": 45
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Delusional",
+          "album": "PHANTOMS",
+          "count": 43,
+          "first": 1789057319,
+          "last": 1797691823,
+          "playlists": {
+            "1default": 43
           }
         },
         {
@@ -1672,17 +1683,6 @@
           "last": 1797642544,
           "playlists": {
             "1default": 43
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Delusional",
-          "album": "PHANTOMS",
-          "count": 42,
-          "first": 1789057319,
-          "last": 1797554821,
-          "playlists": {
-            "1default": 42
           }
         },
         {
@@ -4757,6 +4757,36 @@
       ]
     },
     {
+      "artist": "U2",
+      "count": 86,
+      "first": 1788921291,
+      "last": 1797692828,
+      "songs": [
+        {
+          "artist": "U2",
+          "title": "Sunday Bloody Sunday - Remastered 2008",
+          "album": "War (Remastered)",
+          "count": 44,
+          "first": 1788921291,
+          "last": 1797692828,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "U2",
+          "title": "Pride (In The Name Of Love) - Remastered 2009",
+          "album": "The Unforgettable Fire (Remastered)",
+          "count": 42,
+          "first": 1788964687,
+          "last": 1797524245,
+          "playlists": {
+            "1default": 42
+          }
+        }
+      ]
+    },
+    {
       "artist": "Yumi Zouma",
       "count": 86,
       "first": 1789054681,
@@ -5470,39 +5500,84 @@
           }
         }
       ]
-    },
+    }
+  ],
+  "topAlbums": [
     {
-      "artist": "Barrie",
-      "count": 85,
-      "first": 1788912861,
-      "last": 1797680953,
+      "artist": "Opium",
+      "album": "PHANTOMS",
+      "count": 252,
+      "first": 1788927400,
+      "last": 1797691823,
       "songs": [
         {
-          "artist": "Barrie",
-          "title": "Human Nature",
-          "album": "Happy To Be Here (Ext)",
+          "artist": "Opium",
+          "title": "Delusional",
+          "album": "PHANTOMS",
           "count": 43,
-          "first": 1788966960,
-          "last": 1797680953,
+          "first": 1789057319,
+          "last": 1797691823,
           "playlists": {
             "1default": 43
           }
         },
         {
-          "artist": "Barrie",
-          "title": "Hutch",
-          "album": "Happy To Be Here",
+          "artist": "Opium",
+          "title": "At Your Funeral",
+          "album": "PHANTOMS",
+          "count": 43,
+          "first": 1789109880,
+          "last": 1797680281,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "S T A R V E",
+          "album": "PHANTOMS",
+          "count": 43,
+          "first": 1788927400,
+          "last": 1797642544,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "No Pulse",
+          "album": "PHANTOMS",
           "count": 42,
-          "first": 1788912861,
-          "last": 1797600372,
+          "first": 1788946866,
+          "last": 1797547397,
           "playlists": {
             "1default": 42
           }
+        },
+        {
+          "artist": "Opium",
+          "title": "Rainfall",
+          "album": "PHANTOMS",
+          "count": 42,
+          "first": 1789064095,
+          "last": 1797366314,
+          "playlists": {
+            "1default": 42
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Broken Glass",
+          "album": "PHANTOMS",
+          "count": 39,
+          "first": 1788973540,
+          "last": 1797614759,
+          "playlists": {
+            "1default": 39
+          }
         }
       ]
-    }
-  ],
-  "topAlbums": [
+    },
     {
       "artist": "Atom Son of Man",
       "album": "1's a Man, 3's a Band",
@@ -5574,81 +5649,6 @@
           "last": 1797527419,
           "playlists": {
             "1default": 40
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Opium",
-      "album": "PHANTOMS",
-      "count": 251,
-      "first": 1788927400,
-      "last": 1797680281,
-      "songs": [
-        {
-          "artist": "Opium",
-          "title": "At Your Funeral",
-          "album": "PHANTOMS",
-          "count": 43,
-          "first": 1789109880,
-          "last": 1797680281,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "S T A R V E",
-          "album": "PHANTOMS",
-          "count": 43,
-          "first": 1788927400,
-          "last": 1797642544,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Delusional",
-          "album": "PHANTOMS",
-          "count": 42,
-          "first": 1789057319,
-          "last": 1797554821,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "No Pulse",
-          "album": "PHANTOMS",
-          "count": 42,
-          "first": 1788946866,
-          "last": 1797547397,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Rainfall",
-          "album": "PHANTOMS",
-          "count": 42,
-          "first": 1789064095,
-          "last": 1797366314,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Broken Glass",
-          "album": "PHANTOMS",
-          "count": 39,
-          "first": 1788973540,
-          "last": 1797614759,
-          "playlists": {
-            "1default": 39
           }
         }
       ]
@@ -8184,9 +8184,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 16209,
+      "count": 16219,
       "first": 1788901564,
-      "last": 1797690705,
+      "last": 1797693108,
       "songs": [
         {
           "artist": "Tele Novella",
