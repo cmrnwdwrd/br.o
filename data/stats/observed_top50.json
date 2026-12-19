@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-19T01:12:27.881806+00:00",
+  "updatedAt": "2026-12-19T01:22:13.838615+00:00",
   "summary": {
-    "totalPlays": 34290,
+    "totalPlays": 34293,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797642716
+    "lastObserved": 1797643201
   },
   "topSongs": [
     {
@@ -428,6 +428,17 @@
       }
     },
     {
+      "artist": "Tennis",
+      "title": "Need Your Love",
+      "album": "Swimmer",
+      "count": 45,
+      "first": 1789058225,
+      "last": 1797642970,
+      "playlists": {
+        "1default": 45
+      }
+    },
+    {
       "artist": "Jaguar Stevens",
       "title": "Dying Dance",
       "album": "Jaguar Stevens",
@@ -581,25 +592,14 @@
       "playlists": {
         "1default": 45
       }
-    },
-    {
-      "artist": "Teyana Taylor",
-      "title": "Gonna Love Me",
-      "album": "K.T.S.E.",
-      "count": 45,
-      "first": 1788929095,
-      "last": 1797394805,
-      "playlists": {
-        "1default": 45
-      }
     }
   ],
   "topArtists": [
     {
       "artist": "Lil Darkie",
-      "count": 674,
+      "count": 675,
       "first": 1788910325,
-      "last": 1797641544,
+      "last": 1797643201,
       "songs": [
         {
           "artist": "Lil Darkie",
@@ -622,6 +622,17 @@
           "last": 1797580012,
           "playlists": {
             "1default": 45
+          }
+        },
+        {
+          "artist": "Lil Darkie",
+          "title": "DARKIE STILL CANNOT RAP",
+          "album": "SWAMP DRAINED",
+          "count": 44,
+          "first": 1788910325,
+          "last": 1797643201,
+          "playlists": {
+            "1default": 44
           }
         },
         {
@@ -664,17 +675,6 @@
           "count": 43,
           "first": 1788983290,
           "last": 1797565736,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Lil Darkie",
-          "title": "DARKIE STILL CANNOT RAP",
-          "album": "SWAMP DRAINED",
-          "count": 43,
-          "first": 1788910325,
-          "last": 1797530008,
           "playlists": {
             "1default": 43
           }
@@ -1637,9 +1637,9 @@
     },
     {
       "artist": "Opium",
-      "count": 336,
+      "count": 337,
       "first": 1788927400,
-      "last": 1797614759,
+      "last": 1797642544,
       "songs": [
         {
           "artist": "Opium",
@@ -1650,6 +1650,17 @@
           "last": 1797600783,
           "playlists": {
             "1default": 45
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "S T A R V E",
+          "album": "PHANTOMS",
+          "count": 43,
+          "first": 1788927400,
+          "last": 1797642544,
+          "playlists": {
+            "1default": 43
           }
         },
         {
@@ -1681,17 +1692,6 @@
           "count": 42,
           "first": 1789109880,
           "last": 1797532467,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "S T A R V E",
-          "album": "PHANTOMS",
-          "count": 42,
-          "first": 1788927400,
-          "last": 1797505070,
           "playlists": {
             "1default": 42
           }
@@ -3111,6 +3111,81 @@
       ]
     },
     {
+      "artist": "Tennis",
+      "count": 136,
+      "first": 1788989320,
+      "last": 1797642970,
+      "songs": [
+        {
+          "artist": "Tennis",
+          "title": "Traveling",
+          "album": "Young & Old",
+          "count": 53,
+          "first": 1788989320,
+          "last": 1797580254,
+          "playlists": {
+            "1default": 47,
+            "landlockd surfrock": 6
+          }
+        },
+        {
+          "artist": "Tennis",
+          "title": "Need Your Love",
+          "album": "Swimmer",
+          "count": 45,
+          "first": 1789058225,
+          "last": 1797642970,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "Tennis",
+          "title": "Seafarer",
+          "album": "Cape Dory",
+          "count": 11,
+          "first": 1789248601,
+          "last": 1797118864,
+          "playlists": {
+            "landlockd surfrock": 11
+          }
+        },
+        {
+          "artist": "Tennis",
+          "title": "Tender as a Tomb",
+          "album": "Swimmer",
+          "count": 10,
+          "first": 1789253168,
+          "last": 1797119226,
+          "playlists": {
+            "landlockd surfrock": 10
+          }
+        },
+        {
+          "artist": "Tennis",
+          "title": "Baltimore",
+          "album": "Cape Dory",
+          "count": 9,
+          "first": 1790457192,
+          "last": 1797116917,
+          "playlists": {
+            "landlockd surfrock": 9
+          }
+        },
+        {
+          "artist": "Tennis",
+          "title": "Pigeon",
+          "album": "Cape Dory",
+          "count": 8,
+          "first": 1789854131,
+          "last": 1797114053,
+          "playlists": {
+            "landlockd surfrock": 8
+          }
+        }
+      ]
+    },
+    {
       "artist": "Weezer",
       "count": 136,
       "first": 1788946510,
@@ -3170,81 +3245,6 @@
           "last": 1796539993,
           "playlists": {
             "sad girl no friends saturday": 2
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Tennis",
-      "count": 135,
-      "first": 1788989320,
-      "last": 1797580254,
-      "songs": [
-        {
-          "artist": "Tennis",
-          "title": "Traveling",
-          "album": "Young & Old",
-          "count": 53,
-          "first": 1788989320,
-          "last": 1797580254,
-          "playlists": {
-            "1default": 47,
-            "landlockd surfrock": 6
-          }
-        },
-        {
-          "artist": "Tennis",
-          "title": "Need Your Love",
-          "album": "Swimmer",
-          "count": 44,
-          "first": 1789058225,
-          "last": 1797462846,
-          "playlists": {
-            "1default": 44
-          }
-        },
-        {
-          "artist": "Tennis",
-          "title": "Seafarer",
-          "album": "Cape Dory",
-          "count": 11,
-          "first": 1789248601,
-          "last": 1797118864,
-          "playlists": {
-            "landlockd surfrock": 11
-          }
-        },
-        {
-          "artist": "Tennis",
-          "title": "Tender as a Tomb",
-          "album": "Swimmer",
-          "count": 10,
-          "first": 1789253168,
-          "last": 1797119226,
-          "playlists": {
-            "landlockd surfrock": 10
-          }
-        },
-        {
-          "artist": "Tennis",
-          "title": "Baltimore",
-          "album": "Cape Dory",
-          "count": 9,
-          "first": 1790457192,
-          "last": 1797116917,
-          "playlists": {
-            "landlockd surfrock": 9
-          }
-        },
-        {
-          "artist": "Tennis",
-          "title": "Pigeon",
-          "album": "Cape Dory",
-          "count": 8,
-          "first": 1789854131,
-          "last": 1797114053,
-          "playlists": {
-            "landlockd surfrock": 8
           }
         }
       ]
@@ -5581,10 +5581,21 @@
     {
       "artist": "Opium",
       "album": "PHANTOMS",
-      "count": 249,
+      "count": 250,
       "first": 1788927400,
-      "last": 1797614759,
+      "last": 1797642544,
       "songs": [
+        {
+          "artist": "Opium",
+          "title": "S T A R V E",
+          "album": "PHANTOMS",
+          "count": 43,
+          "first": 1788927400,
+          "last": 1797642544,
+          "playlists": {
+            "1default": 43
+          }
+        },
         {
           "artist": "Opium",
           "title": "Delusional",
@@ -5614,17 +5625,6 @@
           "count": 42,
           "first": 1789109880,
           "last": 1797532467,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "S T A R V E",
-          "album": "PHANTOMS",
-          "count": 42,
-          "first": 1788927400,
-          "last": 1797505070,
           "playlists": {
             "1default": 42
           }
@@ -8184,9 +8184,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 16131,
+      "count": 16134,
       "first": 1788901564,
-      "last": 1797642716,
+      "last": 1797643201,
       "songs": [
         {
           "artist": "Tele Novella",
