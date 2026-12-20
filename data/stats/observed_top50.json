@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-20T09:52:20.588689+00:00",
+  "updatedAt": "2026-12-20T10:32:16.577871+00:00",
   "summary": {
-    "totalPlays": 34703,
+    "totalPlays": 34714,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797760266
+    "lastObserved": 1797762560
   },
   "topSongs": [
     {
@@ -122,6 +122,18 @@
       }
     },
     {
+      "artist": "Mommy Long Legs",
+      "title": "Weird Girl",
+      "album": "Assholes",
+      "count": 67,
+      "first": 1789072780,
+      "last": 1797761987,
+      "playlists": {
+        "1default": 47,
+        "anti-capitalist weekday afternoon #1": 20
+      }
+    },
+    {
       "artist": "Viagra Boys",
       "title": "Worms",
       "album": "Street Worms",
@@ -131,18 +143,6 @@
       "playlists": {
         "1default": 49,
         "anti-capitalist weekday afternoon #1": 18
-      }
-    },
-    {
-      "artist": "Mommy Long Legs",
-      "title": "Weird Girl",
-      "album": "Assholes",
-      "count": 66,
-      "first": 1789072780,
-      "last": 1797568079,
-      "playlists": {
-        "1default": 46,
-        "anti-capitalist weekday afternoon #1": 20
       }
     },
     {
@@ -2200,10 +2200,21 @@
     },
     {
       "artist": "The Czars",
-      "count": 249,
+      "count": 250,
       "first": 1788963949,
-      "last": 1797733189,
+      "last": 1797760511,
       "songs": [
+        {
+          "artist": "The Czars",
+          "title": "Paint the Moon",
+          "album": "Best Of",
+          "count": 43,
+          "first": 1789015116,
+          "last": 1797760511,
+          "playlists": {
+            "1default": 43
+          }
+        },
         {
           "artist": "The Czars",
           "title": "Song to the Siren",
@@ -2233,17 +2244,6 @@
           "count": 42,
           "first": 1789218669,
           "last": 1797628809,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Paint the Moon",
-          "album": "Best Of",
-          "count": 42,
-          "first": 1789015116,
-          "last": 1797549982,
           "playlists": {
             "1default": 42
           }
@@ -4348,6 +4348,47 @@
       ]
     },
     {
+      "artist": "Vampire Weekend",
+      "count": 93,
+      "first": 1788990464,
+      "last": 1797760950,
+      "songs": [
+        {
+          "artist": "Vampire Weekend",
+          "title": "How Long?",
+          "album": "Father of the Bride",
+          "count": 43,
+          "first": 1788990464,
+          "last": 1797727741,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Vampire Weekend",
+          "title": "Harmony Hall",
+          "album": "Father of the Bride",
+          "count": 42,
+          "first": 1789108965,
+          "last": 1797760950,
+          "playlists": {
+            "1default": 42
+          }
+        },
+        {
+          "artist": "Vampire Weekend",
+          "title": "Campus",
+          "album": "Vampire Weekend",
+          "count": 8,
+          "first": 1789762855,
+          "last": 1797629096,
+          "playlists": {
+            "escaping from cu boulder by giselle": 8
+          }
+        }
+      ]
+    },
+    {
       "artist": "Leon Bridges",
       "count": 93,
       "first": 1788919285,
@@ -4384,47 +4425,6 @@
           "last": 1796544805,
           "playlists": {
             "christmas rn": 6
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Vampire Weekend",
-      "count": 92,
-      "first": 1788990464,
-      "last": 1797727741,
-      "songs": [
-        {
-          "artist": "Vampire Weekend",
-          "title": "How Long?",
-          "album": "Father of the Bride",
-          "count": 43,
-          "first": 1788990464,
-          "last": 1797727741,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Vampire Weekend",
-          "title": "Harmony Hall",
-          "album": "Father of the Bride",
-          "count": 41,
-          "first": 1789108965,
-          "last": 1797559099,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Vampire Weekend",
-          "title": "Campus",
-          "album": "Vampire Weekend",
-          "count": 8,
-          "first": 1789762855,
-          "last": 1797629096,
-          "playlists": {
-            "escaping from cu boulder by giselle": 8
           }
         }
       ]
@@ -5112,10 +5112,21 @@
     {
       "artist": "The Czars",
       "album": "Best Of",
-      "count": 249,
+      "count": 250,
       "first": 1788963949,
-      "last": 1797733189,
+      "last": 1797760511,
       "songs": [
+        {
+          "artist": "The Czars",
+          "title": "Paint the Moon",
+          "album": "Best Of",
+          "count": 43,
+          "first": 1789015116,
+          "last": 1797760511,
+          "playlists": {
+            "1default": 43
+          }
+        },
         {
           "artist": "The Czars",
           "title": "Song to the Siren",
@@ -5145,17 +5156,6 @@
           "count": 42,
           "first": 1789218669,
           "last": 1797628809,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Paint the Moon",
-          "album": "Best Of",
-          "count": 42,
-          "first": 1789015116,
-          "last": 1797549982,
           "playlists": {
             "1default": 42
           }
@@ -6972,6 +6972,37 @@
       ]
     },
     {
+      "artist": "Vampire Weekend",
+      "album": "Father of the Bride",
+      "count": 85,
+      "first": 1788990464,
+      "last": 1797760950,
+      "songs": [
+        {
+          "artist": "Vampire Weekend",
+          "title": "How Long?",
+          "album": "Father of the Bride",
+          "count": 43,
+          "first": 1788990464,
+          "last": 1797727741,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Vampire Weekend",
+          "title": "Harmony Hall",
+          "album": "Father of the Bride",
+          "count": 42,
+          "first": 1789108965,
+          "last": 1797760950,
+          "playlists": {
+            "1default": 42
+          }
+        }
+      ]
+    },
+    {
       "artist": "Mitski",
       "album": "Laurel Hell",
       "count": 85,
@@ -6996,37 +7027,6 @@
           "count": 41,
           "first": 1789055950,
           "last": 1797696168,
-          "playlists": {
-            "1default": 41
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Vampire Weekend",
-      "album": "Father of the Bride",
-      "count": 84,
-      "first": 1788990464,
-      "last": 1797727741,
-      "songs": [
-        {
-          "artist": "Vampire Weekend",
-          "title": "How Long?",
-          "album": "Father of the Bride",
-          "count": 43,
-          "first": 1788990464,
-          "last": 1797727741,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Vampire Weekend",
-          "title": "Harmony Hall",
-          "album": "Father of the Bride",
-          "count": 41,
-          "first": 1789108965,
-          "last": 1797559099,
           "playlists": {
             "1default": 41
           }
@@ -7640,9 +7640,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 16317,
+      "count": 16328,
       "first": 1788901564,
-      "last": 1797760266,
+      "last": 1797762560,
       "songs": [
         {
           "artist": "Tele Novella",
