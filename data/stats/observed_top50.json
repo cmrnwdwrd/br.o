@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-21T15:57:21.485624+00:00",
+  "updatedAt": "2026-12-21T16:42:23.708752+00:00",
   "summary": {
-    "totalPlays": 35129,
+    "totalPlays": 35142,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797868587
+    "lastObserved": 1797871174
   },
   "topSongs": [
     {
@@ -4838,6 +4838,36 @@
       ]
     },
     {
+      "artist": "David Bowie",
+      "count": 87,
+      "first": 1788912385,
+      "last": 1797870900,
+      "songs": [
+        {
+          "artist": "David Bowie",
+          "title": "I'm Afraid of Americans (V1)",
+          "album": "Legacy (Deluxe Edition)",
+          "count": 47,
+          "first": 1788912385,
+          "last": 1797826035,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "David Bowie",
+          "title": "Rebel Rebel - 2016 Remaster",
+          "album": "Diamond Dogs (2016 Remaster)",
+          "count": 40,
+          "first": 1789129746,
+          "last": 1797870900,
+          "playlists": {
+            "1default": 40
+          }
+        }
+      ]
+    },
+    {
       "artist": "Beach Bunny",
       "count": 87,
       "first": 1788966457,
@@ -4932,36 +4962,6 @@
           "count": 43,
           "first": 1789235365,
           "last": 1797713232,
-          "playlists": {
-            "1default": 43
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Juno Rossa",
-      "count": 87,
-      "first": 1789166634,
-      "last": 1797795751,
-      "songs": [
-        {
-          "artist": "Juno Rossa",
-          "title": "Paris For The Summer",
-          "album": "Chasing Animals",
-          "count": 44,
-          "first": 1789166634,
-          "last": 1797704926,
-          "playlists": {
-            "1default": 44
-          }
-        },
-        {
-          "artist": "Juno Rossa",
-          "title": "Like A Lover",
-          "album": "Chasing Animals",
-          "count": 43,
-          "first": 1789167660,
-          "last": 1797795751,
           "playlists": {
             "1default": 43
           }
@@ -7651,9 +7651,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 16554,
+      "count": 16567,
       "first": 1788901564,
-      "last": 1797868587,
+      "last": 1797871174,
       "songs": [
         {
           "artist": "Tele Novella",
