@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T10:32:21.096411+00:00",
+  "updatedAt": "2026-12-21T11:27:22.272581+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1184,
-    "firstObserved": 1790073217,
-    "lastObserved": 1797840976
+    "sessionCount": 1185,
+    "firstObserved": 1790076542,
+    "lastObserved": 1797850838
   },
   "playlists": [
     {
       "playlist": "1default",
       "sessionCount": 470,
-      "playCount": 14211,
+      "playCount": 14217,
       "firstObserved": 1790085746,
       "lastObserved": 1797840976,
       "typicalStartMinute": 334,
@@ -24,8 +24,8 @@
           48.7,
           551.9,
           761.7,
-          661.0,
-          65.8,
+          685.5,
+          66.3,
           1.7,
           29.1,
           0.0,
@@ -219,9 +219,9 @@
           179.0,
           165.0,
           165.8,
-          170.5,
-          159.8,
-          41.3,
+          180.0,
+          174.8,
+          41.9,
           5.5,
           5.0,
           13.9,
@@ -1129,9 +1129,9 @@
       "recentSessions": [
         {
           "start": 1797840976,
-          "end": 1797849329,
-          "durationMinutes": 139,
-          "playCount": 38
+          "end": 1797850835,
+          "durationMinutes": 164,
+          "playCount": 44
         },
         {
           "start": 1797837257,
@@ -2476,11 +2476,11 @@
     },
     {
       "playlist": "freestyle beats to crash your car to",
-      "sessionCount": 54,
-      "playCount": 1475,
-      "firstObserved": 1790073217,
-      "lastObserved": 1797507566,
-      "typicalStartMinute": 253,
+      "sessionCount": 55,
+      "playCount": 1469,
+      "firstObserved": 1790076542,
+      "lastObserved": 1797850838,
+      "typicalStartMinute": 254,
       "typicalDurationMinutes": 119,
       "confidence": "High",
       "heatmapMinutes": [
@@ -2489,7 +2489,7 @@
           0.0,
           0.0,
           0.0,
-          591.8,
+          621.0,
           678.3,
           37.5,
           0.0,
@@ -2515,8 +2515,8 @@
           0.0,
           0.0,
           0.0,
-          612.9,
-          760.3,
+          586.5,
+          731.2,
           45.5,
           0.0,
           0.0,
@@ -2685,8 +2685,8 @@
           0.0,
           0.0,
           0.0,
-          121.2,
-          159.5,
+          135.6,
+          174.4,
           160.0,
           151.1,
           163.3,
@@ -2785,10 +2785,10 @@
           0.0,
           110.6,
           162.5,
-          165.4,
-          174.3,
-          175.3,
-          195.0,
+          154.0,
+          159.3,
+          160.3,
+          181.0,
           195.0,
           195.0,
           43.0,
@@ -3361,7 +3361,7 @@
           0,
           0,
           0,
-          12,
+          13,
           2,
           0,
           0,
@@ -3387,8 +3387,8 @@
           0,
           0,
           0,
-          13,
-          2,
+          12,
+          3,
           0,
           0,
           0,
@@ -3542,15 +3542,15 @@
       "likelyWindows": [
         {
           "weekday": 0,
-          "sessions": 14,
-          "typicalStartMinute": 256,
+          "sessions": 15,
+          "typicalStartMinute": 255,
           "typicalDurationMinutes": 119,
           "confidence": "High"
         },
         {
           "weekday": 1,
           "sessions": 15,
-          "typicalStartMinute": 258,
+          "typicalStartMinute": 261,
           "typicalDurationMinutes": 118,
           "confidence": "High"
         },
@@ -3570,6 +3570,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797850838,
+          "end": 1797852593,
+          "durationMinutes": 29,
+          "playCount": 9
+        },
         {
           "start": 1797507566,
           "end": 1797512458,
@@ -3683,12 +3689,6 @@
           "end": 1795438816,
           "durationMinutes": 20,
           "playCount": 5
-        },
-        {
-          "start": 1795086031,
-          "end": 1795093240,
-          "durationMinutes": 120,
-          "playCount": 35
         }
       ]
     },
