@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-21T03:17:21.700765+00:00",
+  "updatedAt": "2026-12-21T03:27:18.289551+00:00",
   "summary": {
-    "totalPlays": 34930,
+    "totalPlays": 34933,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1797823023
+    "lastObserved": 1797823562
   },
   "topSongs": [
     {
@@ -22,6 +22,18 @@
       "playlists": {
         "breakbeat": 46,
         "1default": 32
+      }
+    },
+    {
+      "artist": "CAKE",
+      "title": "Rock 'n' Roll Lifestyle",
+      "album": "Motorcade of Generosity",
+      "count": 72,
+      "first": 1789014862,
+      "last": 1797823150,
+      "playlists": {
+        "1default": 52,
+        "anti-capitalist weekday afternoon #1": 20
       }
     },
     {
@@ -47,18 +59,6 @@
       "playlists": {
         "1default": 54,
         "anti-capitalist weekday afternoon #1": 18
-      }
-    },
-    {
-      "artist": "CAKE",
-      "title": "Rock 'n' Roll Lifestyle",
-      "album": "Motorcade of Generosity",
-      "count": 71,
-      "first": 1789014862,
-      "last": 1797642716,
-      "playlists": {
-        "1default": 51,
-        "anti-capitalist weekday afternoon #1": 20
       }
     },
     {
@@ -597,9 +597,9 @@
   "topArtists": [
     {
       "artist": "Lil Darkie",
-      "count": 684,
+      "count": 685,
       "first": 1788910325,
-      "last": 1797816121,
+      "last": 1797823403,
       "songs": [
         {
           "artist": "Lil Darkie",
@@ -659,6 +659,17 @@
         },
         {
           "artist": "Lil Darkie",
+          "title": "DISINTEGRATE",
+          "album": "SWAMP",
+          "count": 44,
+          "first": 1788983290,
+          "last": 1797823403,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "Lil Darkie",
           "title": "negative and hating",
           "album": "THE FUTURE IS DARK (DELUXE)",
           "count": 44,
@@ -697,17 +708,6 @@
           "count": 43,
           "first": 1788926373,
           "last": 1797759748,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Lil Darkie",
-          "title": "DISINTEGRATE",
-          "album": "SWAMP",
-          "count": 43,
-          "first": 1788983290,
-          "last": 1797565736,
           "playlists": {
             "1default": 43
           }
@@ -5459,10 +5459,21 @@
     {
       "artist": "Lil Darkie",
       "album": "SWAMP",
-      "count": 169,
+      "count": 170,
       "first": 1788926373,
-      "last": 1797759748,
+      "last": 1797823403,
       "songs": [
+        {
+          "artist": "Lil Darkie",
+          "title": "DISINTEGRATE",
+          "album": "SWAMP",
+          "count": 44,
+          "first": 1788983290,
+          "last": 1797823403,
+          "playlists": {
+            "1default": 44
+          }
+        },
         {
           "artist": "Lil Darkie",
           "title": "LA LA UNDERBELLY",
@@ -5481,17 +5492,6 @@
           "count": 43,
           "first": 1788926373,
           "last": 1797759748,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Lil Darkie",
-          "title": "DISINTEGRATE",
-          "album": "SWAMP",
-          "count": 43,
-          "first": 1788983290,
-          "last": 1797565736,
           "playlists": {
             "1default": 43
           }
@@ -7303,6 +7303,27 @@
       ]
     },
     {
+      "artist": "CAKE",
+      "album": "Motorcade of Generosity",
+      "count": 72,
+      "first": 1789014862,
+      "last": 1797823150,
+      "songs": [
+        {
+          "artist": "CAKE",
+          "title": "Rock 'n' Roll Lifestyle",
+          "album": "Motorcade of Generosity",
+          "count": 72,
+          "first": 1789014862,
+          "last": 1797823150,
+          "playlists": {
+            "1default": 52,
+            "anti-capitalist weekday afternoon #1": 20
+          }
+        }
+      ]
+    },
+    {
       "artist": "George Harrison",
       "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
       "count": 72,
@@ -7394,27 +7415,6 @@
           "playlists": {
             "1default": 54,
             "anti-capitalist weekday afternoon #1": 18
-          }
-        }
-      ]
-    },
-    {
-      "artist": "CAKE",
-      "album": "Motorcade of Generosity",
-      "count": 71,
-      "first": 1789014862,
-      "last": 1797642716,
-      "songs": [
-        {
-          "artist": "CAKE",
-          "title": "Rock 'n' Roll Lifestyle",
-          "album": "Motorcade of Generosity",
-          "count": 71,
-          "first": 1789014862,
-          "last": 1797642716,
-          "playlists": {
-            "1default": 51,
-            "anti-capitalist weekday afternoon #1": 20
           }
         }
       ]
@@ -7652,9 +7652,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 16449,
+      "count": 16452,
       "first": 1788901564,
-      "last": 1797823023,
+      "last": 1797823562,
       "songs": [
         {
           "artist": "Tele Novella",
@@ -7679,6 +7679,17 @@
           }
         },
         {
+          "artist": "CAKE",
+          "title": "Rock 'n' Roll Lifestyle",
+          "album": "Motorcade of Generosity",
+          "count": 52,
+          "first": 1789014862,
+          "last": 1797823150,
+          "playlists": {
+            "1default": 52
+          }
+        },
+        {
           "artist": "Modest Mouse",
           "title": "Bury Me With It",
           "album": "Good News For People Who Love Bad News",
@@ -7696,17 +7707,6 @@
           "count": 51,
           "first": 1788993017,
           "last": 1797702155,
-          "playlists": {
-            "1default": 51
-          }
-        },
-        {
-          "artist": "Ramones",
-          "title": "Judy Is a Punk - 2016 Remaster",
-          "album": "Ramones (40th Anniversary Deluxe Edition; 2016 Remaster)",
-          "count": 51,
-          "first": 1788968644,
-          "last": 1797683453,
           "playlists": {
             "1default": 51
           }
