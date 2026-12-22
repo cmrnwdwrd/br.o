@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T03:07:20.547122+00:00",
+  "updatedAt": "2026-12-22T05:02:24.349909+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
     "sessionCount": 1183,
-    "firstObserved": 1790132927,
-    "lastObserved": 1797901184
+    "firstObserved": 1790139847,
+    "lastObserved": 1797912831
   },
   "playlists": [
     {
       "playlist": "1default",
       "sessionCount": 471,
-      "playCount": 14170,
-      "firstObserved": 1790132927,
-      "lastObserved": 1797901184,
+      "playCount": 14156,
+      "firstObserved": 1790147660,
+      "lastObserved": 1797912831,
       "typicalStartMinute": 333,
       "typicalDurationMinutes": 43,
       "confidence": "Low",
@@ -42,8 +42,8 @@
           733.2,
           763.2,
           687.5,
-          660.0,
-          558.2,
+          706.1,
+          563.4,
           50.9
         ],
         [
@@ -68,8 +68,8 @@
           660.0,
           660.0,
           660.0,
-          699.3,
-          545.8,
+          648.1,
+          497.8,
           38.0
         ],
         [
@@ -289,11 +289,11 @@
           167.8,
           165.0,
           165.0,
-          165.0,
-          165.0,
-          165.0,
-          165.0,
-          165.0,
+          166.2,
+          180.0,
+          180.0,
+          180.0,
+          170.2,
           165.0,
           169.9,
           58.2,
@@ -387,14 +387,14 @@
           165.0,
           165.0,
           165.0,
-          171.2,
-          180.0,
-          180.0,
-          168.1,
           165.0,
           165.0,
-          167.7,
-          48.1,
+          165.0,
+          153.1,
+          150.0,
+          150.0,
+          152.7,
+          45.1,
           20.3,
           10.0,
           7.7,
@@ -914,7 +914,7 @@
           0,
           1,
           0,
-          0,
+          1,
           1,
           0
         ],
@@ -940,7 +940,7 @@
           0,
           0,
           0,
-          1,
+          0,
           1,
           7
         ],
@@ -1078,15 +1078,15 @@
       "likelyWindows": [
         {
           "weekday": 0,
-          "sessions": 60,
-          "typicalStartMinute": 144,
+          "sessions": 61,
+          "typicalStartMinute": 120,
           "typicalDurationMinutes": 165,
           "confidence": "Low"
         },
         {
           "weekday": 1,
-          "sessions": 54,
-          "typicalStartMinute": 158,
+          "sessions": 53,
+          "typicalStartMinute": 182,
           "typicalDurationMinutes": 30,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1797912831,
+          "end": 1797915913,
+          "durationMinutes": 51,
+          "playCount": 14
+        },
         {
           "start": 1797901184,
           "end": 1797908980,
@@ -1240,12 +1246,6 @@
           "end": 1797713038,
           "durationMinutes": 28,
           "playCount": 3
-        },
-        {
-          "start": 1797700959,
-          "end": 1797710649,
-          "durationMinutes": 162,
-          "playCount": 36
         }
       ]
     },
@@ -6131,8 +6131,8 @@
     {
       "playlist": "more home alone",
       "sessionCount": 35,
-      "playCount": 425,
-      "firstObserved": 1790138929,
+      "playCount": 419,
+      "firstObserved": 1790139847,
       "lastObserved": 1797400835,
       "typicalStartMinute": 1371,
       "typicalDurationMinutes": 40,
@@ -6187,8 +6187,8 @@
           0.0,
           0.0,
           0.0,
-          120.8,
-          132.5
+          109.6,
+          128.4
         ],
         [
           0.0,
@@ -6512,8 +6512,8 @@
           0.0,
           0.0,
           0.0,
-          120.8,
-          126.9,
+          109.6,
+          122.8,
           5.7,
           0.0,
           0.0
@@ -7059,8 +7059,8 @@
           0,
           0,
           0,
-          11,
-          1
+          10,
+          2
         ],
         [
           0,
@@ -7204,8 +7204,8 @@
         {
           "weekday": 1,
           "sessions": 12,
-          "typicalStartMinute": 1369,
-          "typicalDurationMinutes": 23,
+          "typicalStartMinute": 1371,
+          "typicalDurationMinutes": 22,
           "confidence": "High"
         },
         {
