@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-23T18:12:59.689943+00:00",
+  "updatedAt": "2026-12-23T18:27:47.859119+00:00",
   "summary": {
-    "totalPlays": 35829,
+    "totalPlays": 35834,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798049504
+    "lastObserved": 1798050409
   },
   "topSongs": [
     {
@@ -450,6 +450,17 @@
       }
     },
     {
+      "artist": "Opium",
+      "title": "Dirge",
+      "album": "Dirge",
+      "count": 47,
+      "first": 1789064784,
+      "last": 1798050409,
+      "playlists": {
+        "1default": 47
+      }
+    },
+    {
       "artist": "The Ephinjis",
       "title": "Hot to Go!",
       "album": "Hot to Go!",
@@ -577,17 +588,6 @@
       "count": 47,
       "first": 1788974590,
       "last": 1797961840,
-      "playlists": {
-        "1default": 47
-      }
-    },
-    {
-      "artist": "Of Monsters and Men",
-      "title": "Wars",
-      "album": "FEVER DREAM",
-      "count": 47,
-      "first": 1788991170,
-      "last": 1797958020,
       "playlists": {
         "1default": 47
       }
@@ -1449,9 +1449,9 @@
     },
     {
       "artist": "Mitski",
-      "count": 376,
+      "count": 377,
       "first": 1788920128,
-      "last": 1797969567,
+      "last": 1798050024,
       "songs": [
         {
           "artist": "Mitski",
@@ -1469,11 +1469,11 @@
           "artist": "Mitski",
           "title": "Should've Been Me",
           "album": "Laurel Hell",
-          "count": 45,
+          "count": 46,
           "first": 1788920128,
-          "last": 1797819601,
+          "last": 1798050024,
           "playlists": {
-            "1default": 45
+            "1default": 46
           }
         },
         {
@@ -1636,19 +1636,19 @@
     },
     {
       "artist": "Opium",
-      "count": 355,
+      "count": 356,
       "first": 1788927400,
-      "last": 1797994725,
+      "last": 1798050409,
       "songs": [
         {
           "artist": "Opium",
           "title": "Dirge",
           "album": "Dirge",
-          "count": 46,
+          "count": 47,
           "first": 1789064784,
-          "last": 1797893956,
+          "last": 1798050409,
           "playlists": {
-            "1default": 46
+            "1default": 47
           }
         },
         {
@@ -6879,6 +6879,37 @@
       ]
     },
     {
+      "artist": "Mitski",
+      "album": "Laurel Hell",
+      "count": 89,
+      "first": 1788920128,
+      "last": 1798050024,
+      "songs": [
+        {
+          "artist": "Mitski",
+          "title": "Should've Been Me",
+          "album": "Laurel Hell",
+          "count": 46,
+          "first": 1788920128,
+          "last": 1798050024,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Mitski",
+          "title": "Love Me More",
+          "album": "Laurel Hell",
+          "count": 43,
+          "first": 1789055950,
+          "last": 1797969567,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "Juno Rossa",
       "album": "Chasing Animals",
       "count": 89,
@@ -6903,37 +6934,6 @@
           "count": 43,
           "first": 1789167660,
           "last": 1797795751,
-          "playlists": {
-            "1default": 43
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Mitski",
-      "album": "Laurel Hell",
-      "count": 88,
-      "first": 1788920128,
-      "last": 1797969567,
-      "songs": [
-        {
-          "artist": "Mitski",
-          "title": "Should've Been Me",
-          "album": "Laurel Hell",
-          "count": 45,
-          "first": 1788920128,
-          "last": 1797819601,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Mitski",
-          "title": "Love Me More",
-          "album": "Laurel Hell",
-          "count": 43,
-          "first": 1789055950,
-          "last": 1797969567,
           "playlists": {
             "1default": 43
           }
@@ -7640,9 +7640,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 16937,
+      "count": 16942,
       "first": 1788901564,
-      "last": 1798049504,
+      "last": 1798050409,
       "songs": [
         {
           "artist": "Tele Novella",
