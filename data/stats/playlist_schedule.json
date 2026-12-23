@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T10:42:52.298906+00:00",
+  "updatedAt": "2026-12-23T11:22:50.275137+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1178,
-    "firstObserved": 1790246699,
-    "lastObserved": 1798021905
+    "sessionCount": 1179,
+    "firstObserved": 1790249002,
+    "lastObserved": 1798023761
   },
   "playlists": [
     {
       "playlist": "1default",
       "sessionCount": 469,
-      "playCount": 14222,
+      "playCount": 14227,
       "firstObserved": 1790258591,
       "lastObserved": 1798021905,
       "typicalStartMinute": 334,
@@ -76,8 +76,8 @@
           26.0,
           52.7,
           5.6,
-          278.6,
-          51.8,
+          294.6,
+          54.4,
           0.0,
           33.9,
           0.0,
@@ -415,9 +415,9 @@
           0.0,
           0.0,
           0.0,
-          136.8,
-          141.8,
-          42.0,
+          137.8,
+          156.8,
+          44.7,
           6.0,
           3.8,
           0.0,
@@ -1094,7 +1094,7 @@
           "weekday": 2,
           "sessions": 88,
           "typicalStartMinute": 174,
-          "typicalDurationMinutes": 30,
+          "typicalDurationMinutes": 31,
           "confidence": "Low"
         },
         {
@@ -1129,9 +1129,9 @@
       "recentSessions": [
         {
           "start": 1798021905,
-          "end": 1798022642,
-          "durationMinutes": 12,
-          "playCount": 4
+          "end": 1798023761,
+          "durationMinutes": 31,
+          "playCount": 9
         },
         {
           "start": 1797998949,
@@ -2476,11 +2476,11 @@
     },
     {
       "playlist": "freestyle beats to crash your car to",
-      "sessionCount": 54,
-      "playCount": 1470,
-      "firstObserved": 1790246699,
-      "lastObserved": 1797937444,
-      "typicalStartMinute": 253,
+      "sessionCount": 55,
+      "playCount": 1464,
+      "firstObserved": 1790249002,
+      "lastObserved": 1798023761,
+      "typicalStartMinute": 254,
       "typicalDurationMinutes": 119,
       "confidence": "High",
       "heatmapMinutes": [
@@ -2541,7 +2541,7 @@
           0.0,
           0.0,
           0.0,
-          567.4,
+          590.3,
           660.0,
           36.3,
           0.0,
@@ -2567,8 +2567,8 @@
           0.0,
           0.0,
           0.0,
-          554.0,
-          660.0,
+          539.0,
+          636.6,
           37.8,
           0.0,
           0.0,
@@ -2881,8 +2881,8 @@
           0.0,
           0.0,
           0.0,
-          95.8,
-          145.4,
+          108.1,
+          156.0,
           161.2,
           165.0,
           165.0,
@@ -2981,10 +2981,10 @@
           0.0,
           98.9,
           148.2,
-          141.9,
-          165.0,
-          165.0,
-          165.0,
+          141.8,
+          150.0,
+          150.0,
+          156.6,
           165.0,
           165.0,
           37.8,
@@ -3413,7 +3413,7 @@
           0,
           0,
           0,
-          12,
+          13,
           0,
           0,
           0,
@@ -3439,8 +3439,8 @@
           0,
           0,
           0,
-          12,
-          0,
+          11,
+          1,
           0,
           0,
           0,
@@ -3556,7 +3556,7 @@
         },
         {
           "weekday": 2,
-          "sessions": 12,
+          "sessions": 13,
           "typicalStartMinute": 249,
           "typicalDurationMinutes": 119,
           "confidence": "High"
@@ -3564,12 +3564,18 @@
         {
           "weekday": 3,
           "sessions": 12,
-          "typicalStartMinute": 251,
+          "typicalStartMinute": 254,
           "typicalDurationMinutes": 120,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798023761,
+          "end": 1798025136,
+          "durationMinutes": 23,
+          "playCount": 5
+        },
         {
           "start": 1797937444,
           "end": 1797944415,
@@ -3683,12 +3689,6 @@
           "end": 1795611994,
           "durationMinutes": 121,
           "playCount": 35
-        },
-        {
-          "start": 1795522378,
-          "end": 1795525372,
-          "durationMinutes": 50,
-          "playCount": 11
         }
       ]
     },
