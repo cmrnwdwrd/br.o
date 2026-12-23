@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-23T21:07:58.597079+00:00",
+  "updatedAt": "2026-12-23T21:42:53.166465+00:00",
   "summary": {
-    "totalPlays": 35864,
+    "totalPlays": 35873,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798060069
+    "lastObserved": 1798062017
   },
   "topSongs": [
     {
@@ -218,6 +218,18 @@
       }
     },
     {
+      "artist": "Tennis",
+      "title": "Traveling",
+      "album": "Young & Old",
+      "count": 55,
+      "first": 1788989320,
+      "last": 1798061500,
+      "playlists": {
+        "1default": 49,
+        "landlockd surfrock": 6
+      }
+    },
+    {
       "artist": "Los Narwhals",
       "title": "Surfer Babe",
       "album": "Lagrimas de Agave",
@@ -239,18 +251,6 @@
       "playlists": {
         "1default": 47,
         "landlockd surfrock": 7
-      }
-    },
-    {
-      "artist": "Tennis",
-      "title": "Traveling",
-      "album": "Young & Old",
-      "count": 54,
-      "first": 1788989320,
-      "last": 1797826975,
-      "playlists": {
-        "1default": 48,
-        "landlockd surfrock": 6
       }
     },
     {
@@ -450,6 +450,28 @@
       }
     },
     {
+      "artist": "Squirrel Flower",
+      "title": "So Hot You're Hurting My Feelings",
+      "album": "Take It or Leave It / So Hot You're Hurting My Feelings",
+      "count": 47,
+      "first": 1789056580,
+      "last": 1798061291,
+      "playlists": {
+        "1default": 47
+      }
+    },
+    {
+      "artist": "Sjowgren",
+      "title": "Now & Then",
+      "album": "Now & Then",
+      "count": 47,
+      "first": 1788965724,
+      "last": 1798060773,
+      "playlists": {
+        "1default": 47
+      }
+    },
+    {
       "artist": "Opium",
       "title": "Dirge",
       "album": "Dirge",
@@ -566,28 +588,6 @@
       "count": 47,
       "first": 1789033665,
       "last": 1797967198,
-      "playlists": {
-        "1default": 47
-      }
-    },
-    {
-      "artist": "Gorillaz, Fatoumata Diawara",
-      "title": "Désolé (feat. Fatoumata Diawara)",
-      "album": "Song Machine Episode 2",
-      "count": 47,
-      "first": 1788967094,
-      "last": 1797963656,
-      "playlists": {
-        "1default": 47
-      }
-    },
-    {
-      "artist": "Fine Young Cannibals",
-      "title": "Good Thing",
-      "album": "The Raw & The Cooked",
-      "count": 47,
-      "first": 1788974590,
-      "last": 1797961840,
       "playlists": {
         "1default": 47
       }
@@ -3175,10 +3175,21 @@
     },
     {
       "artist": "Radiohead",
-      "count": 140,
+      "count": 141,
       "first": 1788973066,
-      "last": 1797972932,
+      "last": 1798060978,
       "songs": [
+        {
+          "artist": "Radiohead",
+          "title": "If You Say the Word",
+          "album": "If You Say the Word",
+          "count": 46,
+          "first": 1789033884,
+          "last": 1798060978,
+          "playlists": {
+            "1default": 46
+          }
+        },
         {
           "artist": "Radiohead",
           "title": "Just",
@@ -3197,17 +3208,6 @@
           "count": 45,
           "first": 1788973066,
           "last": 1797972932,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "If You Say the Word",
-          "album": "If You Say the Word",
-          "count": 45,
-          "first": 1789033884,
-          "last": 1797843808,
           "playlists": {
             "1default": 45
           }
@@ -3238,19 +3238,19 @@
     },
     {
       "artist": "Tennis",
-      "count": 139,
+      "count": 140,
       "first": 1788989320,
-      "last": 1797979894,
+      "last": 1798061500,
       "songs": [
         {
           "artist": "Tennis",
           "title": "Traveling",
           "album": "Young & Old",
-          "count": 54,
+          "count": 55,
           "first": 1788989320,
-          "last": 1797826975,
+          "last": 1798061500,
           "playlists": {
-            "1default": 48,
+            "1default": 49,
             "landlockd surfrock": 6
           }
         },
@@ -3313,19 +3313,19 @@
     },
     {
       "artist": "Sjowgren",
-      "count": 136,
+      "count": 137,
       "first": 1788965724,
-      "last": 1797995666,
+      "last": 1798060773,
       "songs": [
         {
           "artist": "Sjowgren",
           "title": "Now & Then",
           "album": "Now & Then",
-          "count": 46,
+          "count": 47,
           "first": 1788965724,
-          "last": 1797796997,
+          "last": 1798060773,
           "playlists": {
-            "1default": 46
+            "1default": 47
           }
         },
         {
@@ -7629,9 +7629,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 16952,
+      "count": 16961,
       "first": 1788901564,
-      "last": 1798060069,
+      "last": 1798062017,
       "songs": [
         {
           "artist": "Tele Novella",
