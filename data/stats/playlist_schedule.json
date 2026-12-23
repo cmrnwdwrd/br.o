@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:07:55.912962+00:00",
+  "updatedAt": "2026-12-23T16:42:53.971817+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1178,
-    "firstObserved": 1790266279,
-    "lastObserved": 1798039840
+    "sessionCount": 1179,
+    "firstObserved": 1790268212,
+    "lastObserved": 1798043573
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 469,
-      "playCount": 14214,
-      "firstObserved": 1790266279,
-      "lastObserved": 1798038242,
-      "typicalStartMinute": 334,
+      "sessionCount": 470,
+      "playCount": 14209,
+      "firstObserved": 1790268212,
+      "lastObserved": 1798043573,
+      "typicalStartMinute": 338,
       "typicalDurationMinutes": 43,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -82,7 +82,7 @@
           33.9,
           0.0,
           403.3,
-          381.3,
+          392.2,
           652.8,
           535.7,
           28.9,
@@ -109,7 +109,7 @@
           4.2,
           335.3,
           316.7,
-          648.7,
+          616.5,
           642.9,
           624.1,
           649.4,
@@ -439,7 +439,7 @@
           30.0,
           40.9,
           60.2,
-          130.1,
+          141.1,
           150.0,
           157.8,
           165.0,
@@ -539,9 +539,9 @@
           21.2,
           124.0,
           150.0,
-          153.7,
-          165.0,
-          165.0,
+          150.0,
+          150.0,
+          151.5,
           165.0,
           165.0,
           165.0,
@@ -954,7 +954,7 @@
           3,
           0,
           12,
-          8,
+          9,
           1,
           0,
           2,
@@ -1092,15 +1092,15 @@
         },
         {
           "weekday": 2,
-          "sessions": 89,
-          "typicalStartMinute": 216,
-          "typicalDurationMinutes": 31,
+          "sessions": 90,
+          "typicalStartMinute": 258,
+          "typicalDurationMinutes": 30,
           "confidence": "Low"
         },
         {
           "weekday": 3,
           "sessions": 61,
-          "typicalStartMinute": 533,
+          "typicalStartMinute": 541,
           "typicalDurationMinutes": 44,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798043573,
+          "end": 1798044229,
+          "durationMinutes": 11,
+          "playCount": 3
+        },
         {
           "start": 1798038242,
           "end": 1798039583,
@@ -1240,12 +1246,6 @@
           "end": 1797736794,
           "durationMinutes": 12,
           "playCount": 3
-        },
-        {
-          "start": 1797732582,
-          "end": 1797735368,
-          "durationMinutes": 46,
-          "playCount": 12
         }
       ]
     },
@@ -40059,11 +40059,11 @@
     {
       "playlist": "EGG v CHAIN by ione",
       "sessionCount": 10,
-      "playCount": 194,
+      "playCount": 203,
       "firstObserved": 1791383435,
       "lastObserved": 1798039840,
       "typicalStartMinute": 513,
-      "typicalDurationMinutes": 58,
+      "typicalDurationMinutes": 59,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -40128,7 +40128,7 @@
           0.0,
           0.0,
           267.7,
-          246.6,
+          270.9,
           0.0,
           0.0,
           0.0,
@@ -40483,9 +40483,9 @@
           0.0,
           117.7,
           150.0,
-          132.6,
-          96.8,
-          17.2,
+          139.0,
+          111.8,
+          20.1,
           0.0,
           0.0,
           0.0,
@@ -41126,16 +41126,16 @@
           "weekday": 2,
           "sessions": 10,
           "typicalStartMinute": 513,
-          "typicalDurationMinutes": 58,
+          "typicalDurationMinutes": 59,
           "confidence": "High"
         }
       ],
       "recentSessions": [
         {
           "start": 1798039840,
-          "end": 1798042113,
-          "durationMinutes": 38,
-          "playCount": 15
+          "end": 1798043572,
+          "durationMinutes": 62,
+          "playCount": 24
         },
         {
           "start": 1797435394,
