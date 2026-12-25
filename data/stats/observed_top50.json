@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-25T19:32:50.485102+00:00",
+  "updatedAt": "2026-12-25T20:07:53.720533+00:00",
   "summary": {
-    "totalPlays": 36491,
+    "totalPlays": 36499,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798227051
+    "lastObserved": 1798229268
   },
   "topSongs": [
     {
@@ -338,6 +338,18 @@
       }
     },
     {
+      "artist": "Weezer",
+      "title": "Say It Ain't So",
+      "album": "Weezer",
+      "count": 50,
+      "first": 1788946510,
+      "last": 1798228792,
+      "playlists": {
+        "1default": 45,
+        "jack johnson hackiesack friday afternoon": 5
+      }
+    },
+    {
       "artist": "Lil Darkie, EDDISON",
       "title": "USA",
       "album": "USA",
@@ -380,18 +392,6 @@
       "last": 1798143462,
       "playlists": {
         "1default": 49
-      }
-    },
-    {
-      "artist": "Weezer",
-      "title": "Say It Ain't So",
-      "album": "Weezer",
-      "count": 49,
-      "first": 1788946510,
-      "last": 1798060069,
-      "playlists": {
-        "1default": 45,
-        "jack johnson hackiesack friday afternoon": 4
       }
     },
     {
@@ -2496,62 +2496,10 @@
       ]
     },
     {
-      "artist": "Psychedelic Porn Crumpets",
-      "count": 171,
-      "first": 1788915065,
-      "last": 1798206438,
-      "songs": [
-        {
-          "artist": "Psychedelic Porn Crumpets",
-          "title": "Mr. Prism",
-          "album": "Mr. Prism",
-          "count": 45,
-          "first": 1789168906,
-          "last": 1798172675,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Psychedelic Porn Crumpets",
-          "title": "Tally-Ho",
-          "album": "Tally-Ho",
-          "count": 44,
-          "first": 1789085431,
-          "last": 1798049302,
-          "playlists": {
-            "1default": 44
-          }
-        },
-        {
-          "artist": "Psychedelic Porn Crumpets",
-          "title": "Bill's Mandolin",
-          "album": "And Now for the Whatchamacallit",
-          "count": 41,
-          "first": 1789234972,
-          "last": 1798206438,
-          "playlists": {
-            "1default": 41
-          }
-        },
-        {
-          "artist": "Psychedelic Porn Crumpets",
-          "title": "Lava Lamp Pisco",
-          "album": "Lava Lamp Pisco",
-          "count": 41,
-          "first": 1788915065,
-          "last": 1797963892,
-          "playlists": {
-            "1default": 41
-          }
-        }
-      ]
-    },
-    {
       "artist": "Jack Johnson",
-      "count": 171,
+      "count": 172,
       "first": 1789147116,
-      "last": 1797619115,
+      "last": 1798227842,
       "songs": [
         {
           "artist": "Jack Johnson",
@@ -2628,6 +2576,17 @@
           "last": 1795200212,
           "playlists": {
             "jack johnson hackiesack friday afternoon": 6
+          }
+        },
+        {
+          "artist": "Jack Johnson",
+          "title": "I Got You",
+          "album": "From Here To Now To You",
+          "count": 5,
+          "first": 1789153777,
+          "last": 1798227842,
+          "playlists": {
+            "jack johnson hackiesack friday afternoon": 5
           }
         },
         {
@@ -2830,17 +2789,6 @@
         },
         {
           "artist": "Jack Johnson",
-          "title": "I Got You",
-          "album": "From Here To Now To You",
-          "count": 4,
-          "first": 1789153777,
-          "last": 1795203461,
-          "playlists": {
-            "jack johnson hackiesack friday afternoon": 4
-          }
-        },
-        {
-          "artist": "Jack Johnson",
           "title": "Never Fade",
           "album": "From Here To Now To You",
           "count": 4,
@@ -2958,6 +2906,58 @@
           "last": 1793995166,
           "playlists": {
             "jack johnson hackiesack friday afternoon": 2
+          }
+        }
+      ]
+    },
+    {
+      "artist": "Psychedelic Porn Crumpets",
+      "count": 171,
+      "first": 1788915065,
+      "last": 1798206438,
+      "songs": [
+        {
+          "artist": "Psychedelic Porn Crumpets",
+          "title": "Mr. Prism",
+          "album": "Mr. Prism",
+          "count": 45,
+          "first": 1789168906,
+          "last": 1798172675,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "Psychedelic Porn Crumpets",
+          "title": "Tally-Ho",
+          "album": "Tally-Ho",
+          "count": 44,
+          "first": 1789085431,
+          "last": 1798049302,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "Psychedelic Porn Crumpets",
+          "title": "Bill's Mandolin",
+          "album": "And Now for the Whatchamacallit",
+          "count": 41,
+          "first": 1789234972,
+          "last": 1798206438,
+          "playlists": {
+            "1default": 41
+          }
+        },
+        {
+          "artist": "Psychedelic Porn Crumpets",
+          "title": "Lava Lamp Pisco",
+          "album": "Lava Lamp Pisco",
+          "count": 41,
+          "first": 1788915065,
+          "last": 1797963892,
+          "playlists": {
+            "1default": 41
           }
         }
       ]
@@ -3112,20 +3112,20 @@
     },
     {
       "artist": "Weezer",
-      "count": 144,
+      "count": 145,
       "first": 1788946510,
-      "last": 1798227051,
+      "last": 1798228792,
       "songs": [
         {
           "artist": "Weezer",
           "title": "Say It Ain't So",
           "album": "Weezer",
-          "count": 49,
+          "count": 50,
           "first": 1788946510,
-          "last": 1798060069,
+          "last": 1798228792,
           "playlists": {
             "1default": 45,
-            "jack johnson hackiesack friday afternoon": 4
+            "jack johnson hackiesack friday afternoon": 5
           }
         },
         {
@@ -7099,9 +7099,9 @@
     {
       "artist": "Modest Mouse",
       "album": "Good News For People Who Love Bad News",
-      "count": 83,
+      "count": 84,
       "first": 1788968149,
-      "last": 1798157260,
+      "last": 1798227569,
       "songs": [
         {
           "artist": "Modest Mouse",
@@ -7119,11 +7119,11 @@
           "artist": "Modest Mouse",
           "title": "The World At Large",
           "album": "Good News For People Who Love Bad News",
-          "count": 5,
+          "count": 6,
           "first": 1789756286,
-          "last": 1796414153,
+          "last": 1798227569,
           "playlists": {
-            "jack johnson hackiesack friday afternoon": 5
+            "jack johnson hackiesack friday afternoon": 6
           }
         },
         {
