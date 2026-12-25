@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-25T16:27:46.948260+00:00",
+  "updatedAt": "2026-12-25T16:47:49.440498+00:00",
   "summary": {
-    "totalPlays": 36443,
+    "totalPlays": 36448,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798215973
+    "lastObserved": 1798217153
   },
   "topSongs": [
     {
@@ -2201,10 +2201,21 @@
     },
     {
       "artist": "The Czars",
-      "count": 263,
+      "count": 264,
       "first": 1788963949,
-      "last": 1798134416,
+      "last": 1798216605,
       "songs": [
+        {
+          "artist": "The Czars",
+          "title": "Paint the Moon",
+          "album": "Best Of",
+          "count": 46,
+          "first": 1789015116,
+          "last": 1798216605,
+          "playlists": {
+            "1default": 46
+          }
+        },
         {
           "artist": "The Czars",
           "title": "Song to the Siren",
@@ -2214,17 +2225,6 @@
           "last": 1798108282,
           "playlists": {
             "1default": 46
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Paint the Moon",
-          "album": "Best Of",
-          "count": 45,
-          "first": 1789015116,
-          "last": 1797975921,
-          "playlists": {
-            "1default": 45
           }
         },
         {
@@ -3314,9 +3314,9 @@
     },
     {
       "artist": "Sjowgren",
-      "count": 138,
+      "count": 139,
       "first": 1788965724,
-      "last": 1798159217,
+      "last": 1798217153,
       "songs": [
         {
           "artist": "Sjowgren",
@@ -3331,6 +3331,17 @@
         },
         {
           "artist": "Sjowgren",
+          "title": "Flip Phones",
+          "album": "win'20",
+          "count": 46,
+          "first": 1789059354,
+          "last": 1798217153,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Sjowgren",
           "title": "Dreams",
           "album": "win'20",
           "count": 46,
@@ -3338,17 +3349,6 @@
           "last": 1798159217,
           "playlists": {
             "1default": 46
-          }
-        },
-        {
-          "artist": "Sjowgren",
-          "title": "Flip Phones",
-          "album": "win'20",
-          "count": 45,
-          "first": 1789059354,
-          "last": 1797963037,
-          "playlists": {
-            "1default": 45
           }
         }
       ]
@@ -5113,10 +5113,21 @@
     {
       "artist": "The Czars",
       "album": "Best Of",
-      "count": 263,
+      "count": 264,
       "first": 1788963949,
-      "last": 1798134416,
+      "last": 1798216605,
       "songs": [
+        {
+          "artist": "The Czars",
+          "title": "Paint the Moon",
+          "album": "Best Of",
+          "count": 46,
+          "first": 1789015116,
+          "last": 1798216605,
+          "playlists": {
+            "1default": 46
+          }
+        },
         {
           "artist": "The Czars",
           "title": "Song to the Siren",
@@ -5126,17 +5137,6 @@
           "last": 1798108282,
           "playlists": {
             "1default": 46
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Paint the Moon",
-          "album": "Best Of",
-          "count": 45,
-          "first": 1789015116,
-          "last": 1797975921,
-          "playlists": {
-            "1default": 45
           }
         },
         {
@@ -6807,6 +6807,37 @@
       ]
     },
     {
+      "artist": "Sjowgren",
+      "album": "win'20",
+      "count": 92,
+      "first": 1789059354,
+      "last": 1798217153,
+      "songs": [
+        {
+          "artist": "Sjowgren",
+          "title": "Flip Phones",
+          "album": "win'20",
+          "count": 46,
+          "first": 1789059354,
+          "last": 1798217153,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Sjowgren",
+          "title": "Dreams",
+          "album": "win'20",
+          "count": 46,
+          "first": 1789225488,
+          "last": 1798159217,
+          "playlists": {
+            "1default": 46
+          }
+        }
+      ]
+    },
+    {
       "artist": "botch",
       "album": "a machine as big as a city with a concert at the center",
       "count": 92,
@@ -6864,37 +6895,6 @@
           "last": 1798172472,
           "playlists": {
             "1default": 44
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Sjowgren",
-      "album": "win'20",
-      "count": 91,
-      "first": 1789059354,
-      "last": 1798159217,
-      "songs": [
-        {
-          "artist": "Sjowgren",
-          "title": "Dreams",
-          "album": "win'20",
-          "count": 46,
-          "first": 1789225488,
-          "last": 1798159217,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "Sjowgren",
-          "title": "Flip Phones",
-          "album": "win'20",
-          "count": 45,
-          "first": 1789059354,
-          "last": 1797963037,
-          "playlists": {
-            "1default": 45
           }
         }
       ]
@@ -7630,9 +7630,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17173,
+      "count": 17178,
       "first": 1788901564,
-      "last": 1798215973,
+      "last": 1798217153,
       "songs": [
         {
           "artist": "Tele Novella",
