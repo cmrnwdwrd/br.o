@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-25T01:17:52.024405+00:00",
+  "updatedAt": "2026-12-25T01:32:55.987861+00:00",
   "summary": {
-    "totalPlays": 36264,
+    "totalPlays": 36269,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798161346
+    "lastObserved": 1798162245
   },
   "topSongs": [
     {
@@ -384,6 +384,17 @@
       }
     },
     {
+      "artist": "The Ephinjis",
+      "title": "Hot to Go!",
+      "album": "Hot to Go!",
+      "count": 48,
+      "first": 1789033065,
+      "last": 1798162245,
+      "playlists": {
+        "1default": 48
+      }
+    },
+    {
       "artist": "Of Monsters and Men",
       "title": "Wars",
       "album": "FEVER DREAM",
@@ -527,6 +538,17 @@
       }
     },
     {
+      "artist": "Orion Sun",
+      "title": "Ne Me Quitte Pas (Don't Leave Me)",
+      "album": "Hold Space For Me",
+      "count": 47,
+      "first": 1788985030,
+      "last": 1798162077,
+      "playlists": {
+        "1default": 47
+      }
+    },
+    {
       "artist": "Goth Babe",
       "title": "Weekend Friend",
       "album": "Weekend Friend",
@@ -566,28 +588,6 @@
       "count": 47,
       "first": 1788972025,
       "last": 1798144387,
-      "playlists": {
-        "1default": 47
-      }
-    },
-    {
-      "artist": "boygenius, Julien Baker, Phoebe Bridgers, Lucy Dacus",
-      "title": "Not Strong Enough",
-      "album": "the record",
-      "count": 47,
-      "first": 1788986031,
-      "last": 1798143228,
-      "playlists": {
-        "1default": 47
-      }
-    },
-    {
-      "artist": "The Palmer Squares",
-      "title": "Dip",
-      "album": "Planet of the Shapes",
-      "count": 47,
-      "first": 1788904525,
-      "last": 1798141508,
       "playlists": {
         "1default": 47
       }
@@ -3353,6 +3353,47 @@
       ]
     },
     {
+      "artist": "The Ephinjis",
+      "count": 136,
+      "first": 1788973998,
+      "last": 1798162245,
+      "songs": [
+        {
+          "artist": "The Ephinjis",
+          "title": "Hot to Go!",
+          "album": "Hot to Go!",
+          "count": 48,
+          "first": 1789033065,
+          "last": 1798162245,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "The Ephinjis",
+          "title": "Knives",
+          "album": "Knives",
+          "count": 47,
+          "first": 1788973998,
+          "last": 1798140519,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "The Ephinjis",
+          "title": "Humungus Fungus",
+          "album": "Part V",
+          "count": 41,
+          "first": 1789226629,
+          "last": 1797970779,
+          "playlists": {
+            "1default": 41
+          }
+        }
+      ]
+    },
+    {
       "artist": "The Salesmen",
       "count": 136,
       "first": 1788917230,
@@ -3471,47 +3512,6 @@
           "last": 1798137801,
           "playlists": {
             "1default": 43
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Ephinjis",
-      "count": 135,
-      "first": 1788973998,
-      "last": 1798140519,
-      "songs": [
-        {
-          "artist": "The Ephinjis",
-          "title": "Knives",
-          "album": "Knives",
-          "count": 47,
-          "first": 1788973998,
-          "last": 1798140519,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "The Ephinjis",
-          "title": "Hot to Go!",
-          "album": "Hot to Go!",
-          "count": 47,
-          "first": 1789033065,
-          "last": 1798048880,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "The Ephinjis",
-          "title": "Humungus Fungus",
-          "album": "Part V",
-          "count": 41,
-          "first": 1789226629,
-          "last": 1797970779,
-          "playlists": {
-            "1default": 41
           }
         }
       ]
@@ -4534,6 +4534,36 @@
       ]
     },
     {
+      "artist": "Orion Sun",
+      "count": 93,
+      "first": 1788985030,
+      "last": 1798162077,
+      "songs": [
+        {
+          "artist": "Orion Sun",
+          "title": "Ne Me Quitte Pas (Don't Leave Me)",
+          "album": "Hold Space For Me",
+          "count": 47,
+          "first": 1788985030,
+          "last": 1798162077,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Orion Sun",
+          "title": "Antidote",
+          "album": "A Collection of Fleeting Moments and Daydreams",
+          "count": 46,
+          "first": 1788987870,
+          "last": 1797917687,
+          "playlists": {
+            "1default": 46
+          }
+        }
+      ]
+    },
+    {
       "artist": "Kate Bollinger",
       "count": 92,
       "first": 1788915657,
@@ -4589,36 +4619,6 @@
           "last": 1797954781,
           "playlists": {
             "1default": 45
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Orion Sun",
-      "count": 92,
-      "first": 1788985030,
-      "last": 1797994249,
-      "songs": [
-        {
-          "artist": "Orion Sun",
-          "title": "Ne Me Quitte Pas (Don't Leave Me)",
-          "album": "Hold Space For Me",
-          "count": 46,
-          "first": 1788985030,
-          "last": 1797994249,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "Orion Sun",
-          "title": "Antidote",
-          "album": "A Collection of Fleeting Moments and Daydreams",
-          "count": 46,
-          "first": 1788987870,
-          "last": 1797917687,
-          "playlists": {
-            "1default": 46
           }
         }
       ]
@@ -4816,6 +4816,36 @@
       ]
     },
     {
+      "artist": "Yumi Zouma",
+      "count": 90,
+      "first": 1789054681,
+      "last": 1798161689,
+      "songs": [
+        {
+          "artist": "Yumi Zouma",
+          "title": "Right Track / Wrong Man",
+          "album": "Truth or Consequences",
+          "count": 46,
+          "first": 1789057143,
+          "last": 1798161689,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Yumi Zouma",
+          "title": "In Camera",
+          "album": "EP III",
+          "count": 44,
+          "first": 1789054681,
+          "last": 1798131459,
+          "playlists": {
+            "1default": 44
+          }
+        }
+      ]
+    },
+    {
       "artist": "Beach Bunny",
       "count": 90,
       "first": 1788966457,
@@ -4979,36 +5009,6 @@
           "last": 1791696336,
           "playlists": {
             "sad girl no friends saturday": 1
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Yumi Zouma",
-      "count": 89,
-      "first": 1789054681,
-      "last": 1798131459,
-      "songs": [
-        {
-          "artist": "Yumi Zouma",
-          "title": "Right Track / Wrong Man",
-          "album": "Truth or Consequences",
-          "count": 45,
-          "first": 1789057143,
-          "last": 1797690528,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Yumi Zouma",
-          "title": "In Camera",
-          "album": "EP III",
-          "count": 44,
-          "first": 1789054681,
-          "last": 1798131459,
-          "playlists": {
-            "1default": 44
           }
         }
       ]
@@ -7762,9 +7762,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17116,
+      "count": 17121,
       "first": 1788901564,
-      "last": 1798161346,
+      "last": 1798162245,
       "songs": [
         {
           "artist": "Tele Novella",
