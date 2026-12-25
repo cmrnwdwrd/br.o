@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-24T23:57:58.343551+00:00",
+  "updatedAt": "2026-12-25T00:42:50.919254+00:00",
   "summary": {
-    "totalPlays": 36240,
+    "totalPlays": 36253,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798156672
+    "lastObserved": 1798159217
   },
   "topSongs": [
     {
@@ -86,6 +86,18 @@
       }
     },
     {
+      "artist": "Modest Mouse",
+      "title": "Bury Me With It",
+      "album": "Good News For People Who Love Bad News",
+      "count": 73,
+      "first": 1788968149,
+      "last": 1798157260,
+      "playlists": {
+        "1default": 53,
+        "anti-capitalist weekday afternoon #1": 20
+      }
+    },
+    {
       "artist": "Lush",
       "title": "Ladykillers",
       "album": "Lovelife",
@@ -107,18 +119,6 @@
       "playlists": {
         "1default": 55,
         "anti-capitalist weekday afternoon #1": 18
-      }
-    },
-    {
-      "artist": "Modest Mouse",
-      "title": "Bury Me With It",
-      "album": "Good News For People Who Love Bad News",
-      "count": 72,
-      "first": 1788968149,
-      "last": 1798141824,
-      "playlists": {
-        "1default": 53,
-        "anti-capitalist weekday afternoon #1": 19
       }
     },
     {
@@ -1636,9 +1636,9 @@
     },
     {
       "artist": "Opium",
-      "count": 357,
+      "count": 358,
       "first": 1788927400,
-      "last": 1798062814,
+      "last": 1798159046,
       "songs": [
         {
           "artist": "Opium",
@@ -1649,6 +1649,17 @@
           "last": 1798050409,
           "playlists": {
             "1default": 47
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "S T A R V E",
+          "album": "PHANTOMS",
+          "count": 46,
+          "first": 1788927400,
+          "last": 1798159046,
+          "playlists": {
+            "1default": 46
           }
         },
         {
@@ -1680,17 +1691,6 @@
           "count": 45,
           "first": 1789064095,
           "last": 1797977664,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "S T A R V E",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1788927400,
-          "last": 1797968030,
           "playlists": {
             "1default": 45
           }
@@ -1828,9 +1828,9 @@
     },
     {
       "artist": "My Chemical Romance",
-      "count": 344,
+      "count": 345,
       "first": 1788965302,
-      "last": 1798130960,
+      "last": 1798157039,
       "songs": [
         {
           "artist": "My Chemical Romance",
@@ -1847,12 +1847,12 @@
           "artist": "My Chemical Romance",
           "title": "Thank You for the Venom",
           "album": "Three Cheers for Sweet Revenge",
-          "count": 37,
+          "count": 38,
           "first": 1788995310,
-          "last": 1798080085,
+          "last": 1798157039,
           "playlists": {
             "MCR wednesday wind down": 17,
-            "anti-capitalist weekday afternoon #1": 20
+            "anti-capitalist weekday afternoon #1": 21
           }
         },
         {
@@ -3313,9 +3313,9 @@
     },
     {
       "artist": "Sjowgren",
-      "count": 137,
+      "count": 138,
       "first": 1788965724,
-      "last": 1798060773,
+      "last": 1798159217,
       "songs": [
         {
           "artist": "Sjowgren",
@@ -3332,11 +3332,11 @@
           "artist": "Sjowgren",
           "title": "Dreams",
           "album": "win'20",
-          "count": 45,
+          "count": 46,
           "first": 1789225488,
-          "last": 1797995666,
+          "last": 1798159217,
           "playlists": {
-            "1default": 45
+            "1default": 46
           }
         },
         {
@@ -3435,6 +3435,47 @@
       ]
     },
     {
+      "artist": "Jaguar Stevens",
+      "count": 135,
+      "first": 1788975620,
+      "last": 1798158873,
+      "songs": [
+        {
+          "artist": "Jaguar Stevens",
+          "title": "Dying Dance",
+          "album": "Jaguar Stevens",
+          "count": 48,
+          "first": 1788975620,
+          "last": 1798146092,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "Jaguar Stevens",
+          "title": "All the Things He Said",
+          "album": "Jaguar Stevens",
+          "count": 44,
+          "first": 1789226001,
+          "last": 1798158873,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "Jaguar Stevens",
+          "title": "Capital Lie",
+          "album": "Jaguar Stevens",
+          "count": 43,
+          "first": 1789209975,
+          "last": 1798137801,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "The Ephinjis",
       "count": 135,
       "first": 1788973998,
@@ -3471,47 +3512,6 @@
           "last": 1797970779,
           "playlists": {
             "1default": 41
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Jaguar Stevens",
-      "count": 134,
-      "first": 1788975620,
-      "last": 1798146092,
-      "songs": [
-        {
-          "artist": "Jaguar Stevens",
-          "title": "Dying Dance",
-          "album": "Jaguar Stevens",
-          "count": 48,
-          "first": 1788975620,
-          "last": 1798146092,
-          "playlists": {
-            "1default": 48
-          }
-        },
-        {
-          "artist": "Jaguar Stevens",
-          "title": "Capital Lie",
-          "album": "Jaguar Stevens",
-          "count": 43,
-          "first": 1789209975,
-          "last": 1798137801,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Jaguar Stevens",
-          "title": "All the Things He Said",
-          "album": "Jaguar Stevens",
-          "count": 43,
-          "first": 1789226001,
-          "last": 1797993109,
-          "playlists": {
-            "1default": 43
           }
         }
       ]
@@ -5016,6 +5016,81 @@
   ],
   "topAlbums": [
     {
+      "artist": "Opium",
+      "album": "PHANTOMS",
+      "count": 266,
+      "first": 1788927400,
+      "last": 1798159046,
+      "songs": [
+        {
+          "artist": "Opium",
+          "title": "S T A R V E",
+          "album": "PHANTOMS",
+          "count": 46,
+          "first": 1788927400,
+          "last": 1798159046,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "No Pulse",
+          "album": "PHANTOMS",
+          "count": 45,
+          "first": 1788946866,
+          "last": 1797994725,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Rainfall",
+          "album": "PHANTOMS",
+          "count": 45,
+          "first": 1789064095,
+          "last": 1797977664,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Delusional",
+          "album": "PHANTOMS",
+          "count": 45,
+          "first": 1789057319,
+          "last": 1797952788,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "At Your Funeral",
+          "album": "PHANTOMS",
+          "count": 44,
+          "first": 1789109880,
+          "last": 1797796164,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Broken Glass",
+          "album": "PHANTOMS",
+          "count": 41,
+          "first": 1788973540,
+          "last": 1798062814,
+          "playlists": {
+            "1default": 41
+          }
+        }
+      ]
+    },
+    {
       "artist": "Atom Son of Man",
       "album": "1's a Man, 3's a Band",
       "count": 266,
@@ -5086,81 +5161,6 @@
           "last": 1798047264,
           "playlists": {
             "1default": 42
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Opium",
-      "album": "PHANTOMS",
-      "count": 265,
-      "first": 1788927400,
-      "last": 1798062814,
-      "songs": [
-        {
-          "artist": "Opium",
-          "title": "No Pulse",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1788946866,
-          "last": 1797994725,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Rainfall",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1789064095,
-          "last": 1797977664,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "S T A R V E",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1788927400,
-          "last": 1797968030,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Delusional",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1789057319,
-          "last": 1797952788,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "At Your Funeral",
-          "album": "PHANTOMS",
-          "count": 44,
-          "first": 1789109880,
-          "last": 1797796164,
-          "playlists": {
-            "1default": 44
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Broken Glass",
-          "album": "PHANTOMS",
-          "count": 41,
-          "first": 1788973540,
-          "last": 1798062814,
-          "playlists": {
-            "1default": 41
           }
         }
       ]
@@ -5782,9 +5782,9 @@
     {
       "artist": "Jaguar Stevens",
       "album": "Jaguar Stevens",
-      "count": 134,
+      "count": 135,
       "first": 1788975620,
-      "last": 1798146092,
+      "last": 1798158873,
       "songs": [
         {
           "artist": "Jaguar Stevens",
@@ -5799,22 +5799,22 @@
         },
         {
           "artist": "Jaguar Stevens",
+          "title": "All the Things He Said",
+          "album": "Jaguar Stevens",
+          "count": 44,
+          "first": 1789226001,
+          "last": 1798158873,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "Jaguar Stevens",
           "title": "Capital Lie",
           "album": "Jaguar Stevens",
           "count": 43,
           "first": 1789209975,
           "last": 1798137801,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Jaguar Stevens",
-          "title": "All the Things He Said",
-          "album": "Jaguar Stevens",
-          "count": 43,
-          "first": 1789226001,
-          "last": 1797993109,
           "playlists": {
             "1default": 43
           }
@@ -6424,20 +6424,20 @@
     {
       "artist": "My Chemical Romance",
       "album": "Three Cheers for Sweet Revenge",
-      "count": 100,
+      "count": 101,
       "first": 1788995310,
-      "last": 1798083275,
+      "last": 1798157039,
       "songs": [
         {
           "artist": "My Chemical Romance",
           "title": "Thank You for the Venom",
           "album": "Three Cheers for Sweet Revenge",
-          "count": 37,
+          "count": 38,
           "first": 1788995310,
-          "last": 1798080085,
+          "last": 1798157039,
           "playlists": {
             "MCR wednesday wind down": 17,
-            "anti-capitalist weekday afternoon #1": 20
+            "anti-capitalist weekday afternoon #1": 21
           }
         },
         {
@@ -6895,19 +6895,19 @@
     {
       "artist": "Sjowgren",
       "album": "win'20",
-      "count": 90,
+      "count": 91,
       "first": 1789059354,
-      "last": 1797995666,
+      "last": 1798159217,
       "songs": [
         {
           "artist": "Sjowgren",
           "title": "Dreams",
           "album": "win'20",
-          "count": 45,
+          "count": 46,
           "first": 1789225488,
-          "last": 1797995666,
+          "last": 1798159217,
           "playlists": {
-            "1default": 45
+            "1default": 46
           }
         },
         {
@@ -7154,20 +7154,20 @@
     {
       "artist": "Modest Mouse",
       "album": "Good News For People Who Love Bad News",
-      "count": 82,
+      "count": 83,
       "first": 1788968149,
-      "last": 1798141824,
+      "last": 1798157260,
       "songs": [
         {
           "artist": "Modest Mouse",
           "title": "Bury Me With It",
           "album": "Good News For People Who Love Bad News",
-          "count": 72,
+          "count": 73,
           "first": 1788968149,
-          "last": 1798141824,
+          "last": 1798157260,
           "playlists": {
             "1default": 53,
-            "anti-capitalist weekday afternoon #1": 19
+            "anti-capitalist weekday afternoon #1": 20
           }
         },
         {
@@ -7762,9 +7762,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17101,
+      "count": 17105,
       "first": 1788901564,
-      "last": 1798153046,
+      "last": 1798159217,
       "songs": [
         {
           "artist": "Tele Novella",
@@ -8014,10 +8014,21 @@
     },
     {
       "playlist": "anti-capitalist weekday afternoon #1",
-      "count": 1222,
+      "count": 1231,
       "first": 1788904845,
-      "last": 1798156672,
+      "last": 1798158554,
       "songs": [
+        {
+          "artist": "Everlast",
+          "title": "Folsom Prison Blues",
+          "album": "Love, War and the Ghost of Whitey Ford",
+          "count": 30,
+          "first": 1789077802,
+          "last": 1798157950,
+          "playlists": {
+            "anti-capitalist weekday afternoon #1": 30
+          }
+        },
         {
           "artist": "Chappell Roan",
           "title": "Super Graphic Ultra Modern Girl",
@@ -8060,17 +8071,6 @@
           "last": 1798066844,
           "playlists": {
             "anti-capitalist weekday afternoon #1": 30
-          }
-        },
-        {
-          "artist": "Jesse Welles",
-          "title": "War Isn't Murder",
-          "album": "Hells Welles",
-          "count": 29,
-          "first": 1788994150,
-          "last": 1798154004,
-          "playlists": {
-            "anti-capitalist weekday afternoon #1": 29
           }
         }
       ]
