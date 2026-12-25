@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-25T01:32:55.987861+00:00",
+  "updatedAt": "2026-12-25T01:42:50.016174+00:00",
   "summary": {
-    "totalPlays": 36269,
+    "totalPlays": 36272,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798162245
+    "lastObserved": 1798162950
   },
   "topSongs": [
     {
@@ -538,6 +538,17 @@
       }
     },
     {
+      "artist": "Alvvays",
+      "title": "Adult Diversion",
+      "album": "Alvvays",
+      "count": 47,
+      "first": 1789050335,
+      "last": 1798162950,
+      "playlists": {
+        "1default": 47
+      }
+    },
+    {
       "artist": "Orion Sun",
       "title": "Ne Me Quitte Pas (Don't Leave Me)",
       "album": "Hold Space For Me",
@@ -577,17 +588,6 @@
       "count": 47,
       "first": 1789058552,
       "last": 1798149297,
-      "playlists": {
-        "1default": 47
-      }
-    },
-    {
-      "artist": "St. Paul & The Broken Bones",
-      "title": "Apollo",
-      "album": "Young Sick Camellia",
-      "count": 47,
-      "first": 1788972025,
-      "last": 1798144387,
       "playlists": {
         "1default": 47
       }
@@ -3353,6 +3353,47 @@
       ]
     },
     {
+      "artist": "The Salesmen",
+      "count": 137,
+      "first": 1788917230,
+      "last": 1798162457,
+      "songs": [
+        {
+          "artist": "The Salesmen",
+          "title": "Commodify",
+          "album": "Commodify",
+          "count": 49,
+          "first": 1788917230,
+          "last": 1798143462,
+          "playlists": {
+            "1default": 49
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Tell Me That You Like It",
+          "album": "Tell Me That You Like It",
+          "count": 45,
+          "first": 1789050580,
+          "last": 1798162457,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Little Plans",
+          "album": "WAR IN COLORADO!",
+          "count": 43,
+          "first": 1788970790,
+          "last": 1798150806,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "The Ephinjis",
       "count": 136,
       "first": 1788973998,
@@ -3389,47 +3430,6 @@
           "last": 1797970779,
           "playlists": {
             "1default": 41
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Salesmen",
-      "count": 136,
-      "first": 1788917230,
-      "last": 1798150806,
-      "songs": [
-        {
-          "artist": "The Salesmen",
-          "title": "Commodify",
-          "album": "Commodify",
-          "count": 49,
-          "first": 1788917230,
-          "last": 1798143462,
-          "playlists": {
-            "1default": 49
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Tell Me That You Like It",
-          "album": "Tell Me That You Like It",
-          "count": 44,
-          "first": 1789050580,
-          "last": 1797953946,
-          "playlists": {
-            "1default": 44
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Little Plans",
-          "album": "WAR IN COLORADO!",
-          "count": 43,
-          "first": 1788970790,
-          "last": 1798150806,
-          "playlists": {
-            "1default": 43
           }
         }
       ]
@@ -7762,9 +7762,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17121,
+      "count": 17124,
       "first": 1788901564,
-      "last": 1798162245,
+      "last": 1798162950,
       "songs": [
         {
           "artist": "Tele Novella",
