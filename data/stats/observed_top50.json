@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-26T19:07:55.960578+00:00",
+  "updatedAt": "2026-12-26T19:37:48.299817+00:00",
   "summary": {
-    "totalPlays": 36785,
+    "totalPlays": 36793,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798311987
+    "lastObserved": 1798313766
   },
   "topSongs": [
     {
@@ -350,6 +350,17 @@
       }
     },
     {
+      "artist": "The Shivas",
+      "title": "You Make Me Wanna Die",
+      "album": "You Know What to Do",
+      "count": 50,
+      "first": 1788975450,
+      "last": 1798312153,
+      "playlists": {
+        "1default": 50
+      }
+    },
+    {
       "artist": "Lil Darkie, EDDISON",
       "title": "USA",
       "album": "USA",
@@ -362,23 +373,23 @@
       }
     },
     {
+      "artist": "botch",
+      "title": "a machine as big as a city with a concert at the center",
+      "album": "a machine as big as a city with a concert at the center",
+      "count": 49,
+      "first": 1788972349,
+      "last": 1798313261,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
       "artist": "KXLLSWXTCH, Powers Pleasant",
       "title": "COSMO",
       "album": "THE WALLS HAVE EYES",
       "count": 49,
       "first": 1789049117,
       "last": 1798286410,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "The Shivas",
-      "title": "You Make Me Wanna Die",
-      "album": "You Know What to Do",
-      "count": 49,
-      "first": 1788975450,
-      "last": 1798241988,
       "playlists": {
         "1default": 49
       }
@@ -578,17 +589,6 @@
       "count": 48,
       "first": 1789062154,
       "last": 1798148339,
-      "playlists": {
-        "1default": 48
-      }
-    },
-    {
-      "artist": "Jaguar Stevens",
-      "title": "Dying Dance",
-      "album": "Jaguar Stevens",
-      "count": 48,
-      "first": 1788975620,
-      "last": 1798146092,
       "playlists": {
         "1default": 48
       }
@@ -2392,6 +2392,58 @@
       ]
     },
     {
+      "artist": "botch",
+      "count": 180,
+      "first": 1788920755,
+      "last": 1798313261,
+      "songs": [
+        {
+          "artist": "botch",
+          "title": "a machine as big as a city with a concert at the center",
+          "album": "a machine as big as a city with a concert at the center",
+          "count": 49,
+          "first": 1788972349,
+          "last": 1798313261,
+          "playlists": {
+            "1default": 49
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "underthebasement",
+          "album": "a machine as big as a city with a concert at the center",
+          "count": 45,
+          "first": 1788997306,
+          "last": 1798219500,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "gettingyoutobelieve",
+          "album": "pear",
+          "count": 43,
+          "first": 1788920755,
+          "last": 1798151912,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "takeadrag",
+          "album": "pear",
+          "count": 43,
+          "first": 1788963025,
+          "last": 1798000730,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "Sexy Coyote",
       "count": 180,
       "first": 1788917492,
@@ -2437,58 +2489,6 @@
           "count": 43,
           "first": 1788917492,
           "last": 1798133119,
-          "playlists": {
-            "1default": 43
-          }
-        }
-      ]
-    },
-    {
-      "artist": "botch",
-      "count": 179,
-      "first": 1788920755,
-      "last": 1798219500,
-      "songs": [
-        {
-          "artist": "botch",
-          "title": "a machine as big as a city with a concert at the center",
-          "album": "a machine as big as a city with a concert at the center",
-          "count": 48,
-          "first": 1788972349,
-          "last": 1797917177,
-          "playlists": {
-            "1default": 48
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "underthebasement",
-          "album": "a machine as big as a city with a concert at the center",
-          "count": 45,
-          "first": 1788997306,
-          "last": 1798219500,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "gettingyoutobelieve",
-          "album": "pear",
-          "count": 43,
-          "first": 1788920755,
-          "last": 1798151912,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "takeadrag",
-          "album": "pear",
-          "count": 43,
-          "first": 1788963025,
-          "last": 1798000730,
           "playlists": {
             "1default": 43
           }
@@ -4495,10 +4495,21 @@
     },
     {
       "artist": "Lorde",
-      "count": 95,
+      "count": 96,
       "first": 1788914032,
-      "last": 1798243584,
+      "last": 1798312802,
       "songs": [
+        {
+          "artist": "Lorde",
+          "title": "Ribs",
+          "album": "Pure Heroine",
+          "count": 44,
+          "first": 1789222724,
+          "last": 1798312802,
+          "playlists": {
+            "1default": 44
+          }
+        },
         {
           "artist": "Lorde",
           "title": "Mood Ring",
@@ -4508,17 +4519,6 @@
           "last": 1797994940,
           "playlists": {
             "1default": 44
-          }
-        },
-        {
-          "artist": "Lorde",
-          "title": "Ribs",
-          "album": "Pure Heroine",
-          "count": 43,
-          "first": 1789222724,
-          "last": 1798243584,
-          "playlists": {
-            "1default": 43
           }
         },
         {
@@ -6787,19 +6787,19 @@
     {
       "artist": "botch",
       "album": "a machine as big as a city with a concert at the center",
-      "count": 93,
+      "count": 94,
       "first": 1788972349,
-      "last": 1798219500,
+      "last": 1798313261,
       "songs": [
         {
           "artist": "botch",
           "title": "a machine as big as a city with a concert at the center",
           "album": "a machine as big as a city with a concert at the center",
-          "count": 48,
+          "count": 49,
           "first": 1788972349,
-          "last": 1797917177,
+          "last": 1798313261,
           "playlists": {
-            "1default": 48
+            "1default": 49
           }
         },
         {
@@ -7629,9 +7629,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17317,
+      "count": 17325,
       "first": 1788901564,
-      "last": 1798311987,
+      "last": 1798313766,
       "songs": [
         {
           "artist": "Tele Novella",
