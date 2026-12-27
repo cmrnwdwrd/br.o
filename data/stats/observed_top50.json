@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-27T20:02:36.009972+00:00",
+  "updatedAt": "2026-12-27T20:17:41.746253+00:00",
   "summary": {
-    "totalPlays": 37103,
+    "totalPlays": 37107,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798401649
+    "lastObserved": 1798402564
   },
   "topSongs": [
     {
@@ -350,6 +350,17 @@
       }
     },
     {
+      "artist": "Arcade Fire",
+      "title": "Wake Up",
+      "album": "Funeral",
+      "count": 50,
+      "first": 1788989909,
+      "last": 1798402229,
+      "playlists": {
+        "1default": 50
+      }
+    },
+    {
       "artist": "The Shivas",
       "title": "You Make Me Wanna Die",
       "album": "You Know What to Do",
@@ -370,6 +381,17 @@
       "playlists": {
         "1default": 46,
         "country music was never for republicans": 4
+      }
+    },
+    {
+      "artist": "Jaguar Stevens",
+      "title": "Dying Dance",
+      "album": "Jaguar Stevens",
+      "count": 49,
+      "first": 1788975620,
+      "last": 1798402081,
+      "playlists": {
+        "1default": 49
       }
     },
     {
@@ -439,17 +461,6 @@
       }
     },
     {
-      "artist": "Arcade Fire",
-      "title": "Wake Up",
-      "album": "Funeral",
-      "count": 49,
-      "first": 1788989909,
-      "last": 1798144670,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
       "artist": "The Salesmen",
       "title": "Commodify",
       "album": "Commodify",
@@ -458,6 +469,17 @@
       "last": 1798143462,
       "playlists": {
         "1default": 49
+      }
+    },
+    {
+      "artist": "John Grant",
+      "title": "It Doesn't Matter to Him",
+      "album": "Pale Green Ghosts",
+      "count": 48,
+      "first": 1788964915,
+      "last": 1798402564,
+      "playlists": {
+        "1default": 48
       }
     },
     {
@@ -566,28 +588,6 @@
       "count": 48,
       "first": 1788920128,
       "last": 1798338828,
-      "playlists": {
-        "1default": 48
-      }
-    },
-    {
-      "artist": "Sexy Coyote",
-      "title": "Run, Rabbit, Run",
-      "album": "Dead",
-      "count": 48,
-      "first": 1788921570,
-      "last": 1798338615,
-      "playlists": {
-        "1default": 48
-      }
-    },
-    {
-      "artist": "Bob Dylan",
-      "title": "Mr. Tambourine Man",
-      "album": "Bringing It All Back Home",
-      "count": 48,
-      "first": 1789234641,
-      "last": 1798337531,
       "playlists": {
         "1default": 48
       }
@@ -3059,10 +3059,21 @@
     },
     {
       "artist": "The Cranberries",
-      "count": 151,
+      "count": 152,
       "first": 1788916461,
-      "last": 1798293242,
+      "last": 1798401807,
       "songs": [
+        {
+          "artist": "The Cranberries",
+          "title": "Linger",
+          "album": "Everybody Else Is Doing It, So Why Can't We?",
+          "count": 46,
+          "first": 1789087662,
+          "last": 1798401807,
+          "playlists": {
+            "1default": 46
+          }
+        },
         {
           "artist": "The Cranberries",
           "title": "Zombie",
@@ -3072,17 +3083,6 @@
           "last": 1798293242,
           "playlists": {
             "1default": 46
-          }
-        },
-        {
-          "artist": "The Cranberries",
-          "title": "Linger",
-          "album": "Everybody Else Is Doing It, So Why Can't We?",
-          "count": 45,
-          "first": 1789087662,
-          "last": 1798206810,
-          "playlists": {
-            "1default": 45
           }
         },
         {
@@ -3394,6 +3394,47 @@
       ]
     },
     {
+      "artist": "Jaguar Stevens",
+      "count": 136,
+      "first": 1788975620,
+      "last": 1798402081,
+      "songs": [
+        {
+          "artist": "Jaguar Stevens",
+          "title": "Dying Dance",
+          "album": "Jaguar Stevens",
+          "count": 49,
+          "first": 1788975620,
+          "last": 1798402081,
+          "playlists": {
+            "1default": 49
+          }
+        },
+        {
+          "artist": "Jaguar Stevens",
+          "title": "All the Things He Said",
+          "album": "Jaguar Stevens",
+          "count": 44,
+          "first": 1789226001,
+          "last": 1798158873,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "Jaguar Stevens",
+          "title": "Capital Lie",
+          "album": "Jaguar Stevens",
+          "count": 43,
+          "first": 1789209975,
+          "last": 1798137801,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "The Ephinjis",
       "count": 136,
       "first": 1788973998,
@@ -3512,47 +3553,6 @@
           "last": 1798137910,
           "playlists": {
             "1default": 42
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Jaguar Stevens",
-      "count": 135,
-      "first": 1788975620,
-      "last": 1798158873,
-      "songs": [
-        {
-          "artist": "Jaguar Stevens",
-          "title": "Dying Dance",
-          "album": "Jaguar Stevens",
-          "count": 48,
-          "first": 1788975620,
-          "last": 1798146092,
-          "playlists": {
-            "1default": 48
-          }
-        },
-        {
-          "artist": "Jaguar Stevens",
-          "title": "All the Things He Said",
-          "album": "Jaguar Stevens",
-          "count": 44,
-          "first": 1789226001,
-          "last": 1798158873,
-          "playlists": {
-            "1default": 44
-          }
-        },
-        {
-          "artist": "Jaguar Stevens",
-          "title": "Capital Lie",
-          "album": "Jaguar Stevens",
-          "count": 43,
-          "first": 1789209975,
-          "last": 1798137801,
-          "playlists": {
-            "1default": 43
           }
         }
       ]
@@ -5801,6 +5801,48 @@
       ]
     },
     {
+      "artist": "Jaguar Stevens",
+      "album": "Jaguar Stevens",
+      "count": 136,
+      "first": 1788975620,
+      "last": 1798402081,
+      "songs": [
+        {
+          "artist": "Jaguar Stevens",
+          "title": "Dying Dance",
+          "album": "Jaguar Stevens",
+          "count": 49,
+          "first": 1788975620,
+          "last": 1798402081,
+          "playlists": {
+            "1default": 49
+          }
+        },
+        {
+          "artist": "Jaguar Stevens",
+          "title": "All the Things He Said",
+          "album": "Jaguar Stevens",
+          "count": 44,
+          "first": 1789226001,
+          "last": 1798158873,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "Jaguar Stevens",
+          "title": "Capital Lie",
+          "album": "Jaguar Stevens",
+          "count": 43,
+          "first": 1789209975,
+          "last": 1798137801,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "Jesus Christ Taxi Driver",
       "album": "Lick My Soul",
       "count": 136,
@@ -5922,48 +5964,6 @@
           "last": 1798137910,
           "playlists": {
             "1default": 42
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Jaguar Stevens",
-      "album": "Jaguar Stevens",
-      "count": 135,
-      "first": 1788975620,
-      "last": 1798158873,
-      "songs": [
-        {
-          "artist": "Jaguar Stevens",
-          "title": "Dying Dance",
-          "album": "Jaguar Stevens",
-          "count": 48,
-          "first": 1788975620,
-          "last": 1798146092,
-          "playlists": {
-            "1default": 48
-          }
-        },
-        {
-          "artist": "Jaguar Stevens",
-          "title": "All the Things He Said",
-          "album": "Jaguar Stevens",
-          "count": 44,
-          "first": 1789226001,
-          "last": 1798158873,
-          "playlists": {
-            "1default": 44
-          }
-        },
-        {
-          "artist": "Jaguar Stevens",
-          "title": "Capital Lie",
-          "album": "Jaguar Stevens",
-          "count": 43,
-          "first": 1789209975,
-          "last": 1798137801,
-          "playlists": {
-            "1default": 43
           }
         }
       ]
@@ -7628,9 +7628,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17384,
+      "count": 17388,
       "first": 1788901564,
-      "last": 1798401649,
+      "last": 1798402564,
       "songs": [
         {
           "artist": "Tele Novella",
