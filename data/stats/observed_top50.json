@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-27T10:52:38.664679+00:00",
+  "updatedAt": "2026-12-27T11:02:37.765651+00:00",
   "summary": {
-    "totalPlays": 36994,
+    "totalPlays": 36997,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798368725
+    "lastObserved": 1798369228
   },
   "topSongs": [
     {
@@ -450,12 +450,34 @@
       }
     },
     {
+      "artist": "N.E.R.D",
+      "title": "Run To The Sun",
+      "album": "In Search Of...",
+      "count": 48,
+      "first": 1788901564,
+      "last": 1798369228,
+      "playlists": {
+        "1default": 48
+      }
+    },
+    {
       "artist": "Surfaces",
       "title": "Heaven Falls / Fall On Me",
       "album": "Sunday Best (Japan Exclusive)",
       "count": 48,
       "first": 1789048876,
       "last": 1798368725,
+      "playlists": {
+        "1default": 48
+      }
+    },
+    {
+      "artist": "No Doubt",
+      "title": "Just A Girl",
+      "album": "Tragic Kingdom",
+      "count": 48,
+      "first": 1789061325,
+      "last": 1798368517,
       "playlists": {
         "1default": 48
       }
@@ -569,36 +591,14 @@
       "playlists": {
         "1default": 48
       }
-    },
-    {
-      "artist": "ruzlxn",
-      "title": "BURN YOUR LOCAL POLITICIAN !",
-      "album": "GRITTED TEETH *",
-      "count": 48,
-      "first": 1788914259,
-      "last": 1798284534,
-      "playlists": {
-        "1default": 48
-      }
-    },
-    {
-      "artist": "Leon Bridges",
-      "title": "Steam",
-      "album": "Gold-Diggers Sound",
-      "count": 48,
-      "first": 1788919285,
-      "last": 1798214870,
-      "playlists": {
-        "1default": 48
-      }
     }
   ],
   "topArtists": [
     {
       "artist": "Lil Darkie",
-      "count": 725,
+      "count": 726,
       "first": 1788910325,
-      "last": 1798354852,
+      "last": 1798368965,
       "songs": [
         {
           "artist": "Lil Darkie",
@@ -658,6 +658,17 @@
         },
         {
           "artist": "Lil Darkie",
+          "title": "rap music",
+          "album": "THIS DOES NOT EXIST",
+          "count": 46,
+          "first": 1789217995,
+          "last": 1798368965,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Lil Darkie",
           "title": "LA LA UNDERBELLY",
           "album": "SWAMP",
           "count": 46,
@@ -696,17 +707,6 @@
           "count": 45,
           "first": 1788975770,
           "last": 1798306753,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Lil Darkie",
-          "title": "rap music",
-          "album": "THIS DOES NOT EXIST",
-          "count": 45,
-          "first": 1789217995,
-          "last": 1798284698,
           "playlists": {
             "1default": 45
           }
@@ -6312,6 +6312,38 @@
       ]
     },
     {
+      "artist": "Lil Darkie",
+      "album": "THIS DOES NOT EXIST",
+      "count": 107,
+      "first": 1789053695,
+      "last": 1798368965,
+      "songs": [
+        {
+          "artist": "Lil Darkie",
+          "title": "wrap music",
+          "album": "THIS DOES NOT EXIST",
+          "count": 61,
+          "first": 1789053695,
+          "last": 1798354852,
+          "playlists": {
+            "1default": 52,
+            "steal my bike": 9
+          }
+        },
+        {
+          "artist": "Lil Darkie",
+          "title": "rap music",
+          "album": "THIS DOES NOT EXIST",
+          "count": 46,
+          "first": 1789217995,
+          "last": 1798368965,
+          "playlists": {
+            "1default": 46
+          }
+        }
+      ]
+    },
+    {
       "artist": "Ethel Cain",
       "album": "Preacher's Daughter",
       "count": 107,
@@ -6360,38 +6392,6 @@
           "last": 1798266960,
           "playlists": {
             "for the girls driving 85": 26
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Lil Darkie",
-      "album": "THIS DOES NOT EXIST",
-      "count": 106,
-      "first": 1789053695,
-      "last": 1798354852,
-      "songs": [
-        {
-          "artist": "Lil Darkie",
-          "title": "wrap music",
-          "album": "THIS DOES NOT EXIST",
-          "count": 61,
-          "first": 1789053695,
-          "last": 1798354852,
-          "playlists": {
-            "1default": 52,
-            "steal my bike": 9
-          }
-        },
-        {
-          "artist": "Lil Darkie",
-          "title": "rap music",
-          "album": "THIS DOES NOT EXIST",
-          "count": 45,
-          "first": 1789217995,
-          "last": 1798284698,
-          "playlists": {
-            "1default": 45
           }
         }
       ]
@@ -7628,9 +7628,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17363,
+      "count": 17366,
       "first": 1788901564,
-      "last": 1798368725,
+      "last": 1798369228,
       "songs": [
         {
           "artist": "Tele Novella",
