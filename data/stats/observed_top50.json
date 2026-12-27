@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-27T21:07:33.835499+00:00",
+  "updatedAt": "2026-12-27T21:12:40.881441+00:00",
   "summary": {
-    "totalPlays": 37120,
+    "totalPlays": 37122,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798405503
+    "lastObserved": 1798405829
   },
   "topSongs": [
     {
@@ -384,6 +384,17 @@
       }
     },
     {
+      "artist": "Kate Bollinger",
+      "title": "A Couple Things",
+      "album": "A word becomes a sound",
+      "count": 49,
+      "first": 1788915657,
+      "last": 1798405670,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
       "artist": "Teyana Taylor",
       "title": "Gonna Love Me",
       "album": "K.T.S.E.",
@@ -577,17 +588,6 @@
       "count": 48,
       "first": 1789061325,
       "last": 1798368517,
-      "playlists": {
-        "1default": 48
-      }
-    },
-    {
-      "artist": "The Essentialists",
-      "title": "Magnolia",
-      "album": "Magnolia",
-      "count": 48,
-      "first": 1789171858,
-      "last": 1798367942,
       "playlists": {
         "1default": 48
       }
@@ -4564,6 +4564,36 @@
       ]
     },
     {
+      "artist": "Kate Bollinger",
+      "count": 94,
+      "first": 1788915657,
+      "last": 1798405670,
+      "songs": [
+        {
+          "artist": "Kate Bollinger",
+          "title": "A Couple Things",
+          "album": "A word becomes a sound",
+          "count": 49,
+          "first": 1788915657,
+          "last": 1798405670,
+          "playlists": {
+            "1default": 49
+          }
+        },
+        {
+          "artist": "Kate Bollinger",
+          "title": "Talk About It",
+          "album": "Talk About It (B-Side)",
+          "count": 45,
+          "first": 1788983449,
+          "last": 1798240879,
+          "playlists": {
+            "1default": 45
+          }
+        }
+      ]
+    },
+    {
       "artist": "U2",
       "count": 94,
       "first": 1788921291,
@@ -4641,36 +4671,6 @@
           "last": 1794112625,
           "playlists": {
             "throwbacks": 3
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Kate Bollinger",
-      "count": 93,
-      "first": 1788915657,
-      "last": 1798240879,
-      "songs": [
-        {
-          "artist": "Kate Bollinger",
-          "title": "A Couple Things",
-          "album": "A word becomes a sound",
-          "count": 48,
-          "first": 1788915657,
-          "last": 1798152484,
-          "playlists": {
-            "1default": 48
-          }
-        },
-        {
-          "artist": "Kate Bollinger",
-          "title": "Talk About It",
-          "album": "Talk About It (B-Side)",
-          "count": 45,
-          "first": 1788983449,
-          "last": 1798240879,
-          "playlists": {
-            "1default": 45
           }
         }
       ]
@@ -7628,9 +7628,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17401,
+      "count": 17403,
       "first": 1788901564,
-      "last": 1798405503,
+      "last": 1798405829,
       "songs": [
         {
           "artist": "Tele Novella",
