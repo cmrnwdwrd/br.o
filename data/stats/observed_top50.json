@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-27T09:17:32.637563+00:00",
+  "updatedAt": "2026-12-27T09:57:40.622443+00:00",
   "summary": {
-    "totalPlays": 36970,
+    "totalPlays": 36981,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798362947
+    "lastObserved": 1798365311
   },
   "topSongs": [
     {
@@ -439,6 +439,17 @@
       }
     },
     {
+      "artist": "Radiohead",
+      "title": "Just",
+      "album": "The Bends",
+      "count": 48,
+      "first": 1788984450,
+      "last": 1798365311,
+      "playlists": {
+        "1default": 48
+      }
+    },
+    {
       "artist": "Mitski",
       "title": "Should've Been Me",
       "album": "Laurel Hell",
@@ -578,17 +589,6 @@
       "count": 48,
       "first": 1788990244,
       "last": 1798185451,
-      "playlists": {
-        "1default": 48
-      }
-    },
-    {
-      "artist": "Led Zeppelin",
-      "title": "Dazed and Confused - 1990 Remaster",
-      "album": "Led Zeppelin",
-      "count": 48,
-      "first": 1789062336,
-      "last": 1798164568,
       "playlists": {
         "1default": 48
       }
@@ -1637,9 +1637,9 @@
     },
     {
       "artist": "Opium",
-      "count": 363,
+      "count": 364,
       "first": 1788927400,
-      "last": 1798339061,
+      "last": 1798364446,
       "songs": [
         {
           "artist": "Opium",
@@ -1650,6 +1650,17 @@
           "last": 1798050409,
           "playlists": {
             "1default": 47
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Delusional",
+          "album": "PHANTOMS",
+          "count": 46,
+          "first": 1789057319,
+          "last": 1798364446,
+          "playlists": {
+            "1default": 46
           }
         },
         {
@@ -1703,17 +1714,6 @@
           "count": 45,
           "first": 1788946866,
           "last": 1797994725,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Delusional",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1789057319,
-          "last": 1797952788,
           "playlists": {
             "1default": 45
           }
@@ -3175,6 +3175,69 @@
       ]
     },
     {
+      "artist": "Radiohead",
+      "count": 145,
+      "first": 1788973066,
+      "last": 1798365311,
+      "songs": [
+        {
+          "artist": "Radiohead",
+          "title": "Just",
+          "album": "The Bends",
+          "count": 48,
+          "first": 1788984450,
+          "last": 1798365311,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "Radiohead",
+          "title": "If You Say the Word",
+          "album": "If You Say the Word",
+          "count": 47,
+          "first": 1789033884,
+          "last": 1798299768,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Radiohead",
+          "title": "Follow Me Around",
+          "album": "Follow Me Around",
+          "count": 46,
+          "first": 1788973066,
+          "last": 1798132801,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Radiohead",
+          "title": "Karma Police",
+          "album": "OK Computer",
+          "count": 2,
+          "first": 1792902695,
+          "last": 1796535825,
+          "playlists": {
+            "sad girl no friends saturday": 2
+          }
+        },
+        {
+          "artist": "Radiohead",
+          "title": "Creep",
+          "album": "Pablo Honey",
+          "count": 2,
+          "first": 1793507793,
+          "last": 1795326238,
+          "playlists": {
+            "sad girl no friends saturday": 2
+          }
+        }
+      ]
+    },
+    {
       "artist": "Tennis",
       "count": 144,
       "first": 1788989320,
@@ -3245,69 +3308,6 @@
           "last": 1797114053,
           "playlists": {
             "landlockd surfrock": 8
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Radiohead",
-      "count": 144,
-      "first": 1788973066,
-      "last": 1798299768,
-      "songs": [
-        {
-          "artist": "Radiohead",
-          "title": "If You Say the Word",
-          "album": "If You Say the Word",
-          "count": 47,
-          "first": 1789033884,
-          "last": 1798299768,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "Just",
-          "album": "The Bends",
-          "count": 47,
-          "first": 1788984450,
-          "last": 1798172238,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "Follow Me Around",
-          "album": "Follow Me Around",
-          "count": 46,
-          "first": 1788973066,
-          "last": 1798132801,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "Karma Police",
-          "album": "OK Computer",
-          "count": 2,
-          "first": 1792902695,
-          "last": 1796535825,
-          "playlists": {
-            "sad girl no friends saturday": 2
-          }
-        },
-        {
-          "artist": "Radiohead",
-          "title": "Creep",
-          "album": "Pablo Honey",
-          "count": 2,
-          "first": 1793507793,
-          "last": 1795326238,
-          "playlists": {
-            "sad girl no friends saturday": 2
           }
         }
       ]
@@ -4941,10 +4941,21 @@
     {
       "artist": "Opium",
       "album": "PHANTOMS",
-      "count": 270,
+      "count": 271,
       "first": 1788927400,
-      "last": 1798339061,
+      "last": 1798364446,
       "songs": [
+        {
+          "artist": "Opium",
+          "title": "Delusional",
+          "album": "PHANTOMS",
+          "count": 46,
+          "first": 1789057319,
+          "last": 1798364446,
+          "playlists": {
+            "1default": 46
+          }
+        },
         {
           "artist": "Opium",
           "title": "Rainfall",
@@ -4985,17 +4996,6 @@
           "count": 45,
           "first": 1788946866,
           "last": 1797994725,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Delusional",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1789057319,
-          "last": 1797952788,
           "playlists": {
             "1default": 45
           }
@@ -7629,9 +7629,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17344,
+      "count": 17350,
       "first": 1788901564,
-      "last": 1798354852,
+      "last": 1798365311,
       "songs": [
         {
           "artist": "Tele Novella",
