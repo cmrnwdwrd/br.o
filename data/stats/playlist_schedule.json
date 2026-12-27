@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T01:08:10.985557+00:00",
+  "updatedAt": "2026-12-27T02:27:51.029401+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1177,
-    "firstObserved": 1790557879,
-    "lastObserved": 1798329626
+    "sessionCount": 1178,
+    "firstObserved": 1790562535,
+    "lastObserved": 1798336811
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 471,
-      "playCount": 14092,
-      "firstObserved": 1790557879,
-      "lastObserved": 1798306392,
-      "typicalStartMinute": 339,
+      "sessionCount": 472,
+      "playCount": 14080,
+      "firstObserved": 1790562535,
+      "lastObserved": 1798336811,
+      "typicalStartMinute": 336,
       "typicalDurationMinutes": 43,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -170,7 +170,7 @@
           0.0,
           51.9,
           6.8,
-          432.2,
+          462.3,
           24.5,
           0.0,
           61.4,
@@ -196,8 +196,8 @@
           698.5,
           699.5,
           692.2,
-          768.7,
-          752.9,
+          720.0,
+          724.0,
           759.3,
           736.6,
           177.9
@@ -771,9 +771,9 @@
           0.4,
           0.0,
           0.0,
-          101.8,
-          151.2,
-          142.7,
+          116.6,
+          166.2,
+          142.9,
           36.6,
           8.7,
           15.8,
@@ -869,12 +869,12 @@
           167.2,
           180.0,
           180.0,
-          183.7,
-          195.0,
-          195.0,
-          195.0,
-          195.0,
-          195.0,
+          180.0,
+          180.0,
+          180.0,
+          180.0,
+          180.0,
+          181.1,
           182.9,
           180.0,
           180.0,
@@ -1042,7 +1042,7 @@
           0,
           6,
           1,
-          11,
+          12,
           2,
           0,
           2,
@@ -1068,8 +1068,8 @@
           1,
           0,
           1,
-          1,
           0,
+          1,
           1,
           0,
           2
@@ -1113,20 +1113,26 @@
         },
         {
           "weekday": 5,
-          "sessions": 64,
-          "typicalStartMinute": 1021,
+          "sessions": 65,
+          "typicalStartMinute": 1037,
           "typicalDurationMinutes": 39,
           "confidence": "Low"
         },
         {
           "weekday": 6,
           "sessions": 67,
-          "typicalStartMinute": 468,
+          "typicalStartMinute": 465,
           "typicalDurationMinutes": 12,
           "confidence": "Low"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798336811,
+          "end": 1798338616,
+          "durationMinutes": 30,
+          "playCount": 8
+        },
         {
           "start": 1798306392,
           "end": 1798315487,
@@ -1240,12 +1246,6 @@
           "end": 1798039583,
           "durationMinutes": 22,
           "playCount": 6
-        },
-        {
-          "start": 1798021905,
-          "end": 1798023761,
-          "durationMinutes": 31,
-          "playCount": 9
         }
       ]
     },
@@ -14566,11 +14566,11 @@
     {
       "playlist": "texting your situationship",
       "sessionCount": 18,
-      "playCount": 358,
+      "playCount": 365,
       "firstObserved": 1791068515,
       "lastObserved": 1798329626,
       "typicalStartMinute": 1039,
-      "typicalDurationMinutes": 70,
+      "typicalDurationMinutes": 95,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -14722,7 +14722,7 @@
           0.0,
           0.0,
           618.0,
-          638.9,
+          689.7,
           38.5,
           0.0,
           0.0,
@@ -15320,10 +15320,10 @@
           161.1,
           165.8,
           169.0,
-          162.9,
-          161.5,
-          165.0,
-          149.5,
+          169.7,
+          176.5,
+          180.0,
+          163.5,
           36.5,
           2.1,
           0.0,
@@ -15633,16 +15633,16 @@
           "weekday": 5,
           "sessions": 18,
           "typicalStartMinute": 1039,
-          "typicalDurationMinutes": 70,
+          "typicalDurationMinutes": 95,
           "confidence": "High"
         }
       ],
       "recentSessions": [
         {
           "start": 1798329626,
-          "end": 1798333692,
-          "durationMinutes": 68,
-          "playCount": 22
+          "end": 1798336741,
+          "durationMinutes": 119,
+          "playCount": 29
         },
         {
           "start": 1797728687,
