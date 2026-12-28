@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-28T01:12:43.639030+00:00",
+  "updatedAt": "2026-12-28T01:32:40.746630+00:00",
   "summary": {
-    "totalPlays": 37187,
+    "totalPlays": 37192,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798420224
+    "lastObserved": 1798421453
   },
   "topSongs": [
     {
@@ -3313,10 +3313,21 @@
     },
     {
       "artist": "Sjowgren",
-      "count": 140,
+      "count": 141,
       "first": 1788965724,
-      "last": 1798409527,
+      "last": 1798420715,
       "songs": [
+        {
+          "artist": "Sjowgren",
+          "title": "Dreams",
+          "album": "win'20",
+          "count": 47,
+          "first": 1789225488,
+          "last": 1798420715,
+          "playlists": {
+            "1default": 47
+          }
+        },
         {
           "artist": "Sjowgren",
           "title": "Flip Phones",
@@ -3337,17 +3348,6 @@
           "last": 1798060773,
           "playlists": {
             "1default": 47
-          }
-        },
-        {
-          "artist": "Sjowgren",
-          "title": "Dreams",
-          "album": "win'20",
-          "count": 46,
-          "first": 1789225488,
-          "last": 1798159217,
-          "playlists": {
-            "1default": 46
           }
         }
       ]
@@ -6806,6 +6806,37 @@
       ]
     },
     {
+      "artist": "Sjowgren",
+      "album": "win'20",
+      "count": 94,
+      "first": 1789059354,
+      "last": 1798420715,
+      "songs": [
+        {
+          "artist": "Sjowgren",
+          "title": "Dreams",
+          "album": "win'20",
+          "count": 47,
+          "first": 1789225488,
+          "last": 1798420715,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Sjowgren",
+          "title": "Flip Phones",
+          "album": "win'20",
+          "count": 47,
+          "first": 1789059354,
+          "last": 1798409527,
+          "playlists": {
+            "1default": 47
+          }
+        }
+      ]
+    },
+    {
       "artist": "botch",
       "album": "a machine as big as a city with a concert at the center",
       "count": 94,
@@ -6863,37 +6894,6 @@
           "last": 1798409899,
           "playlists": {
             "1default": 45
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Sjowgren",
-      "album": "win'20",
-      "count": 93,
-      "first": 1789059354,
-      "last": 1798409527,
-      "songs": [
-        {
-          "artist": "Sjowgren",
-          "title": "Flip Phones",
-          "album": "win'20",
-          "count": 47,
-          "first": 1789059354,
-          "last": 1798409527,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Sjowgren",
-          "title": "Dreams",
-          "album": "win'20",
-          "count": 46,
-          "first": 1789225488,
-          "last": 1798159217,
-          "playlists": {
-            "1default": 46
           }
         }
       ]
@@ -7650,9 +7650,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17468,
+      "count": 17473,
       "first": 1788901564,
-      "last": 1798420224,
+      "last": 1798421453,
       "songs": [
         {
           "artist": "Tele Novella",
