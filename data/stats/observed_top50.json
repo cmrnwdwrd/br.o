@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-28T19:57:43.526412+00:00",
+  "updatedAt": "2026-12-28T20:27:43.580265+00:00",
   "summary": {
-    "totalPlays": 37453,
+    "totalPlays": 37462,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798487729
+    "lastObserved": 1798489470
   },
   "topSongs": [
     {
@@ -417,6 +417,50 @@
       }
     },
     {
+      "artist": "Gorillaz, Peter Hook, Georgia",
+      "title": "Aries (feat. Peter Hook and Georgia)",
+      "album": "Song Machine Episode 3",
+      "count": 49,
+      "first": 1788971208,
+      "last": 1798489470,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
+      "artist": "Moby",
+      "title": "Porcelain",
+      "album": "Play & Play: B Sides",
+      "count": 49,
+      "first": 1788910695,
+      "last": 1798489049,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
+      "artist": "Hazel English",
+      "title": "Five and Dime",
+      "album": "Wake UP!",
+      "count": 49,
+      "first": 1789065292,
+      "last": 1798488829,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
+      "artist": "Sweet Pill",
+      "title": "Blood",
+      "album": "Where the Heart Is",
+      "count": 49,
+      "first": 1789064643,
+      "last": 1798488519,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
       "artist": "The Presidents Of The United States Of America",
       "title": "Lump",
       "album": "The Presidents of The United States of America: Ten Year Super Bonus Special Anniversary Edition",
@@ -545,50 +589,6 @@
       "count": 49,
       "first": 1788919285,
       "last": 1798408393,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "Lucius",
-      "title": "Old Tape (feat. Adam Granduciel) - Single Edit",
-      "album": "Old Tape (feat. Adam Granduciel)",
-      "count": 49,
-      "first": 1788912648,
-      "last": 1798408181,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "Kate Bollinger",
-      "title": "A Couple Things",
-      "album": "A word becomes a sound",
-      "count": 49,
-      "first": 1788915657,
-      "last": 1798405670,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "Teyana Taylor",
-      "title": "Gonna Love Me",
-      "album": "K.T.S.E.",
-      "count": 49,
-      "first": 1788929095,
-      "last": 1798404399,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "Jaguar Stevens",
-      "title": "Dying Dance",
-      "album": "Jaguar Stevens",
-      "count": 49,
-      "first": 1788975620,
-      "last": 1798402081,
       "playlists": {
         "1default": 49
       }
@@ -1637,10 +1637,21 @@
     },
     {
       "artist": "Opium",
-      "count": 368,
+      "count": 369,
       "first": 1788927400,
-      "last": 1798476624,
+      "last": 1798488658,
       "songs": [
+        {
+          "artist": "Opium",
+          "title": "S T A R V E",
+          "album": "PHANTOMS",
+          "count": 48,
+          "first": 1788927400,
+          "last": 1798488658,
+          "playlists": {
+            "1default": 48
+          }
+        },
         {
           "artist": "Opium",
           "title": "Rainfall",
@@ -1659,17 +1670,6 @@
           "count": 47,
           "first": 1789063255,
           "last": 1798413384,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "S T A R V E",
-          "album": "PHANTOMS",
-          "count": 47,
-          "first": 1788927400,
-          "last": 1798406037,
           "playlists": {
             "1default": 47
           }
@@ -3060,9 +3060,9 @@
     },
     {
       "artist": "The Cranberries",
-      "count": 154,
+      "count": 155,
       "first": 1788916461,
-      "last": 1798475841,
+      "last": 1798488250,
       "songs": [
         {
           "artist": "The Cranberries",
@@ -3077,6 +3077,17 @@
         },
         {
           "artist": "The Cranberries",
+          "title": "Ode To My Family",
+          "album": "No Need To Argue (The Complete Sessions 1994-1995)",
+          "count": 46,
+          "first": 1789060180,
+          "last": 1798488250,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "The Cranberries",
           "title": "Linger",
           "album": "Everybody Else Is Doing It, So Why Can't We?",
           "count": 46,
@@ -3084,17 +3095,6 @@
           "last": 1798401807,
           "playlists": {
             "1default": 46
-          }
-        },
-        {
-          "artist": "The Cranberries",
-          "title": "Ode To My Family",
-          "album": "No Need To Argue (The Complete Sessions 1994-1995)",
-          "count": 45,
-          "first": 1789060180,
-          "last": 1798438203,
-          "playlists": {
-            "1default": 45
           }
         },
         {
@@ -3559,6 +3559,47 @@
       ]
     },
     {
+      "artist": "Brandywine",
+      "count": 133,
+      "first": 1788965930,
+      "last": 1798489290,
+      "songs": [
+        {
+          "artist": "Brandywine",
+          "title": "Friend of Mine",
+          "album": "Friend of Mine",
+          "count": 47,
+          "first": 1788965930,
+          "last": 1798449722,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Brandywine",
+          "title": "No Signs",
+          "album": "No Signs",
+          "count": 43,
+          "first": 1789068640,
+          "last": 1798489290,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Brandywine",
+          "title": "Hey You",
+          "album": "Hey You",
+          "count": 43,
+          "first": 1789215234,
+          "last": 1798471300,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "Ethel Cain",
       "count": 133,
       "first": 1789098981,
@@ -3617,47 +3658,6 @@
           "last": 1798266960,
           "playlists": {
             "for the girls driving 85": 26
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Brandywine",
-      "count": 132,
-      "first": 1788965930,
-      "last": 1798471300,
-      "songs": [
-        {
-          "artist": "Brandywine",
-          "title": "Friend of Mine",
-          "album": "Friend of Mine",
-          "count": 47,
-          "first": 1788965930,
-          "last": 1798449722,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Brandywine",
-          "title": "Hey You",
-          "album": "Hey You",
-          "count": 43,
-          "first": 1789215234,
-          "last": 1798471300,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Brandywine",
-          "title": "No Signs",
-          "album": "No Signs",
-          "count": 42,
-          "first": 1789068640,
-          "last": 1798399949,
-          "playlists": {
-            "1default": 42
           }
         }
       ]
@@ -4961,6 +4961,81 @@
   ],
   "topAlbums": [
     {
+      "artist": "Opium",
+      "album": "PHANTOMS",
+      "count": 275,
+      "first": 1788927400,
+      "last": 1798488658,
+      "songs": [
+        {
+          "artist": "Opium",
+          "title": "S T A R V E",
+          "album": "PHANTOMS",
+          "count": 48,
+          "first": 1788927400,
+          "last": 1798488658,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Rainfall",
+          "album": "PHANTOMS",
+          "count": 47,
+          "first": 1789064095,
+          "last": 1798452523,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "No Pulse",
+          "album": "PHANTOMS",
+          "count": 46,
+          "first": 1788946866,
+          "last": 1798476624,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Delusional",
+          "album": "PHANTOMS",
+          "count": 46,
+          "first": 1789057319,
+          "last": 1798364446,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "At Your Funeral",
+          "album": "PHANTOMS",
+          "count": 45,
+          "first": 1789109880,
+          "last": 1798311987,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "Opium",
+          "title": "Broken Glass",
+          "album": "PHANTOMS",
+          "count": 43,
+          "first": 1788973540,
+          "last": 1798339061,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "Atom Son of Man",
       "album": "1's a Man, 3's a Band",
       "count": 274,
@@ -5031,81 +5106,6 @@
           "last": 1798434879,
           "playlists": {
             "1default": 44
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Opium",
-      "album": "PHANTOMS",
-      "count": 274,
-      "first": 1788927400,
-      "last": 1798476624,
-      "songs": [
-        {
-          "artist": "Opium",
-          "title": "Rainfall",
-          "album": "PHANTOMS",
-          "count": 47,
-          "first": 1789064095,
-          "last": 1798452523,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "S T A R V E",
-          "album": "PHANTOMS",
-          "count": 47,
-          "first": 1788927400,
-          "last": 1798406037,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "No Pulse",
-          "album": "PHANTOMS",
-          "count": 46,
-          "first": 1788946866,
-          "last": 1798476624,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Delusional",
-          "album": "PHANTOMS",
-          "count": 46,
-          "first": 1789057319,
-          "last": 1798364446,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "At Your Funeral",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1789109880,
-          "last": 1798311987,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "Broken Glass",
-          "album": "PHANTOMS",
-          "count": 43,
-          "first": 1788973540,
-          "last": 1798339061,
-          "playlists": {
-            "1default": 43
           }
         }
       ]
@@ -7630,9 +7630,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17662,
+      "count": 17671,
       "first": 1788901564,
-      "last": 1798487729,
+      "last": 1798489470,
       "songs": [
         {
           "artist": "Tele Novella",
