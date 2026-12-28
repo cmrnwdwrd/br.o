@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-28T20:37:41.640269+00:00",
+  "updatedAt": "2026-12-28T20:57:46.221648+00:00",
   "summary": {
-    "totalPlays": 37465,
+    "totalPlays": 37471,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798490092
+    "lastObserved": 1798491389
   },
   "topSongs": [
     {
@@ -25,6 +25,18 @@
       }
     },
     {
+      "artist": "Tele Novella",
+      "title": "Funeral",
+      "album": "Poet's Tooth",
+      "count": 78,
+      "first": 1788996940,
+      "last": 1798490493,
+      "playlists": {
+        "1default": 58,
+        "anti-capitalist weekday afternoon #1": 20
+      }
+    },
+    {
       "artist": "George Harrison",
       "title": "I Dig Love (2020 Mix)",
       "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
@@ -35,18 +47,6 @@
         "1default": 53,
         "anti-capitalist weekday afternoon #1": 19,
         "jack johnson hackiesack friday afternoon": 5
-      }
-    },
-    {
-      "artist": "Tele Novella",
-      "title": "Funeral",
-      "album": "Poet's Tooth",
-      "count": 77,
-      "first": 1788996940,
-      "last": 1798242595,
-      "playlists": {
-        "1default": 57,
-        "anti-capitalist weekday afternoon #1": 20
       }
     },
     {
@@ -146,6 +146,18 @@
       }
     },
     {
+      "artist": "The Chats",
+      "title": "Smoko",
+      "album": "Get This In Ya",
+      "count": 71,
+      "first": 1789078009,
+      "last": 1798491389,
+      "playlists": {
+        "1default": 50,
+        "anti-capitalist weekday afternoon #1": 21
+      }
+    },
+    {
       "artist": "Metric",
       "title": "Dead Disco",
       "album": "Old World Underground, Where Are You Now?",
@@ -155,18 +167,6 @@
       "playlists": {
         "1default": 52,
         "anti-capitalist weekday afternoon #1": 19
-      }
-    },
-    {
-      "artist": "The Chats",
-      "title": "Smoko",
-      "album": "Get This In Ya",
-      "count": 70,
-      "first": 1789078009,
-      "last": 1798414086,
-      "playlists": {
-        "1default": 49,
-        "anti-capitalist weekday afternoon #1": 21
       }
     },
     {
@@ -417,6 +417,17 @@
       }
     },
     {
+      "artist": "The Smashing Pumpkins",
+      "title": "Beautiful - Remastered 2012",
+      "album": "Mellon Collie And The Infinite Sadness (Remastered)",
+      "count": 49,
+      "first": 1789095484,
+      "last": 1798490958,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
       "artist": "Gorillaz, Peter Hook, Georgia",
       "title": "Aries (feat. Peter Hook and Georgia)",
       "album": "Song Machine Episode 3",
@@ -578,17 +589,6 @@
       "count": 49,
       "first": 1788990244,
       "last": 1798410774,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "Leon Bridges",
-      "title": "Steam",
-      "album": "Gold-Diggers Sound",
-      "count": 49,
-      "first": 1788919285,
-      "last": 1798408393,
       "playlists": {
         "1default": 49
       }
@@ -7345,6 +7345,27 @@
       ]
     },
     {
+      "artist": "Tele Novella",
+      "album": "Poet's Tooth",
+      "count": 78,
+      "first": 1788996940,
+      "last": 1798490493,
+      "songs": [
+        {
+          "artist": "Tele Novella",
+          "title": "Funeral",
+          "album": "Poet's Tooth",
+          "count": 78,
+          "first": 1788996940,
+          "last": 1798490493,
+          "playlists": {
+            "1default": 58,
+            "anti-capitalist weekday afternoon #1": 20
+          }
+        }
+      ]
+    },
+    {
       "artist": "George Harrison",
       "album": "All Things Must Pass (50th Anniversary;Super Deluxe)",
       "count": 77,
@@ -7362,27 +7383,6 @@
             "1default": 53,
             "anti-capitalist weekday afternoon #1": 19,
             "jack johnson hackiesack friday afternoon": 5
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Tele Novella",
-      "album": "Poet's Tooth",
-      "count": 77,
-      "first": 1788996940,
-      "last": 1798242595,
-      "songs": [
-        {
-          "artist": "Tele Novella",
-          "title": "Funeral",
-          "album": "Poet's Tooth",
-          "count": 77,
-          "first": 1788996940,
-          "last": 1798242595,
-          "playlists": {
-            "1default": 57,
-            "anti-capitalist weekday afternoon #1": 20
           }
         }
       ]
@@ -7630,19 +7630,19 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17674,
+      "count": 17680,
       "first": 1788901564,
-      "last": 1798490092,
+      "last": 1798491389,
       "songs": [
         {
           "artist": "Tele Novella",
           "title": "Funeral",
           "album": "Poet's Tooth",
-          "count": 57,
+          "count": 58,
           "first": 1788996940,
-          "last": 1798242595,
+          "last": 1798490493,
           "playlists": {
-            "1default": 57
+            "1default": 58
           }
         },
         {
