@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-28T16:12:40.615058+00:00",
+  "updatedAt": "2026-12-28T16:42:39.898959+00:00",
   "summary": {
-    "totalPlays": 37396,
+    "totalPlays": 37404,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798474101
+    "lastObserved": 1798475841
   },
   "topSongs": [
     {
@@ -341,11 +341,11 @@
       "artist": "Weezer",
       "title": "Say It Ain't So",
       "album": "Weezer",
-      "count": 51,
+      "count": 52,
       "first": 1788946510,
-      "last": 1798247399,
+      "last": 1798474622,
       "playlists": {
-        "1default": 46,
+        "1default": 47,
         "jack johnson hackiesack friday afternoon": 5
       }
     },
@@ -2497,9 +2497,9 @@
     },
     {
       "artist": "Psychedelic Porn Crumpets",
-      "count": 174,
+      "count": 175,
       "first": 1788915065,
-      "last": 1798403622,
+      "last": 1798475252,
       "songs": [
         {
           "artist": "Psychedelic Porn Crumpets",
@@ -2525,22 +2525,22 @@
         },
         {
           "artist": "Psychedelic Porn Crumpets",
+          "title": "Lava Lamp Pisco",
+          "album": "Lava Lamp Pisco",
+          "count": 43,
+          "first": 1788915065,
+          "last": 1798475252,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Psychedelic Porn Crumpets",
           "title": "Bill's Mandolin",
           "album": "And Now for the Whatchamacallit",
           "count": 42,
           "first": 1789234972,
           "last": 1798369682,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Psychedelic Porn Crumpets",
-          "title": "Lava Lamp Pisco",
-          "album": "Lava Lamp Pisco",
-          "count": 42,
-          "first": 1788915065,
-          "last": 1798241617,
           "playlists": {
             "1default": 42
           }
@@ -3060,10 +3060,21 @@
     },
     {
       "artist": "The Cranberries",
-      "count": 153,
+      "count": 154,
       "first": 1788916461,
-      "last": 1798438203,
+      "last": 1798475841,
       "songs": [
+        {
+          "artist": "The Cranberries",
+          "title": "Zombie",
+          "album": "No Need To Argue",
+          "count": 47,
+          "first": 1788916461,
+          "last": 1798475841,
+          "playlists": {
+            "1default": 47
+          }
+        },
         {
           "artist": "The Cranberries",
           "title": "Linger",
@@ -3071,17 +3082,6 @@
           "count": 46,
           "first": 1789087662,
           "last": 1798401807,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "The Cranberries",
-          "title": "Zombie",
-          "album": "No Need To Argue",
-          "count": 46,
-          "first": 1788916461,
-          "last": 1798293242,
           "playlists": {
             "1default": 46
           }
@@ -3112,19 +3112,19 @@
     },
     {
       "artist": "Weezer",
-      "count": 148,
+      "count": 149,
       "first": 1788946510,
-      "last": 1798417957,
+      "last": 1798474622,
       "songs": [
         {
           "artist": "Weezer",
           "title": "Say It Ain't So",
           "album": "Weezer",
-          "count": 51,
+          "count": 52,
           "first": 1788946510,
-          "last": 1798247399,
+          "last": 1798474622,
           "playlists": {
-            "1default": 46,
+            "1default": 47,
             "jack johnson hackiesack friday afternoon": 5
           }
         },
@@ -4535,6 +4535,58 @@
       ]
     },
     {
+      "artist": "Kendrick Lamar",
+      "count": 95,
+      "first": 1789061029,
+      "last": 1798474403,
+      "songs": [
+        {
+          "artist": "Kendrick Lamar",
+          "title": "Black Panther",
+          "album": "Black Panther The Album Music From And Inspired By",
+          "count": 46,
+          "first": 1789061029,
+          "last": 1798408959,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Kendrick Lamar",
+          "title": "Alright",
+          "album": "To Pimp A Butterfly",
+          "count": 43,
+          "first": 1789221730,
+          "last": 1798474403,
+          "playlists": {
+            "1default": 43
+          }
+        },
+        {
+          "artist": "Kendrick Lamar",
+          "title": "DNA.",
+          "album": "DAMN.",
+          "count": 3,
+          "first": 1791081977,
+          "last": 1798343762,
+          "playlists": {
+            "throwbacks": 3
+          }
+        },
+        {
+          "artist": "Kendrick Lamar",
+          "title": "HUMBLE.",
+          "album": "DAMN.",
+          "count": 3,
+          "first": 1789319672,
+          "last": 1794112625,
+          "playlists": {
+            "throwbacks": 3
+          }
+        }
+      ]
+    },
+    {
       "artist": "Orion Sun",
       "count": 95,
       "first": 1788985030,
@@ -4560,58 +4612,6 @@
           "last": 1798162077,
           "playlists": {
             "1default": 47
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Kendrick Lamar",
-      "count": 94,
-      "first": 1789061029,
-      "last": 1798408959,
-      "songs": [
-        {
-          "artist": "Kendrick Lamar",
-          "title": "Black Panther",
-          "album": "Black Panther The Album Music From And Inspired By",
-          "count": 46,
-          "first": 1789061029,
-          "last": 1798408959,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "Kendrick Lamar",
-          "title": "Alright",
-          "album": "To Pimp A Butterfly",
-          "count": 42,
-          "first": 1789221730,
-          "last": 1798205808,
-          "playlists": {
-            "1default": 42
-          }
-        },
-        {
-          "artist": "Kendrick Lamar",
-          "title": "DNA.",
-          "album": "DAMN.",
-          "count": 3,
-          "first": 1791081977,
-          "last": 1798343762,
-          "playlists": {
-            "throwbacks": 3
-          }
-        },
-        {
-          "artist": "Kendrick Lamar",
-          "title": "HUMBLE.",
-          "album": "DAMN.",
-          "count": 3,
-          "first": 1789319672,
-          "last": 1794112625,
-          "playlists": {
-            "throwbacks": 3
           }
         }
       ]
@@ -7630,9 +7630,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17605,
+      "count": 17613,
       "first": 1788901564,
-      "last": 1798474101,
+      "last": 1798475841,
       "songs": [
         {
           "artist": "Tele Novella",
