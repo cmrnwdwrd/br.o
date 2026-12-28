@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-28T00:12:43.738420+00:00",
+  "updatedAt": "2026-12-28T00:17:38.959466+00:00",
   "summary": {
-    "totalPlays": 37171,
+    "totalPlays": 37172,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798416711
+    "lastObserved": 1798416868
   },
   "topSongs": [
     {
@@ -350,6 +350,17 @@
       }
     },
     {
+      "artist": "The Salesmen",
+      "title": "Commodify",
+      "album": "Commodify",
+      "count": 50,
+      "first": 1788917230,
+      "last": 1798416868,
+      "playlists": {
+        "1default": 50
+      }
+    },
+    {
       "artist": "Arcade Fire",
       "title": "Wake Up",
       "album": "Funeral",
@@ -511,17 +522,6 @@
       "count": 49,
       "first": 1788912385,
       "last": 1798204812,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "The Salesmen",
-      "title": "Commodify",
-      "album": "Commodify",
-      "count": 49,
-      "first": 1788917230,
-      "last": 1798143462,
       "playlists": {
         "1default": 49
       }
@@ -3353,6 +3353,47 @@
       ]
     },
     {
+      "artist": "The Salesmen",
+      "count": 138,
+      "first": 1788917230,
+      "last": 1798416868,
+      "songs": [
+        {
+          "artist": "The Salesmen",
+          "title": "Commodify",
+          "album": "Commodify",
+          "count": 50,
+          "first": 1788917230,
+          "last": 1798416868,
+          "playlists": {
+            "1default": 50
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Tell Me That You Like It",
+          "album": "Tell Me That You Like It",
+          "count": 45,
+          "first": 1789050580,
+          "last": 1798162457,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Little Plans",
+          "album": "WAR IN COLORADO!",
+          "count": 43,
+          "first": 1788970790,
+          "last": 1798150806,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "The Ephinjis",
       "count": 137,
       "first": 1788973998,
@@ -3430,47 +3471,6 @@
           "last": 1798125698,
           "playlists": {
             "1default": 44
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Salesmen",
-      "count": 137,
-      "first": 1788917230,
-      "last": 1798162457,
-      "songs": [
-        {
-          "artist": "The Salesmen",
-          "title": "Commodify",
-          "album": "Commodify",
-          "count": 49,
-          "first": 1788917230,
-          "last": 1798143462,
-          "playlists": {
-            "1default": 49
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Tell Me That You Like It",
-          "album": "Tell Me That You Like It",
-          "count": 45,
-          "first": 1789050580,
-          "last": 1798162457,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Little Plans",
-          "album": "WAR IN COLORADO!",
-          "count": 43,
-          "first": 1788970790,
-          "last": 1798150806,
-          "playlists": {
-            "1default": 43
           }
         }
       ]
@@ -7650,9 +7650,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17452,
+      "count": 17453,
       "first": 1788901564,
-      "last": 1798416711,
+      "last": 1798416868,
       "songs": [
         {
           "artist": "Tele Novella",
