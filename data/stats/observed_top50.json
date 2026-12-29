@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-29T16:17:39.859665+00:00",
+  "updatedAt": "2026-12-29T16:56:59.036021+00:00",
   "summary": {
-    "totalPlays": 37737,
+    "totalPlays": 37748,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798560900
+    "lastObserved": 1798563274
   },
   "topSongs": [
     {
@@ -242,6 +242,18 @@
       }
     },
     {
+      "artist": "MJ Lenderman",
+      "title": "Rudolph",
+      "album": "Manning Fireworks",
+      "count": 56,
+      "first": 1788988450,
+      "last": 1798563274,
+      "playlists": {
+        "1default": 52,
+        "jack johnson hackiesack friday afternoon": 4
+      }
+    },
+    {
       "artist": "Tennis",
       "title": "Traveling",
       "album": "Young & Old",
@@ -251,18 +263,6 @@
       "playlists": {
         "1default": 50,
         "landlockd surfrock": 6
-      }
-    },
-    {
-      "artist": "MJ Lenderman",
-      "title": "Rudolph",
-      "album": "Manning Fireworks",
-      "count": 55,
-      "first": 1788988450,
-      "last": 1798436160,
-      "playlists": {
-        "1default": 51,
-        "jack johnson hackiesack friday afternoon": 4
       }
     },
     {
@@ -384,6 +384,17 @@
       }
     },
     {
+      "artist": "The Ephinjis",
+      "title": "Hot to Go!",
+      "album": "Hot to Go!",
+      "count": 50,
+      "first": 1789033065,
+      "last": 1798561515,
+      "playlists": {
+        "1default": 50
+      }
+    },
+    {
       "artist": "Charli xcx, Troye Sivan",
       "title": "Talk talk featuring troye sivan",
       "album": "Brat and it's completely different but also still brat",
@@ -494,6 +505,17 @@
       }
     },
     {
+      "artist": "No Doubt",
+      "title": "Just A Girl",
+      "album": "Tragic Kingdom",
+      "count": 49,
+      "first": 1789061325,
+      "last": 1798562529,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
       "artist": "St. Paul & The Broken Bones",
       "title": "Apollo",
       "album": "Young Sick Camellia",
@@ -566,28 +588,6 @@
       "count": 49,
       "first": 1788904525,
       "last": 1798511866,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "Alvvays",
-      "title": "Adult Diversion",
-      "album": "Alvvays",
-      "count": 49,
-      "first": 1789050335,
-      "last": 1798510812,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "Fine Young Cannibals",
-      "title": "Good Thing",
-      "album": "The Raw & The Cooked",
-      "count": 49,
-      "first": 1788974590,
-      "last": 1798510519,
       "playlists": {
         "1default": 49
       }
@@ -2392,9 +2392,9 @@
     },
     {
       "artist": "botch",
-      "count": 184,
+      "count": 185,
       "first": 1788920755,
-      "last": 1798517772,
+      "last": 1798562225,
       "songs": [
         {
           "artist": "botch",
@@ -2422,11 +2422,11 @@
           "artist": "botch",
           "title": "takeadrag",
           "album": "pear",
-          "count": 44,
+          "count": 45,
           "first": 1788963025,
-          "last": 1798454275,
+          "last": 1798562225,
           "playlists": {
-            "1default": 44
+            "1default": 45
           }
         },
         {
@@ -3394,6 +3394,88 @@
       ]
     },
     {
+      "artist": "Jesus Christ Taxi Driver",
+      "count": 141,
+      "first": 1788919863,
+      "last": 1798562738,
+      "songs": [
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "STUPIDMOTHERFUCKER",
+          "album": "Lick My Soul",
+          "count": 48,
+          "first": 1788989164,
+          "last": 1798562738,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Pawn Shop Prada",
+          "album": "Lick My Soul",
+          "count": 47,
+          "first": 1788919863,
+          "last": 1798410572,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Diabolical Catholic",
+          "album": "Lick My Soul",
+          "count": 46,
+          "first": 1789139069,
+          "last": 1798514725,
+          "playlists": {
+            "1default": 46
+          }
+        }
+      ]
+    },
+    {
+      "artist": "The Ephinjis",
+      "count": 140,
+      "first": 1788973998,
+      "last": 1798561515,
+      "songs": [
+        {
+          "artist": "The Ephinjis",
+          "title": "Hot to Go!",
+          "album": "Hot to Go!",
+          "count": 50,
+          "first": 1789033065,
+          "last": 1798561515,
+          "playlists": {
+            "1default": 50
+          }
+        },
+        {
+          "artist": "The Ephinjis",
+          "title": "Knives",
+          "album": "Knives",
+          "count": 48,
+          "first": 1788973998,
+          "last": 1798412334,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "The Ephinjis",
+          "title": "Humungus Fungus",
+          "album": "Part V",
+          "count": 42,
+          "first": 1789226629,
+          "last": 1798433679,
+          "playlists": {
+            "1default": 42
+          }
+        }
+      ]
+    },
+    {
       "artist": "Jaguar Stevens",
       "count": 140,
       "first": 1788975620,
@@ -3430,47 +3512,6 @@
           "last": 1798507150,
           "playlists": {
             "1default": 45
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Jesus Christ Taxi Driver",
-      "count": 140,
-      "first": 1788919863,
-      "last": 1798514725,
-      "songs": [
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "STUPIDMOTHERFUCKER",
-          "album": "Lick My Soul",
-          "count": 47,
-          "first": 1788989164,
-          "last": 1798432520,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Pawn Shop Prada",
-          "album": "Lick My Soul",
-          "count": 47,
-          "first": 1788919863,
-          "last": 1798410572,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Diabolical Catholic",
-          "album": "Lick My Soul",
-          "count": 46,
-          "first": 1789139069,
-          "last": 1798514725,
-          "playlists": {
-            "1default": 46
           }
         }
       ]
@@ -3517,42 +3558,42 @@
       ]
     },
     {
-      "artist": "The Ephinjis",
-      "count": 139,
-      "first": 1788973998,
-      "last": 1798450173,
+      "artist": "Brandywine",
+      "count": 134,
+      "first": 1788965930,
+      "last": 1798561088,
       "songs": [
         {
-          "artist": "The Ephinjis",
-          "title": "Hot to Go!",
-          "album": "Hot to Go!",
-          "count": 49,
-          "first": 1789033065,
-          "last": 1798450173,
+          "artist": "Brandywine",
+          "title": "Friend of Mine",
+          "album": "Friend of Mine",
+          "count": 47,
+          "first": 1788965930,
+          "last": 1798449722,
           "playlists": {
-            "1default": 49
+            "1default": 47
           }
         },
         {
-          "artist": "The Ephinjis",
-          "title": "Knives",
-          "album": "Knives",
-          "count": 48,
-          "first": 1788973998,
-          "last": 1798412334,
+          "artist": "Brandywine",
+          "title": "Hey You",
+          "album": "Hey You",
+          "count": 44,
+          "first": 1789215234,
+          "last": 1798561088,
           "playlists": {
-            "1default": 48
+            "1default": 44
           }
         },
         {
-          "artist": "The Ephinjis",
-          "title": "Humungus Fungus",
-          "album": "Part V",
-          "count": 42,
-          "first": 1789226629,
-          "last": 1798433679,
+          "artist": "Brandywine",
+          "title": "No Signs",
+          "album": "No Signs",
+          "count": 43,
+          "first": 1789068640,
+          "last": 1798489290,
           "playlists": {
-            "1default": 42
+            "1default": 43
           }
         }
       ]
@@ -3606,47 +3647,6 @@
           "last": 1798213721,
           "playlists": {
             "hyperpop friday morning": 12
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Brandywine",
-      "count": 133,
-      "first": 1788965930,
-      "last": 1798489290,
-      "songs": [
-        {
-          "artist": "Brandywine",
-          "title": "Friend of Mine",
-          "album": "Friend of Mine",
-          "count": 47,
-          "first": 1788965930,
-          "last": 1798449722,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Brandywine",
-          "title": "No Signs",
-          "album": "No Signs",
-          "count": 43,
-          "first": 1789068640,
-          "last": 1798489290,
-          "playlists": {
-            "1default": 43
-          }
-        },
-        {
-          "artist": "Brandywine",
-          "title": "Hey You",
-          "album": "Hey You",
-          "count": 43,
-          "first": 1789215234,
-          "last": 1798471300,
-          "playlists": {
-            "1default": 43
           }
         }
       ]
@@ -5713,6 +5713,48 @@
       ]
     },
     {
+      "artist": "Jesus Christ Taxi Driver",
+      "album": "Lick My Soul",
+      "count": 141,
+      "first": 1788919863,
+      "last": 1798562738,
+      "songs": [
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "STUPIDMOTHERFUCKER",
+          "album": "Lick My Soul",
+          "count": 48,
+          "first": 1788989164,
+          "last": 1798562738,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Pawn Shop Prada",
+          "album": "Lick My Soul",
+          "count": 47,
+          "first": 1788919863,
+          "last": 1798410572,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Jesus Christ Taxi Driver",
+          "title": "Diabolical Catholic",
+          "album": "Lick My Soul",
+          "count": 46,
+          "first": 1789139069,
+          "last": 1798514725,
+          "playlists": {
+            "1default": 46
+          }
+        }
+      ]
+    },
+    {
       "artist": "Jaguar Stevens",
       "album": "Jaguar Stevens",
       "count": 140,
@@ -5750,48 +5792,6 @@
           "last": 1798507150,
           "playlists": {
             "1default": 45
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Jesus Christ Taxi Driver",
-      "album": "Lick My Soul",
-      "count": 140,
-      "first": 1788919863,
-      "last": 1798514725,
-      "songs": [
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "STUPIDMOTHERFUCKER",
-          "album": "Lick My Soul",
-          "count": 47,
-          "first": 1788989164,
-          "last": 1798432520,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Pawn Shop Prada",
-          "album": "Lick My Soul",
-          "count": 47,
-          "first": 1788919863,
-          "last": 1798410572,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Jesus Christ Taxi Driver",
-          "title": "Diabolical Catholic",
-          "album": "Lick My Soul",
-          "count": 46,
-          "first": 1789139069,
-          "last": 1798514725,
-          "playlists": {
-            "1default": 46
           }
         }
       ]
@@ -6957,19 +6957,19 @@
     {
       "artist": "botch",
       "album": "pear",
-      "count": 87,
+      "count": 88,
       "first": 1788920755,
-      "last": 1798454275,
+      "last": 1798562225,
       "songs": [
         {
           "artist": "botch",
           "title": "takeadrag",
           "album": "pear",
-          "count": 44,
+          "count": 45,
           "first": 1788963025,
-          "last": 1798454275,
+          "last": 1798562225,
           "playlists": {
-            "1default": 44
+            "1default": 45
           }
         },
         {
@@ -7519,9 +7519,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17812,
+      "count": 17823,
       "first": 1788901564,
-      "last": 1798560900,
+      "last": 1798563274,
       "songs": [
         {
           "artist": "Tele Novella",
