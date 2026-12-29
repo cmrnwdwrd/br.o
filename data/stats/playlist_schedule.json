@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T23:57:43.117682+00:00",
+  "updatedAt": "2026-12-29T00:42:36.302789+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1178,
-    "firstObserved": 1790726344,
-    "lastObserved": 1798499227
+    "sessionCount": 1179,
+    "firstObserved": 1790728980,
+    "lastObserved": 1798504331
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 471,
-      "playCount": 13991,
-      "firstObserved": 1790726344,
-      "lastObserved": 1798470119,
-      "typicalStartMinute": 339,
+      "sessionCount": 472,
+      "playCount": 13984,
+      "firstObserved": 1790728980,
+      "lastObserved": 1798504331,
+      "typicalStartMinute": 338,
       "typicalDurationMinutes": 43,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -38,7 +38,7 @@
           780.0,
           780.0,
           61.9,
-          280.3,
+          295.6,
           673.2,
           703.2,
           627.5,
@@ -64,8 +64,8 @@
           679.5,
           629.5,
           69.9,
-          295.0,
-          720.0,
+          294.1,
+          677.0,
           720.0,
           682.9,
           698.9,
@@ -275,8 +275,8 @@
           0.0,
           0.0,
           0.0,
-          122.2,
-          158.2,
+          135.0,
+          160.6,
           178.2,
           165.0,
           165.0,
@@ -374,10 +374,10 @@
           0.0,
           0.0,
           129.1,
-          165.9,
-          180.0,
-          180.0,
-          180.0,
+          165.0,
+          165.0,
+          165.0,
+          167.0,
           180.0,
           180.0,
           180.0,
@@ -910,7 +910,7 @@
           0,
           0,
           1,
-          12,
+          13,
           0,
           1,
           0,
@@ -936,8 +936,8 @@
           0,
           1,
           2,
-          12,
-          0,
+          11,
+          1,
           0,
           0,
           1,
@@ -1078,15 +1078,15 @@
       "likelyWindows": [
         {
           "weekday": 0,
-          "sessions": 60,
-          "typicalStartMinute": 138,
+          "sessions": 61,
+          "typicalStartMinute": 120,
           "typicalDurationMinutes": 165,
           "confidence": "Low"
         },
         {
           "weekday": 1,
           "sessions": 53,
-          "typicalStartMinute": 163,
+          "typicalStartMinute": 161,
           "typicalDurationMinutes": 31,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798504331,
+          "end": 1798505244,
+          "durationMinutes": 15,
+          "playCount": 5
+        },
         {
           "start": 1798470119,
           "end": 1798498927,
@@ -1240,12 +1246,6 @@
           "end": 1798153263,
           "durationMinutes": 390,
           "playCount": 96
-        },
-        {
-          "start": 1798124504,
-          "end": 1798126241,
-          "durationMinutes": 29,
-          "playCount": 9
         }
       ]
     },
@@ -4913,7 +4913,7 @@
     {
       "playlist": "anti-capitalist weekday afternoon #1",
       "sessionCount": 51,
-      "playCount": 1053,
+      "playCount": 1061,
       "firstObserved": 1790805624,
       "lastObserved": 1798499227,
       "typicalStartMinute": 968,
@@ -4937,8 +4937,8 @@
           0.0,
           0.0,
           0.0,
-          654.6,
-          342.9,
+          656.6,
+          373.3,
           0.0,
           0.0,
           0.0,
@@ -5172,10 +5172,10 @@
           126.6,
           178.7,
           171.4,
-          178.0,
-          165.0,
-          153.3,
-          24.7,
+          180.0,
+          180.0,
+          168.3,
+          25.1,
           0.0,
           0.0,
           0.0,
@@ -6008,9 +6008,9 @@
       "recentSessions": [
         {
           "start": 1798499227,
-          "end": 1798502279,
-          "durationMinutes": 51,
-          "playCount": 13
+          "end": 1798504224,
+          "durationMinutes": 83,
+          "playCount": 21
         },
         {
           "start": 1798153272,
