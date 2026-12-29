@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-29T13:27:39.035913+00:00",
+  "updatedAt": "2026-12-29T13:47:35.502383+00:00",
   "summary": {
-    "totalPlays": 37701,
+    "totalPlays": 37705,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798550614
+    "lastObserved": 1798551828
   },
   "topSongs": [
     {
@@ -7708,10 +7708,21 @@
     },
     {
       "playlist": "carhartts",
-      "count": 1746,
+      "count": 1750,
       "first": 1788955289,
-      "last": 1798550614,
+      "last": 1798551828,
       "songs": [
+        {
+          "artist": "Town Meeting",
+          "title": "West of Seattle",
+          "album": "West of Seattle",
+          "count": 6,
+          "first": 1788961720,
+          "last": 1798550895,
+          "playlists": {
+            "carhartts": 6
+          }
+        },
         {
           "artist": "Rainbow Kitten Surprise",
           "title": "Bare Bones",
@@ -7752,17 +7763,6 @@
           "count": 6,
           "first": 1790258407,
           "last": 1798467543,
-          "playlists": {
-            "carhartts": 6
-          }
-        },
-        {
-          "artist": "Ryn Weaver",
-          "title": "Pierre",
-          "album": "The Fool",
-          "count": 6,
-          "first": 1788959882,
-          "last": 1798467280,
           "playlists": {
             "carhartts": 6
           }
