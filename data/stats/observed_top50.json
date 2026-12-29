@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-29T03:47:37.980414+00:00",
+  "updatedAt": "2026-12-29T04:32:44.105013+00:00",
   "summary": {
-    "totalPlays": 37571,
+    "totalPlays": 37582,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798516014
+    "lastObserved": 1798518469
   },
   "topSongs": [
     {
@@ -290,6 +290,18 @@
       }
     },
     {
+      "artist": "Meeting House",
+      "title": "Black Clouds",
+      "album": "Couch Surfer",
+      "count": 54,
+      "first": 1789226222,
+      "last": 1798516208,
+      "playlists": {
+        "1default": 47,
+        "landlockd surfrock": 7
+      }
+    },
+    {
       "artist": "Pinegrove",
       "title": "Need 2",
       "album": "Everything So Far",
@@ -323,18 +335,6 @@
       "playlists": {
         "1default": 46,
         "texting your situationship": 8
-      }
-    },
-    {
-      "artist": "Meeting House",
-      "title": "Black Clouds",
-      "album": "Couch Surfer",
-      "count": 53,
-      "first": 1789226222,
-      "last": 1798410249,
-      "playlists": {
-        "1default": 46,
-        "landlockd surfrock": 7
       }
     },
     {
@@ -472,6 +472,28 @@
       }
     },
     {
+      "artist": "N.E.R.D",
+      "title": "Run To The Sun",
+      "album": "In Search Of...",
+      "count": 49,
+      "first": 1788901564,
+      "last": 1798518005,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
+      "artist": "Bob Dylan",
+      "title": "Mr. Tambourine Man",
+      "album": "Bringing It All Back Home",
+      "count": 49,
+      "first": 1789234641,
+      "last": 1798517011,
+      "playlists": {
+        "1default": 49
+      }
+    },
+    {
       "artist": "IDNTY THFT",
       "title": "Kleptomania",
       "album": "Some",
@@ -566,28 +588,6 @@
       "count": 49,
       "first": 1788971208,
       "last": 1798489470,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "Moby",
-      "title": "Porcelain",
-      "album": "Play & Play: B Sides",
-      "count": 49,
-      "first": 1788910695,
-      "last": 1798489049,
-      "playlists": {
-        "1default": 49
-      }
-    },
-    {
-      "artist": "Hazel English",
-      "title": "Five and Dime",
-      "album": "Wake UP!",
-      "count": 49,
-      "first": 1789065292,
-      "last": 1798488829,
       "playlists": {
         "1default": 49
       }
@@ -1636,9 +1636,9 @@
     },
     {
       "artist": "Opium",
-      "count": 370,
+      "count": 371,
       "first": 1788927400,
-      "last": 1798496222,
+      "last": 1798517341,
       "songs": [
         {
           "artist": "Opium",
@@ -1686,6 +1686,17 @@
         },
         {
           "artist": "Opium",
+          "title": "At Your Funeral",
+          "album": "PHANTOMS",
+          "count": 46,
+          "first": 1789109880,
+          "last": 1798517341,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Opium",
           "title": "No Pulse",
           "album": "PHANTOMS",
           "count": 46,
@@ -1704,17 +1715,6 @@
           "last": 1798364446,
           "playlists": {
             "1default": 46
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "At Your Funeral",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1789109880,
-          "last": 1798311987,
-          "playlists": {
-            "1default": 45
           }
         },
         {
@@ -2391,6 +2391,58 @@
       ]
     },
     {
+      "artist": "botch",
+      "count": 184,
+      "first": 1788920755,
+      "last": 1798517772,
+      "songs": [
+        {
+          "artist": "botch",
+          "title": "a machine as big as a city with a concert at the center",
+          "album": "a machine as big as a city with a concert at the center",
+          "count": 50,
+          "first": 1788972349,
+          "last": 1798497246,
+          "playlists": {
+            "1default": 50
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "underthebasement",
+          "album": "a machine as big as a city with a concert at the center",
+          "count": 47,
+          "first": 1788997306,
+          "last": 1798517772,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "takeadrag",
+          "album": "pear",
+          "count": 44,
+          "first": 1788963025,
+          "last": 1798454275,
+          "playlists": {
+            "1default": 44
+          }
+        },
+        {
+          "artist": "botch",
+          "title": "gettingyoutobelieve",
+          "album": "pear",
+          "count": 43,
+          "first": 1788920755,
+          "last": 1798151912,
+          "playlists": {
+            "1default": 43
+          }
+        }
+      ]
+    },
+    {
       "artist": "Sexy Coyote",
       "count": 184,
       "first": 1788917492,
@@ -2438,58 +2490,6 @@
           "last": 1798484627,
           "playlists": {
             "1default": 44
-          }
-        }
-      ]
-    },
-    {
-      "artist": "botch",
-      "count": 183,
-      "first": 1788920755,
-      "last": 1798497246,
-      "songs": [
-        {
-          "artist": "botch",
-          "title": "a machine as big as a city with a concert at the center",
-          "album": "a machine as big as a city with a concert at the center",
-          "count": 50,
-          "first": 1788972349,
-          "last": 1798497246,
-          "playlists": {
-            "1default": 50
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "underthebasement",
-          "album": "a machine as big as a city with a concert at the center",
-          "count": 46,
-          "first": 1788997306,
-          "last": 1798434646,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "takeadrag",
-          "album": "pear",
-          "count": 44,
-          "first": 1788963025,
-          "last": 1798454275,
-          "playlists": {
-            "1default": 44
-          }
-        },
-        {
-          "artist": "botch",
-          "title": "gettingyoutobelieve",
-          "album": "pear",
-          "count": 43,
-          "first": 1788920755,
-          "last": 1798151912,
-          "playlists": {
-            "1default": 43
           }
         }
       ]
@@ -3312,6 +3312,47 @@
       ]
     },
     {
+      "artist": "The Salesmen",
+      "count": 142,
+      "first": 1788917230,
+      "last": 1798518469,
+      "songs": [
+        {
+          "artist": "The Salesmen",
+          "title": "Commodify",
+          "album": "Commodify",
+          "count": 50,
+          "first": 1788917230,
+          "last": 1798416868,
+          "playlists": {
+            "1default": 50
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Tell Me That You Like It",
+          "album": "Tell Me That You Like It",
+          "count": 47,
+          "first": 1789050580,
+          "last": 1798518469,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "The Salesmen",
+          "title": "Little Plans",
+          "album": "WAR IN COLORADO!",
+          "count": 45,
+          "first": 1788970790,
+          "last": 1798511239,
+          "playlists": {
+            "1default": 45
+          }
+        }
+      ]
+    },
+    {
       "artist": "Sjowgren",
       "count": 142,
       "first": 1788965724,
@@ -3348,47 +3389,6 @@
           "last": 1798409527,
           "playlists": {
             "1default": 47
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Salesmen",
-      "count": 141,
-      "first": 1788917230,
-      "last": 1798511239,
-      "songs": [
-        {
-          "artist": "The Salesmen",
-          "title": "Commodify",
-          "album": "Commodify",
-          "count": 50,
-          "first": 1788917230,
-          "last": 1798416868,
-          "playlists": {
-            "1default": 50
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Tell Me That You Like It",
-          "album": "Tell Me That You Like It",
-          "count": 46,
-          "first": 1789050580,
-          "last": 1798424186,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "The Salesmen",
-          "title": "Little Plans",
-          "album": "WAR IN COLORADO!",
-          "count": 45,
-          "first": 1788970790,
-          "last": 1798511239,
-          "playlists": {
-            "1default": 45
           }
         }
       ]
@@ -3931,9 +3931,9 @@
     },
     {
       "artist": "Cage The Elephant",
-      "count": 117,
+      "count": 118,
       "first": 1788928254,
-      "last": 1798424711,
+      "last": 1798516818,
       "songs": [
         {
           "artist": "Cage The Elephant",
@@ -3950,11 +3950,11 @@
           "artist": "Cage The Elephant",
           "title": "Skin and Bones - Mix 2020",
           "album": "Skin and Bones",
-          "count": 47,
+          "count": 48,
           "first": 1788928254,
-          "last": 1798424711,
+          "last": 1798516818,
           "playlists": {
-            "1default": 47
+            "1default": 48
           }
         },
         {
@@ -4054,103 +4054,20 @@
       ]
     },
     {
-      "artist": "Mallory Graham",
-      "count": 105,
-      "first": 1788973386,
-      "last": 1798494788,
-      "songs": [
-        {
-          "artist": "Mallory Graham",
-          "title": "MOP",
-          "album": "MOP",
-          "count": 57,
-          "first": 1789063640,
-          "last": 1798454579,
-          "playlists": {
-            "1default": 49,
-            "landlockd surfrock": 8
-          }
-        },
-        {
-          "artist": "Mallory Graham",
-          "title": "Mallard",
-          "album": "Mallard",
-          "count": 48,
-          "first": 1788973386,
-          "last": 1798494788,
-          "playlists": {
-            "1default": 48
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-      "count": 105,
-      "first": 1789102138,
-      "last": 1798273329,
-      "songs": [
-        {
-          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-          "title": "Loose Change",
-          "album": "The Highwomen",
-          "count": 27,
-          "first": 1789102138,
-          "last": 1798271227,
-          "playlists": {
-            "for the girls driving 85": 27
-          }
-        },
-        {
-          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-          "title": "Crowded Table",
-          "album": "The Highwomen",
-          "count": 27,
-          "first": 1789193635,
-          "last": 1798266243,
-          "playlists": {
-            "for the girls driving 85": 27
-          }
-        },
-        {
-          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-          "title": "Redesigning Women",
-          "album": "The Highwomen",
-          "count": 26,
-          "first": 1789189890,
-          "last": 1798272538,
-          "playlists": {
-            "for the girls driving 85": 26
-          }
-        },
-        {
-          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-          "title": "Wheels Of Laredo",
-          "album": "The Highwomen",
-          "count": 25,
-          "first": 1789190515,
-          "last": 1798273329,
-          "playlists": {
-            "for the girls driving 85": 25
-          }
-        }
-      ]
-    },
-    {
       "artist": "Doechii",
-      "count": 104,
+      "count": 105,
       "first": 1788914421,
-      "last": 1798412801,
+      "last": 1798516692,
       "songs": [
         {
           "artist": "Doechii",
           "title": "NISSAN ALTIMA",
           "album": "Alligator Bites Never Heal",
-          "count": 47,
+          "count": 48,
           "first": 1788914421,
-          "last": 1798369519,
+          "last": 1798516692,
           "playlists": {
-            "1default": 47
+            "1default": 48
           }
         },
         {
@@ -4250,6 +4167,89 @@
           "last": 1790866752,
           "playlists": {
             "rage commute": 1
+          }
+        }
+      ]
+    },
+    {
+      "artist": "Mallory Graham",
+      "count": 105,
+      "first": 1788973386,
+      "last": 1798494788,
+      "songs": [
+        {
+          "artist": "Mallory Graham",
+          "title": "MOP",
+          "album": "MOP",
+          "count": 57,
+          "first": 1789063640,
+          "last": 1798454579,
+          "playlists": {
+            "1default": 49,
+            "landlockd surfrock": 8
+          }
+        },
+        {
+          "artist": "Mallory Graham",
+          "title": "Mallard",
+          "album": "Mallard",
+          "count": 48,
+          "first": 1788973386,
+          "last": 1798494788,
+          "playlists": {
+            "1default": 48
+          }
+        }
+      ]
+    },
+    {
+      "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+      "count": 105,
+      "first": 1789102138,
+      "last": 1798273329,
+      "songs": [
+        {
+          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+          "title": "Loose Change",
+          "album": "The Highwomen",
+          "count": 27,
+          "first": 1789102138,
+          "last": 1798271227,
+          "playlists": {
+            "for the girls driving 85": 27
+          }
+        },
+        {
+          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+          "title": "Crowded Table",
+          "album": "The Highwomen",
+          "count": 27,
+          "first": 1789193635,
+          "last": 1798266243,
+          "playlists": {
+            "for the girls driving 85": 27
+          }
+        },
+        {
+          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+          "title": "Redesigning Women",
+          "album": "The Highwomen",
+          "count": 26,
+          "first": 1789189890,
+          "last": 1798272538,
+          "playlists": {
+            "for the girls driving 85": 26
+          }
+        },
+        {
+          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+          "title": "Wheels Of Laredo",
+          "album": "The Highwomen",
+          "count": 25,
+          "first": 1789190515,
+          "last": 1798273329,
+          "playlists": {
+            "for the girls driving 85": 25
           }
         }
       ]
@@ -4962,9 +4962,9 @@
     {
       "artist": "Opium",
       "album": "PHANTOMS",
-      "count": 276,
+      "count": 277,
       "first": 1788927400,
-      "last": 1798496222,
+      "last": 1798517341,
       "songs": [
         {
           "artist": "Opium",
@@ -4990,6 +4990,17 @@
         },
         {
           "artist": "Opium",
+          "title": "At Your Funeral",
+          "album": "PHANTOMS",
+          "count": 46,
+          "first": 1789109880,
+          "last": 1798517341,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Opium",
           "title": "No Pulse",
           "album": "PHANTOMS",
           "count": 46,
@@ -5008,17 +5019,6 @@
           "last": 1798364446,
           "playlists": {
             "1default": 46
-          }
-        },
-        {
-          "artist": "Opium",
-          "title": "At Your Funeral",
-          "album": "PHANTOMS",
-          "count": 45,
-          "first": 1789109880,
-          "last": 1798311987,
-          "playlists": {
-            "1default": 45
           }
         },
         {
@@ -6472,6 +6472,103 @@
       ]
     },
     {
+      "artist": "Doechii",
+      "album": "Alligator Bites Never Heal",
+      "count": 101,
+      "first": 1788914421,
+      "last": 1798516692,
+      "songs": [
+        {
+          "artist": "Doechii",
+          "title": "NISSAN ALTIMA",
+          "album": "Alligator Bites Never Heal",
+          "count": 48,
+          "first": 1788914421,
+          "last": 1798516692,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "Doechii",
+          "title": "BULLFROG",
+          "album": "Alligator Bites Never Heal",
+          "count": 45,
+          "first": 1788946771,
+          "last": 1798412801,
+          "playlists": {
+            "1default": 45
+          }
+        },
+        {
+          "artist": "Doechii",
+          "title": "DENIAL IS A RIVER",
+          "album": "Alligator Bites Never Heal",
+          "count": 2,
+          "first": 1793284556,
+          "last": 1798127047,
+          "playlists": {
+            "rage commute": 2
+          }
+        },
+        {
+          "artist": "Doechii",
+          "title": "BOOM BAP",
+          "album": "Alligator Bites Never Heal",
+          "count": 2,
+          "first": 1790866620,
+          "last": 1794497810,
+          "playlists": {
+            "rage commute": 2
+          }
+        },
+        {
+          "artist": "Doechii",
+          "title": "BEVERLY HILLS",
+          "album": "Alligator Bites Never Heal",
+          "count": 1,
+          "first": 1795102522,
+          "last": 1795102522,
+          "playlists": {
+            "rage commute": 1
+          }
+        },
+        {
+          "artist": "Doechii",
+          "title": "WAIT",
+          "album": "Alligator Bites Never Heal",
+          "count": 1,
+          "first": 1794500103,
+          "last": 1794500103,
+          "playlists": {
+            "rage commute": 1
+          }
+        },
+        {
+          "artist": "Doechii",
+          "title": "CATFISH",
+          "album": "Alligator Bites Never Heal",
+          "count": 1,
+          "first": 1793892939,
+          "last": 1793892939,
+          "playlists": {
+            "rage commute": 1
+          }
+        },
+        {
+          "artist": "Doechii",
+          "title": "BOILED PEANUTS",
+          "album": "Alligator Bites Never Heal",
+          "count": 1,
+          "first": 1790866752,
+          "last": 1790866752,
+          "playlists": {
+            "rage commute": 1
+          }
+        }
+      ]
+    },
+    {
       "artist": "My Chemical Romance",
       "album": "Three Cheers for Sweet Revenge",
       "count": 101,
@@ -6565,103 +6662,6 @@
           "last": 1796265363,
           "playlists": {
             "MCR wednesday wind down": 8
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Doechii",
-      "album": "Alligator Bites Never Heal",
-      "count": 100,
-      "first": 1788914421,
-      "last": 1798412801,
-      "songs": [
-        {
-          "artist": "Doechii",
-          "title": "NISSAN ALTIMA",
-          "album": "Alligator Bites Never Heal",
-          "count": 47,
-          "first": 1788914421,
-          "last": 1798369519,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Doechii",
-          "title": "BULLFROG",
-          "album": "Alligator Bites Never Heal",
-          "count": 45,
-          "first": 1788946771,
-          "last": 1798412801,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "Doechii",
-          "title": "DENIAL IS A RIVER",
-          "album": "Alligator Bites Never Heal",
-          "count": 2,
-          "first": 1793284556,
-          "last": 1798127047,
-          "playlists": {
-            "rage commute": 2
-          }
-        },
-        {
-          "artist": "Doechii",
-          "title": "BOOM BAP",
-          "album": "Alligator Bites Never Heal",
-          "count": 2,
-          "first": 1790866620,
-          "last": 1794497810,
-          "playlists": {
-            "rage commute": 2
-          }
-        },
-        {
-          "artist": "Doechii",
-          "title": "BEVERLY HILLS",
-          "album": "Alligator Bites Never Heal",
-          "count": 1,
-          "first": 1795102522,
-          "last": 1795102522,
-          "playlists": {
-            "rage commute": 1
-          }
-        },
-        {
-          "artist": "Doechii",
-          "title": "WAIT",
-          "album": "Alligator Bites Never Heal",
-          "count": 1,
-          "first": 1794500103,
-          "last": 1794500103,
-          "playlists": {
-            "rage commute": 1
-          }
-        },
-        {
-          "artist": "Doechii",
-          "title": "CATFISH",
-          "album": "Alligator Bites Never Heal",
-          "count": 1,
-          "first": 1793892939,
-          "last": 1793892939,
-          "playlists": {
-            "rage commute": 1
-          }
-        },
-        {
-          "artist": "Doechii",
-          "title": "BOILED PEANUTS",
-          "album": "Alligator Bites Never Heal",
-          "count": 1,
-          "first": 1790866752,
-          "last": 1790866752,
-          "playlists": {
-            "rage commute": 1
           }
         }
       ]
@@ -6808,9 +6808,9 @@
     {
       "artist": "botch",
       "album": "a machine as big as a city with a concert at the center",
-      "count": 96,
+      "count": 97,
       "first": 1788972349,
-      "last": 1798497246,
+      "last": 1798517772,
       "songs": [
         {
           "artist": "botch",
@@ -6827,11 +6827,11 @@
           "artist": "botch",
           "title": "underthebasement",
           "album": "a machine as big as a city with a concert at the center",
-          "count": 46,
+          "count": 47,
           "first": 1788997306,
-          "last": 1798434646,
+          "last": 1798517772,
           "playlists": {
-            "1default": 46
+            "1default": 47
           }
         }
       ]
@@ -7629,9 +7629,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17759,
+      "count": 17770,
       "first": 1788901564,
-      "last": 1798516014,
+      "last": 1798518469,
       "songs": [
         {
           "artist": "Tele Novella",
