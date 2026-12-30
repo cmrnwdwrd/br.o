@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-30T04:52:04.324175+00:00",
+  "updatedAt": "2026-12-30T05:02:13.551095+00:00",
   "summary": {
-    "totalPlays": 37917,
+    "totalPlays": 37919,
     "unknownPlays": 1146,
     "uniqueTracks": 2757,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798606326
+    "lastObserved": 1798606802
   },
   "topSongs": [
     {
@@ -350,6 +350,17 @@
       }
     },
     {
+      "artist": "David Bowie",
+      "title": "I'm Afraid of Americans (V1)",
+      "album": "Legacy (Deluxe Edition)",
+      "count": 51,
+      "first": 1788912385,
+      "last": 1798606538,
+      "playlists": {
+        "1default": 51
+      }
+    },
+    {
       "artist": "Arcade Fire",
       "title": "Wake Up",
       "album": "Funeral",
@@ -566,17 +577,6 @@
       "count": 50,
       "first": 1788912648,
       "last": 1798494379,
-      "playlists": {
-        "1default": 50
-      }
-    },
-    {
-      "artist": "David Bowie",
-      "title": "I'm Afraid of Americans (V1)",
-      "album": "Legacy (Deluxe Edition)",
-      "count": 50,
-      "first": 1788912385,
-      "last": 1798447337,
       "playlists": {
         "1default": 50
       }
@@ -1732,10 +1732,21 @@
     },
     {
       "artist": "Atom Son of Man",
-      "count": 372,
+      "count": 373,
       "first": 1788902047,
-      "last": 1798599412,
+      "last": 1798606802,
       "songs": [
+        {
+          "artist": "Atom Son of Man",
+          "title": "Rock n' roll (Bonus Track)",
+          "album": "1's a Man, 3's a Band",
+          "count": 48,
+          "first": 1788903730,
+          "last": 1798606802,
+          "playlists": {
+            "1default": 48
+          }
+        },
         {
           "artist": "Atom Son of Man",
           "title": "Think Too Much",
@@ -1776,17 +1787,6 @@
           "count": 47,
           "first": 1788902047,
           "last": 1798513761,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Rock n' roll (Bonus Track)",
-          "album": "1's a Man, 3's a Band",
-          "count": 47,
-          "first": 1788903730,
-          "last": 1798485251,
           "playlists": {
             "1default": 47
           }
@@ -4676,6 +4676,36 @@
       ]
     },
     {
+      "artist": "David Bowie",
+      "count": 95,
+      "first": 1788912385,
+      "last": 1798606538,
+      "songs": [
+        {
+          "artist": "David Bowie",
+          "title": "I'm Afraid of Americans (V1)",
+          "album": "Legacy (Deluxe Edition)",
+          "count": 51,
+          "first": 1788912385,
+          "last": 1798606538,
+          "playlists": {
+            "1default": 51
+          }
+        },
+        {
+          "artist": "David Bowie",
+          "title": "Rebel Rebel - 2016 Remaster",
+          "album": "Diamond Dogs (2016 Remaster)",
+          "count": 44,
+          "first": 1789129746,
+          "last": 1798582574,
+          "playlists": {
+            "1default": 44
+          }
+        }
+      ]
+    },
+    {
       "artist": "Jay Som",
       "count": 95,
       "first": 1789069956,
@@ -4816,39 +4846,84 @@
           }
         }
       ]
-    },
+    }
+  ],
+  "topAlbums": [
     {
-      "artist": "David Bowie",
-      "count": 94,
-      "first": 1788912385,
-      "last": 1798582574,
+      "artist": "Atom Son of Man",
+      "album": "1's a Man, 3's a Band",
+      "count": 279,
+      "first": 1788902047,
+      "last": 1798606802,
       "songs": [
         {
-          "artist": "David Bowie",
-          "title": "I'm Afraid of Americans (V1)",
-          "album": "Legacy (Deluxe Edition)",
-          "count": 50,
-          "first": 1788912385,
-          "last": 1798447337,
+          "artist": "Atom Son of Man",
+          "title": "Rock n' roll (Bonus Track)",
+          "album": "1's a Man, 3's a Band",
+          "count": 48,
+          "first": 1788903730,
+          "last": 1798606802,
           "playlists": {
-            "1default": 50
+            "1default": 48
           }
         },
         {
-          "artist": "David Bowie",
-          "title": "Rebel Rebel - 2016 Remaster",
-          "album": "Diamond Dogs (2016 Remaster)",
+          "artist": "Atom Son of Man",
+          "title": "Vengeful Vulture",
+          "album": "1's a Man, 3's a Band",
+          "count": 47,
+          "first": 1789097184,
+          "last": 1798574497,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Love Is Lightning",
+          "album": "1's a Man, 3's a Band",
+          "count": 47,
+          "first": 1789145316,
+          "last": 1798521097,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Hold Me",
+          "album": "1's a Man, 3's a Band",
+          "count": 47,
+          "first": 1788902047,
+          "last": 1798513761,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Junkyard Dog",
+          "album": "1's a Man, 3's a Band",
+          "count": 46,
+          "first": 1788928852,
+          "last": 1798599412,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Atom Son of Man",
+          "album": "1's a Man, 3's a Band",
           "count": 44,
-          "first": 1789129746,
-          "last": 1798582574,
+          "first": 1788903565,
+          "last": 1798434879,
           "playlists": {
             "1default": 44
           }
         }
       ]
-    }
-  ],
-  "topAlbums": [
+    },
     {
       "artist": "Opium",
       "album": "PHANTOMS",
@@ -4918,81 +4993,6 @@
           "count": 44,
           "first": 1788973540,
           "last": 1798496222,
-          "playlists": {
-            "1default": 44
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Atom Son of Man",
-      "album": "1's a Man, 3's a Band",
-      "count": 278,
-      "first": 1788902047,
-      "last": 1798599412,
-      "songs": [
-        {
-          "artist": "Atom Son of Man",
-          "title": "Vengeful Vulture",
-          "album": "1's a Man, 3's a Band",
-          "count": 47,
-          "first": 1789097184,
-          "last": 1798574497,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Love Is Lightning",
-          "album": "1's a Man, 3's a Band",
-          "count": 47,
-          "first": 1789145316,
-          "last": 1798521097,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Hold Me",
-          "album": "1's a Man, 3's a Band",
-          "count": 47,
-          "first": 1788902047,
-          "last": 1798513761,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Rock n' roll (Bonus Track)",
-          "album": "1's a Man, 3's a Band",
-          "count": 47,
-          "first": 1788903730,
-          "last": 1798485251,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Junkyard Dog",
-          "album": "1's a Man, 3's a Band",
-          "count": 46,
-          "first": 1788928852,
-          "last": 1798599412,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Atom Son of Man",
-          "album": "1's a Man, 3's a Band",
-          "count": 44,
-          "first": 1788903565,
-          "last": 1798434879,
           "playlists": {
             "1default": 44
           }
@@ -7519,9 +7519,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 17969,
+      "count": 17971,
       "first": 1788901564,
-      "last": 1798606326,
+      "last": 1798606802,
       "songs": [
         {
           "artist": "Tele Novella",
