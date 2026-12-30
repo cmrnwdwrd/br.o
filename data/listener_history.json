@@ -1,63 +1,8 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-30T20:37:03.154612+00:00",
-  "lastSampleSource": "primary",
+  "updatedAt": "2026-12-30T21:32:10.894435+00:00",
+  "lastSampleSource": "cron-fallback",
   "recentSamples": [
-    {
-      "timestamp": "2026-10-01T20:41:25.866732+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T20:46:26.875212+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T20:51:27.921304+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T20:56:19.587745+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:01:37.298179+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:06:26.315669+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:11:31.083747+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:16:45.939799+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:21:29.702580+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:26:28.193625+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:31:31.673236+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
     {
       "timestamp": "2026-10-01T21:36:24.918684+00:00",
       "listeners": 1,
@@ -55547,65 +55492,15 @@
       "timestamp": "2026-12-30T20:37:03.154612+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-30T21:32:10.894435+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
     }
   ],
   "samples": [
     {
-      "timestamp": "2026-10-01T20:41:25.866732+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T20:46:26.875212+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T20:51:27.921304+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T20:56:19.587745+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:01:37.298179+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:06:26.315669+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:11:31.083747+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:16:45.939799+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:21:29.702580+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:26:28.193625+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-01T21:31:31.673236+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
       "timestamp": "2026-10-01T21:36:24.918684+00:00",
       "listeners": 1,
       "source": "primary"
@@ -111094,6 +110989,11 @@
       "timestamp": "2026-12-30T20:37:03.154612+00:00",
       "listeners": 1,
       "source": "primary"
+    },
+    {
+      "timestamp": "2026-12-30T21:32:10.894435+00:00",
+      "listeners": 1,
+      "source": "cron-fallback"
     }
   ],
   "dailySummaries": [
@@ -111285,9 +111185,9 @@
       "date": "2026-10-01",
       "min": 0,
       "max": 3,
-      "sum": 239,
-      "count": 175,
-      "avg": 1.3657142857142857
+      "sum": 250,
+      "count": 186,
+      "avg": 1.3440860215053763
     }
   ],
   "hourBins": [
@@ -111391,8 +111291,8 @@
     },
     {
       "hour": 14,
-      "sum": 1115,
-      "count": 714,
+      "sum": 1116,
+      "count": 715,
       "min": 0,
       "max": 5
     },
