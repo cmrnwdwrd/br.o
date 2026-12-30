@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T18:42:13.114686+00:00",
+  "updatedAt": "2026-12-30T19:12:07.719298+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1171,
-    "firstObserved": 1790880145,
-    "lastObserved": 1798648383
+    "sessionCount": 1172,
+    "firstObserved": 1790882005,
+    "lastObserved": 1798656362
   },
   "playlists": [
     {
       "playlist": "1default",
       "sessionCount": 468,
-      "playCount": 14017,
-      "firstObserved": 1790880145,
+      "playCount": 14009,
+      "firstObserved": 1790882005,
       "lastObserved": 1798648383,
-      "typicalStartMinute": 357,
+      "typicalStartMinute": 356,
       "typicalDurationMinutes": 43,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -111,8 +111,8 @@
           318.2,
           600.0,
           582.9,
-          581.6,
-          649.4,
+          564.1,
+          635.9,
           600.0,
           620.1,
           52.5,
@@ -549,9 +549,9 @@
           135.0,
           135.0,
           135.0,
-          146.6,
-          165.0,
-          165.0,
+          144.1,
+          150.0,
+          151.6,
           165.0,
           165.0,
           154.3,
@@ -983,8 +983,8 @@
           10,
           0,
           0,
-          2,
-          0,
+          1,
+          1,
           0,
           1,
           1,
@@ -1100,7 +1100,7 @@
         {
           "weekday": 3,
           "sessions": 61,
-          "typicalStartMinute": 560,
+          "typicalStartMinute": 566,
           "typicalDurationMinutes": 43,
           "confidence": "Low"
         },
@@ -16923,12 +16923,12 @@
     },
     {
       "playlist": "country music was never for republicans",
-      "sessionCount": 15,
-      "playCount": 309,
+      "sessionCount": 16,
+      "playCount": 318,
       "firstObserved": 1791395304,
-      "lastObserved": 1798055441,
-      "typicalStartMinute": 727,
-      "typicalDurationMinutes": 86,
+      "lastObserved": 1798656362,
+      "typicalStartMinute": 725,
+      "typicalDurationMinutes": 71,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -16995,8 +16995,8 @@
           0.0,
           0.0,
           0.0,
-          112.2,
-          539.9,
+          126.2,
+          555.5,
           469.0,
           0.0,
           0.0,
@@ -17359,9 +17359,9 @@
           0.0,
           0.0,
           0.0,
-          112.2,
-          143.7,
-          131.7,
+          126.2,
+          158.7,
+          132.2,
           128.7,
           135.9,
           150.0,
@@ -17867,7 +17867,7 @@
           0,
           0,
           0,
-          10,
+          11,
           4,
           1,
           0,
@@ -17989,13 +17989,19 @@
       "likelyWindows": [
         {
           "weekday": 2,
-          "sessions": 15,
-          "typicalStartMinute": 727,
-          "typicalDurationMinutes": 86,
+          "sessions": 16,
+          "typicalStartMinute": 725,
+          "typicalDurationMinutes": 71,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798656362,
+          "end": 1798658133,
+          "durationMinutes": 30,
+          "playCount": 9
+        },
         {
           "start": 1798055441,
           "end": 1798058778,
