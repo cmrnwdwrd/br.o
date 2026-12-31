@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:56:57.103026+00:00",
+  "updatedAt": "2026-12-31T16:42:10.803439+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1174,
-    "firstObserved": 1790956825,
-    "lastObserved": 1798731153
+    "sessionCount": 1175,
+    "firstObserved": 1790959514,
+    "lastObserved": 1798734707
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 467,
-      "playCount": 13946,
-      "firstObserved": 1790956825,
-      "lastObserved": 1798729324,
-      "typicalStartMinute": 362,
+      "sessionCount": 468,
+      "playCount": 13937,
+      "firstObserved": 1790959514,
+      "lastObserved": 1798734707,
+      "typicalStartMinute": 365,
       "typicalDurationMinutes": 43,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -108,7 +108,7 @@
           16.7,
           4.2,
           357.9,
-          318.2,
+          330.1,
           600.0,
           582.9,
           564.1,
@@ -135,7 +135,7 @@
           60.8,
           0.0,
           563.5,
-          659.6,
+          614.8,
           202.1,
           2.3,
           4.3,
@@ -537,7 +537,7 @@
           21.6,
           21.4,
           21.2,
-          125.5,
+          137.4,
           150.0,
           150.0,
           150.0,
@@ -637,10 +637,10 @@
           150.0,
           150.0,
           150.0,
-          164.6,
-          165.0,
-          165.0,
-          165.0,
+          150.0,
+          150.0,
+          150.0,
+          164.8,
           160.3,
           39.9,
           1.8,
@@ -980,7 +980,7 @@
           1,
           1,
           11,
-          10,
+          11,
           0,
           0,
           1,
@@ -1099,15 +1099,15 @@
         },
         {
           "weekday": 3,
-          "sessions": 60,
-          "typicalStartMinute": 434,
-          "typicalDurationMinutes": 43,
+          "sessions": 61,
+          "typicalStartMinute": 453,
+          "typicalDurationMinutes": 42,
           "confidence": "Low"
         },
         {
           "weekday": 4,
           "sessions": 62,
-          "typicalStartMinute": 301,
+          "typicalStartMinute": 302,
           "typicalDurationMinutes": 46,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798734707,
+          "end": 1798735421,
+          "durationMinutes": 12,
+          "playCount": 3
+        },
         {
           "start": 1798729324,
           "end": 1798730830,
@@ -1240,12 +1246,6 @@
           "end": 1798354993,
           "durationMinutes": 2,
           "playCount": 1
-        },
-        {
-          "start": 1798336811,
-          "end": 1798339279,
-          "durationMinutes": 41,
-          "playCount": 11
         }
       ]
     },
@@ -34293,11 +34293,11 @@
     {
       "playlist": "rage commute",
       "sessionCount": 12,
-      "playCount": 166,
+      "playCount": 177,
       "firstObserved": 1791470034,
       "lastObserved": 1798731153,
       "typicalStartMinute": 523,
-      "typicalDurationMinutes": 55,
+      "typicalDurationMinutes": 57,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -34387,8 +34387,8 @@
           0.0,
           0.0,
           0.0,
-          223.2,
-          273.2,
+          224.8,
+          303.7,
           0.0,
           0.0,
           0.0,
@@ -34814,10 +34814,10 @@
           0.0,
           0.0,
           96.5,
-          126.7,
-          123.0,
-          128.4,
-          21.8,
+          128.3,
+          138.0,
+          143.4,
+          22.2,
           0.0,
           0.0,
           0.0,
@@ -35360,16 +35360,16 @@
           "weekday": 3,
           "sessions": 12,
           "typicalStartMinute": 523,
-          "typicalDurationMinutes": 55,
+          "typicalDurationMinutes": 57,
           "confidence": "High"
         }
       ],
       "recentSessions": [
         {
           "start": 1798731153,
-          "end": 1798732704,
-          "durationMinutes": 26,
-          "playCount": 9
+          "end": 1798734629,
+          "durationMinutes": 58,
+          "playCount": 20
         },
         {
           "start": 1798126539,
