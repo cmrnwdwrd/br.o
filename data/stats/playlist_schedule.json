@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:16:58.669822+00:00",
+  "updatedAt": "2026-12-31T05:47:02.484043+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1173,
-    "firstObserved": 1790918241,
-    "lastObserved": 1798691053
+    "sessionCount": 1174,
+    "firstObserved": 1790920145,
+    "lastObserved": 1798695968
   },
   "playlists": [
     {
       "playlist": "1default",
       "sessionCount": 468,
-      "playCount": 13971,
+      "playCount": 13978,
       "firstObserved": 1790923062,
       "lastObserved": 1798691053,
       "typicalStartMinute": 356,
@@ -95,7 +95,7 @@
           39.9,
           0.0,
           452.8,
-          524.4,
+          550.7,
           67.2
         ],
         [
@@ -490,9 +490,9 @@
           168.2,
           153.8,
           165.0,
-          154.8,
-          150.0,
-          54.6,
+          165.0,
+          165.0,
+          55.7,
           22.4,
           22.4,
           14.7,
@@ -1129,9 +1129,9 @@
       "recentSessions": [
         {
           "start": 1798691053,
-          "end": 1798694391,
-          "durationMinutes": 56,
-          "playCount": 14
+          "end": 1798695968,
+          "durationMinutes": 82,
+          "playCount": 21
         },
         {
           "start": 1798677086,
@@ -6130,12 +6130,12 @@
     },
     {
       "playlist": "more home alone",
-      "sessionCount": 33,
-      "playCount": 381,
+      "sessionCount": 34,
+      "playCount": 382,
       "firstObserved": 1791262100,
-      "lastObserved": 1798524689,
+      "lastObserved": 1798695968,
       "typicalStartMinute": 1372,
-      "typicalDurationMinutes": 27,
+      "typicalDurationMinutes": 26,
       "confidence": "High",
       "heatmapMinutes": [
         [
@@ -6213,7 +6213,7 @@
           0.0,
           0.0,
           0.0,
-          93.5,
+          96.5,
           267.4
         ],
         [
@@ -6610,7 +6610,7 @@
           0.0,
           0.0,
           0.0,
-          93.5,
+          96.5,
           127.6,
           127.2,
           12.5,
@@ -7085,7 +7085,7 @@
           0,
           0,
           0,
-          9,
+          10,
           2
         ],
         [
@@ -7210,13 +7210,19 @@
         },
         {
           "weekday": 2,
-          "sessions": 11,
+          "sessions": 12,
           "typicalStartMinute": 1374,
-          "typicalDurationMinutes": 40,
+          "typicalDurationMinutes": 39,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798695968,
+          "end": 1798696154,
+          "durationMinutes": 3,
+          "playCount": 1
+        },
         {
           "start": 1798524689,
           "end": 1798525884,
@@ -7330,12 +7336,6 @@
           "end": 1793860490,
           "durationMinutes": 49,
           "playCount": 18
-        },
-        {
-          "start": 1793771137,
-          "end": 1793772738,
-          "durationMinutes": 27,
-          "playCount": 10
         }
       ]
     },
@@ -10961,10 +10961,10 @@
     {
       "playlist": "for the girls driving 85",
       "sessionCount": 25,
-      "playCount": 908,
-      "firstObserved": 1790918241,
+      "playCount": 901,
+      "firstObserved": 1790920145,
       "lastObserved": 1798265252,
-      "typicalStartMinute": 1357,
+      "typicalStartMinute": 1358,
       "typicalDurationMinutes": 181,
       "confidence": "Medium",
       "heatmapMinutes": [
@@ -11070,7 +11070,7 @@
           0.0,
           238.8,
           580.7,
-          641.8
+          610.0
         ],
         [
           322.8,
@@ -11540,9 +11540,9 @@
           150.0,
           150.0,
           150.0,
-          162.7,
-          165.0,
-          164.1
+          150.0,
+          150.0,
+          160.0
         ],
         [
           150.0,
@@ -12027,7 +12027,7 @@
         {
           "weekday": 3,
           "sessions": 12,
-          "typicalStartMinute": 1307,
+          "typicalStartMinute": 1310,
           "typicalDurationMinutes": 178,
           "confidence": "High"
         },
