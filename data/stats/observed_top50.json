@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-31T17:16:51.916061+00:00",
+  "updatedAt": "2026-12-31T17:27:02.260033+00:00",
   "summary": {
-    "totalPlays": 38364,
+    "totalPlays": 38367,
     "unknownPlays": 1146,
     "uniqueTracks": 2758,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798737312
+    "lastObserved": 1798737939
   },
   "topSongs": [
     {
@@ -266,6 +266,18 @@
       }
     },
     {
+      "artist": "wilt",
+      "title": "the riff",
+      "album": "the riff",
+      "count": 56,
+      "first": 1788911339,
+      "last": 1798737521,
+      "playlists": {
+        "1default": 48,
+        "texting your situationship": 8
+      }
+    },
+    {
       "artist": "Mitski",
       "title": "My Love Mine All Mine",
       "album": "The Land Is Inhospitable and So Are We",
@@ -287,18 +299,6 @@
       "playlists": {
         "1default": 51,
         "texting your situationship": 5
-      }
-    },
-    {
-      "artist": "wilt",
-      "title": "the riff",
-      "album": "the riff",
-      "count": 55,
-      "first": 1788911339,
-      "last": 1798572954,
-      "playlists": {
-        "1default": 47,
-        "texting your situationship": 8
       }
     },
     {
@@ -461,6 +461,17 @@
       }
     },
     {
+      "artist": "Juno Rossa",
+      "title": "Paris For The Summer",
+      "album": "Chasing Animals",
+      "count": 50,
+      "first": 1789166634,
+      "last": 1798737714,
+      "playlists": {
+        "1default": 50
+      }
+    },
+    {
       "artist": "Zolof the Rock & Roll Destroyer",
       "title": "Plays Pretty for Baby",
       "album": "Zolof the Rock & Roll Destroyer",
@@ -578,17 +589,6 @@
       "count": 50,
       "first": 1789048876,
       "last": 1798649950,
-      "playlists": {
-        "1default": 50
-      }
-    },
-    {
-      "artist": "Lil Darkie",
-      "title": "THE WORLD IS ENDING",
-      "album": "THE WORLD IS ENDING",
-      "count": 50,
-      "first": 1789033665,
-      "last": 1798643493,
       "playlists": {
         "1default": 50
       }
@@ -2201,9 +2201,9 @@
     },
     {
       "artist": "The Czars",
-      "count": 275,
+      "count": 276,
       "first": 1788963949,
-      "last": 1798590308,
+      "last": 1798737939,
       "songs": [
         {
           "artist": "The Czars",
@@ -2229,6 +2229,17 @@
         },
         {
           "artist": "The Czars",
+          "title": "Drug",
+          "album": "Best Of",
+          "count": 46,
+          "first": 1789063847,
+          "last": 1798737939,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "The Czars",
           "title": "Angel Eyes",
           "album": "Best Of",
           "count": 46,
@@ -2245,17 +2256,6 @@
           "count": 45,
           "first": 1789096240,
           "last": 1798495610,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Drug",
-          "album": "Best Of",
-          "count": 45,
-          "first": 1789063847,
-          "last": 1798486928,
           "playlists": {
             "1default": 45
           }
@@ -4625,6 +4625,36 @@
       ]
     },
     {
+      "artist": "Juno Rossa",
+      "count": 96,
+      "first": 1789166634,
+      "last": 1798737714,
+      "songs": [
+        {
+          "artist": "Juno Rossa",
+          "title": "Paris For The Summer",
+          "album": "Chasing Animals",
+          "count": 50,
+          "first": 1789166634,
+          "last": 1798737714,
+          "playlists": {
+            "1default": 50
+          }
+        },
+        {
+          "artist": "Juno Rossa",
+          "title": "Like A Lover",
+          "album": "Chasing Animals",
+          "count": 46,
+          "first": 1789167660,
+          "last": 1798573326,
+          "playlists": {
+            "1default": 46
+          }
+        }
+      ]
+    },
+    {
       "artist": "Jay Som",
       "count": 96,
       "first": 1789069956,
@@ -4817,36 +4847,6 @@
           }
         }
       ]
-    },
-    {
-      "artist": "Juno Rossa",
-      "count": 95,
-      "first": 1789166634,
-      "last": 1798573326,
-      "songs": [
-        {
-          "artist": "Juno Rossa",
-          "title": "Paris For The Summer",
-          "album": "Chasing Animals",
-          "count": 49,
-          "first": 1789166634,
-          "last": 1798507258,
-          "playlists": {
-            "1default": 49
-          }
-        },
-        {
-          "artist": "Juno Rossa",
-          "title": "Like A Lover",
-          "album": "Chasing Animals",
-          "count": 46,
-          "first": 1789167660,
-          "last": 1798573326,
-          "playlists": {
-            "1default": 46
-          }
-        }
-      ]
     }
   ],
   "topAlbums": [
@@ -5003,9 +5003,9 @@
     {
       "artist": "The Czars",
       "album": "Best Of",
-      "count": 275,
+      "count": 276,
       "first": 1788963949,
-      "last": 1798590308,
+      "last": 1798737939,
       "songs": [
         {
           "artist": "The Czars",
@@ -5031,6 +5031,17 @@
         },
         {
           "artist": "The Czars",
+          "title": "Drug",
+          "album": "Best Of",
+          "count": 46,
+          "first": 1789063847,
+          "last": 1798737939,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "The Czars",
           "title": "Angel Eyes",
           "album": "Best Of",
           "count": 46,
@@ -5047,17 +5058,6 @@
           "count": 45,
           "first": 1789096240,
           "last": 1798495610,
-          "playlists": {
-            "1default": 45
-          }
-        },
-        {
-          "artist": "The Czars",
-          "title": "Drug",
-          "album": "Best Of",
-          "count": 45,
-          "first": 1789063847,
-          "last": 1798486928,
           "playlists": {
             "1default": 45
           }
@@ -6728,6 +6728,37 @@
       ]
     },
     {
+      "artist": "Juno Rossa",
+      "album": "Chasing Animals",
+      "count": 96,
+      "first": 1789166634,
+      "last": 1798737714,
+      "songs": [
+        {
+          "artist": "Juno Rossa",
+          "title": "Paris For The Summer",
+          "album": "Chasing Animals",
+          "count": 50,
+          "first": 1789166634,
+          "last": 1798737714,
+          "playlists": {
+            "1default": 50
+          }
+        },
+        {
+          "artist": "Juno Rossa",
+          "title": "Like A Lover",
+          "album": "Chasing Animals",
+          "count": 46,
+          "first": 1789167660,
+          "last": 1798573326,
+          "playlists": {
+            "1default": 46
+          }
+        }
+      ]
+    },
+    {
       "artist": "Sjowgren",
       "album": "win'20",
       "count": 96,
@@ -6783,37 +6814,6 @@
           "count": 46,
           "first": 1788975770,
           "last": 1798484752,
-          "playlists": {
-            "1default": 46
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Juno Rossa",
-      "album": "Chasing Animals",
-      "count": 95,
-      "first": 1789166634,
-      "last": 1798573326,
-      "songs": [
-        {
-          "artist": "Juno Rossa",
-          "title": "Paris For The Summer",
-          "album": "Chasing Animals",
-          "count": 49,
-          "first": 1789166634,
-          "last": 1798507258,
-          "playlists": {
-            "1default": 49
-          }
-        },
-        {
-          "artist": "Juno Rossa",
-          "title": "Like A Lover",
-          "album": "Chasing Animals",
-          "count": 46,
-          "first": 1789167660,
-          "last": 1798573326,
           "playlists": {
             "1default": 46
           }
@@ -7520,9 +7520,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 18103,
+      "count": 18106,
       "first": 1788901564,
-      "last": 1798737312,
+      "last": 1798737939,
       "songs": [
         {
           "artist": "Tele Novella",
