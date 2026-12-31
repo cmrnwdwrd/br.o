@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-31T18:52:01.281122+00:00",
+  "updatedAt": "2026-12-31T19:16:58.311925+00:00",
   "summary": {
-    "totalPlays": 38390,
+    "totalPlays": 38397,
     "unknownPlays": 1146,
     "uniqueTracks": 2758,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798742933
+    "lastObserved": 1798744382
   },
   "topSongs": [
     {
@@ -1733,9 +1733,9 @@
     },
     {
       "artist": "Atom Son of Man",
-      "count": 376,
+      "count": 377,
       "first": 1788902047,
-      "last": 1798677086,
+      "last": 1798743145,
       "songs": [
         {
           "artist": "Atom Son of Man",
@@ -1746,6 +1746,17 @@
           "last": 1798651627,
           "playlists": {
             "1default": 49
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Love Is Lightning",
+          "album": "1's a Man, 3's a Band",
+          "count": 48,
+          "first": 1789145316,
+          "last": 1798743145,
+          "playlists": {
+            "1default": 48
           }
         },
         {
@@ -1777,17 +1788,6 @@
           "count": 47,
           "first": 1789097184,
           "last": 1798574497,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Love Is Lightning",
-          "album": "1's a Man, 3's a Band",
-          "count": 47,
-          "first": 1789145316,
-          "last": 1798521097,
           "playlists": {
             "1default": 47
           }
@@ -4677,6 +4677,36 @@
       ]
     },
     {
+      "artist": "Yumi Zouma",
+      "count": 96,
+      "first": 1789054681,
+      "last": 1798743705,
+      "songs": [
+        {
+          "artist": "Yumi Zouma",
+          "title": "Right Track / Wrong Man",
+          "album": "Truth or Consequences",
+          "count": 49,
+          "first": 1789057143,
+          "last": 1798736316,
+          "playlists": {
+            "1default": 49
+          }
+        },
+        {
+          "artist": "Yumi Zouma",
+          "title": "In Camera",
+          "album": "EP III",
+          "count": 47,
+          "first": 1789054681,
+          "last": 1798743705,
+          "playlists": {
+            "1default": 47
+          }
+        }
+      ]
+    },
+    {
       "artist": "Pixies",
       "count": 96,
       "first": 1788972865,
@@ -4817,39 +4847,84 @@
           }
         }
       ]
-    },
-    {
-      "artist": "Yumi Zouma",
-      "count": 95,
-      "first": 1789054681,
-      "last": 1798736316,
-      "songs": [
-        {
-          "artist": "Yumi Zouma",
-          "title": "Right Track / Wrong Man",
-          "album": "Truth or Consequences",
-          "count": 49,
-          "first": 1789057143,
-          "last": 1798736316,
-          "playlists": {
-            "1default": 49
-          }
-        },
-        {
-          "artist": "Yumi Zouma",
-          "title": "In Camera",
-          "album": "EP III",
-          "count": 46,
-          "first": 1789054681,
-          "last": 1798591348,
-          "playlists": {
-            "1default": 46
-          }
-        }
-      ]
     }
   ],
   "topAlbums": [
+    {
+      "artist": "Atom Son of Man",
+      "album": "1's a Man, 3's a Band",
+      "count": 281,
+      "first": 1788902047,
+      "last": 1798743145,
+      "songs": [
+        {
+          "artist": "Atom Son of Man",
+          "title": "Love Is Lightning",
+          "album": "1's a Man, 3's a Band",
+          "count": 48,
+          "first": 1789145316,
+          "last": 1798743145,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Rock n' roll (Bonus Track)",
+          "album": "1's a Man, 3's a Band",
+          "count": 48,
+          "first": 1788903730,
+          "last": 1798606802,
+          "playlists": {
+            "1default": 48
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Vengeful Vulture",
+          "album": "1's a Man, 3's a Band",
+          "count": 47,
+          "first": 1789097184,
+          "last": 1798574497,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Hold Me",
+          "album": "1's a Man, 3's a Band",
+          "count": 47,
+          "first": 1788902047,
+          "last": 1798513761,
+          "playlists": {
+            "1default": 47
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Junkyard Dog",
+          "album": "1's a Man, 3's a Band",
+          "count": 46,
+          "first": 1788928852,
+          "last": 1798599412,
+          "playlists": {
+            "1default": 46
+          }
+        },
+        {
+          "artist": "Atom Son of Man",
+          "title": "Atom Son of Man",
+          "album": "1's a Man, 3's a Band",
+          "count": 45,
+          "first": 1788903565,
+          "last": 1798664230,
+          "playlists": {
+            "1default": 45
+          }
+        }
+      ]
+    },
     {
       "artist": "Opium",
       "album": "PHANTOMS",
@@ -4921,81 +4996,6 @@
           "last": 1798496222,
           "playlists": {
             "1default": 44
-          }
-        }
-      ]
-    },
-    {
-      "artist": "Atom Son of Man",
-      "album": "1's a Man, 3's a Band",
-      "count": 280,
-      "first": 1788902047,
-      "last": 1798664230,
-      "songs": [
-        {
-          "artist": "Atom Son of Man",
-          "title": "Rock n' roll (Bonus Track)",
-          "album": "1's a Man, 3's a Band",
-          "count": 48,
-          "first": 1788903730,
-          "last": 1798606802,
-          "playlists": {
-            "1default": 48
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Vengeful Vulture",
-          "album": "1's a Man, 3's a Band",
-          "count": 47,
-          "first": 1789097184,
-          "last": 1798574497,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Love Is Lightning",
-          "album": "1's a Man, 3's a Band",
-          "count": 47,
-          "first": 1789145316,
-          "last": 1798521097,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Hold Me",
-          "album": "1's a Man, 3's a Band",
-          "count": 47,
-          "first": 1788902047,
-          "last": 1798513761,
-          "playlists": {
-            "1default": 47
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Junkyard Dog",
-          "album": "1's a Man, 3's a Band",
-          "count": 46,
-          "first": 1788928852,
-          "last": 1798599412,
-          "playlists": {
-            "1default": 46
-          }
-        },
-        {
-          "artist": "Atom Son of Man",
-          "title": "Atom Son of Man",
-          "album": "1's a Man, 3's a Band",
-          "count": 45,
-          "first": 1788903565,
-          "last": 1798664230,
-          "playlists": {
-            "1default": 45
           }
         }
       ]
@@ -7520,9 +7520,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 18129,
+      "count": 18136,
       "first": 1788901564,
-      "last": 1798742933,
+      "last": 1798744382,
       "songs": [
         {
           "artist": "Tele Novella",
