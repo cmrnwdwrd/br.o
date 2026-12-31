@@ -1,23 +1,8 @@
 {
   "schemaVersion": 26,
-  "updatedAt": "2026-12-31T05:47:02.675765+00:00",
-  "lastSampleSource": "cron-fallback",
+  "updatedAt": "2026-12-31T06:02:03.598139+00:00",
+  "lastSampleSource": "primary",
   "recentSamples": [
-    {
-      "timestamp": "2026-10-02T05:51:22.824227+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-02T05:56:23.035868+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-02T06:01:33.360737+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
     {
       "timestamp": "2026-10-02T06:06:26.544945+00:00",
       "listeners": 1,
@@ -55062,25 +55047,15 @@
       "timestamp": "2026-12-31T05:47:02.675765+00:00",
       "listeners": 1,
       "source": "cron-fallback"
+    },
+    {
+      "timestamp": "2026-12-31T06:02:03.598139+00:00",
+      "listeners": 1,
+      "source": "primary"
     }
   ],
   "samples": [
     {
-      "timestamp": "2026-10-02T05:51:22.824227+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-02T05:56:23.035868+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
-      "timestamp": "2026-10-02T06:01:33.360737+00:00",
-      "listeners": 1,
-      "source": "primary"
-    },
-    {
       "timestamp": "2026-10-02T06:06:26.544945+00:00",
       "listeners": 1,
       "source": "primary"
@@ -110124,6 +110099,11 @@
       "timestamp": "2026-12-31T05:47:02.675765+00:00",
       "listeners": 1,
       "source": "cron-fallback"
+    },
+    {
+      "timestamp": "2026-12-31T06:02:03.598139+00:00",
+      "listeners": 1,
+      "source": "primary"
     }
   ],
   "dailySummaries": [
@@ -110315,9 +110295,17 @@
       "date": "2026-10-01",
       "min": 0,
       "max": 3,
-      "sum": 353,
-      "count": 284,
-      "avg": 1.2429577464788732
+      "sum": 355,
+      "count": 286,
+      "avg": 1.2412587412587412
+    },
+    {
+      "date": "2026-10-02",
+      "min": 1,
+      "max": 1,
+      "sum": 1,
+      "count": 1,
+      "avg": 1.0
     }
   ],
   "hourBins": [
@@ -110484,8 +110472,8 @@
     },
     {
       "hour": 23,
-      "sum": 838,
-      "count": 698,
+      "sum": 839,
+      "count": 699,
       "min": 1,
       "max": 4
     }
