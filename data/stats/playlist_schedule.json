@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:36:58.718331+00:00",
+  "updatedAt": "2026-12-31T09:07:00.859403+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1173,
-    "firstObserved": 1790926660,
-    "lastObserved": 1798698711
+    "sessionCount": 1174,
+    "firstObserved": 1790932168,
+    "lastObserved": 1798705309
   },
   "playlists": [
     {
@@ -1251,11 +1251,11 @@
     },
     {
       "playlist": "breakbeat",
-      "sessionCount": 59,
-      "playCount": 2380,
-      "firstObserved": 1790926660,
-      "lastObserved": 1798698711,
-      "typicalStartMinute": 39,
+      "sessionCount": 60,
+      "playCount": 2369,
+      "firstObserved": 1790932168,
+      "lastObserved": 1798705309,
+      "typicalStartMinute": 41,
       "typicalDurationMinutes": 135,
       "confidence": "Medium",
       "heatmapMinutes": [
@@ -1339,8 +1339,8 @@
         ],
         [
           629.2,
-          600.0,
-          600.0,
+          638.2,
+          607.4,
           296.3,
           0.0,
           0.0,
@@ -1365,9 +1365,9 @@
         ],
         [
           0.0,
-          379.7,
-          641.5,
-          367.2,
+          357.4,
+          581.5,
+          357.7,
           0.0,
           0.0,
           0.0,
@@ -1743,10 +1743,10 @@
           157.1,
           150.0,
           150.0,
-          150.0,
-          150.0,
-          150.0,
-          150.0,
+          158.2,
+          165.0,
+          165.0,
+          157.3,
           150.0,
           150.0,
           150.0,
@@ -1842,13 +1842,13 @@
           0.0,
           0.0,
           101.9,
-          139.5,
-          138.3,
+          132.2,
+          123.3,
+          135.0,
+          146.5,
           150.0,
-          161.5,
-          165.0,
-          165.0,
-          165.0,
+          150.0,
+          155.5,
           165.0,
           37.2,
           0.0,
@@ -2211,7 +2211,7 @@
         ],
         [
           1,
-          0,
+          1,
           0,
           0,
           0,
@@ -2237,9 +2237,9 @@
         ],
         [
           0,
-          12,
+          11,
           1,
-          0,
+          1,
           0,
           0,
           0,
@@ -2338,20 +2338,26 @@
         },
         {
           "weekday": 3,
-          "sessions": 1,
-          "typicalStartMinute": 14,
-          "typicalDurationMinutes": 197,
+          "sessions": 2,
+          "typicalStartMinute": 48,
+          "typicalDurationMinutes": 121,
           "confidence": "Low"
         },
         {
           "weekday": 4,
           "sessions": 13,
-          "typicalStartMinute": 88,
+          "typicalStartMinute": 95,
           "typicalDurationMinutes": 134,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798705309,
+          "end": 1798708041,
+          "durationMinutes": 46,
+          "playCount": 16
+        },
         {
           "start": 1798698711,
           "end": 1798702628,
@@ -2465,12 +2471,6 @@
           "end": 1797318134,
           "durationMinutes": 11,
           "playCount": 3
-        },
-        {
-          "start": 1796716933,
-          "end": 1796726640,
-          "durationMinutes": 162,
-          "playCount": 39
         }
       ]
     },
