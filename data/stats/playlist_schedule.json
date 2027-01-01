@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:32:03.005494+00:00",
+  "updatedAt": "2027-01-01T04:57:00.499708+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1170,
-    "firstObserved": 1790998566,
-    "lastObserved": 1798770294
+    "sessionCount": 1172,
+    "firstObserved": 1791003550,
+    "lastObserved": 1798777932
   },
   "playlists": [
     {
       "playlist": "1default",
-      "sessionCount": 466,
-      "playCount": 14006,
+      "sessionCount": 467,
+      "playCount": 14013,
       "firstObserved": 1791022743,
-      "lastObserved": 1798763639,
-      "typicalStartMinute": 355,
+      "lastObserved": 1798776406,
+      "typicalStartMinute": 353,
       "typicalDurationMinutes": 43,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -120,7 +120,7 @@
           657.6,
           296.7,
           107.1,
-          340.2,
+          364.0,
           19.3,
           0.0
         ],
@@ -583,9 +583,9 @@
           0.0,
           0.0,
           105.0,
-          147.1,
-          148.7,
-          41.2,
+          155.3,
+          163.7,
+          41.9,
           3.1,
           14.1,
           5.2,
@@ -992,7 +992,7 @@
           1,
           1,
           9,
-          1,
+          2,
           1,
           0
         ],
@@ -1099,8 +1099,8 @@
         },
         {
           "weekday": 3,
-          "sessions": 63,
-          "typicalStartMinute": 511,
+          "sessions": 64,
+          "typicalStartMinute": 504,
           "typicalDurationMinutes": 43,
           "confidence": "Low"
         },
@@ -1127,6 +1127,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798776406,
+          "end": 1798777837,
+          "durationMinutes": 24,
+          "playCount": 7
+        },
         {
           "start": 1798763639,
           "end": 1798770289,
@@ -1239,12 +1245,6 @@
           "start": 1798389384,
           "end": 1798389702,
           "durationMinutes": 5,
-          "playCount": 1
-        },
-        {
-          "start": 1798386277,
-          "end": 1798386454,
-          "durationMinutes": 3,
           "playCount": 1
         }
       ]
@@ -10960,11 +10960,11 @@
     },
     {
       "playlist": "for the girls driving 85",
-      "sessionCount": 24,
-      "playCount": 890,
+      "sessionCount": 25,
+      "playCount": 897,
       "firstObserved": 1791003945,
-      "lastObserved": 1798265252,
-      "typicalStartMinute": 1355,
+      "lastObserved": 1798777932,
+      "typicalStartMinute": 1353,
       "typicalDurationMinutes": 181,
       "confidence": "Medium",
       "heatmapMinutes": [
@@ -11068,7 +11068,7 @@
           0.0,
           0.0,
           0.0,
-          238.8,
+          264.6,
           580.7,
           599.1
         ],
@@ -11533,8 +11533,8 @@
           0.0,
           0.0,
           0.0,
-          92.8,
-          146.0,
+          105.6,
+          159.1,
           135.9,
           144.8,
           150.0,
@@ -11940,7 +11940,7 @@
           0,
           0,
           0,
-          10,
+          11,
           1,
           0
         ],
@@ -12026,9 +12026,9 @@
       "likelyWindows": [
         {
           "weekday": 3,
-          "sessions": 11,
-          "typicalStartMinute": 1300,
-          "typicalDurationMinutes": 179,
+          "sessions": 12,
+          "typicalStartMinute": 1299,
+          "typicalDurationMinutes": 178,
           "confidence": "High"
         },
         {
@@ -12047,6 +12047,12 @@
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798777932,
+          "end": 1798779482,
+          "durationMinutes": 26,
+          "playCount": 7
+        },
         {
           "start": 1798265252,
           "end": 1798276508,
@@ -12160,12 +12166,6 @@
           "end": 1792737158,
           "durationMinutes": 181,
           "playCount": 46
-        },
-        {
-          "start": 1792213228,
-          "end": 1792225074,
-          "durationMinutes": 197,
-          "playCount": 47
         }
       ]
     },
@@ -26200,10 +26200,10 @@
     {
       "playlist": "jazz",
       "sessionCount": 13,
-      "playCount": 224,
-      "firstObserved": 1790998566,
+      "playCount": 211,
+      "firstObserved": 1791003550,
       "lastObserved": 1798256939,
-      "typicalStartMinute": 1259,
+      "typicalStartMinute": 1265,
       "typicalDurationMinutes": 132,
       "confidence": "High",
       "heatmapMinutes": [
@@ -26333,8 +26333,8 @@
           0.0,
           0.0,
           107.0,
-          596.4,
-          653.6,
+          572.5,
+          594.4,
           48.3
         ],
         [
@@ -26870,12 +26870,12 @@
           107.0,
           138.5,
           149.1,
-          143.9,
-          164.9,
-          165.0,
-          165.0,
-          165.0,
-          158.6,
+          135.0,
+          149.9,
+          150.0,
+          150.0,
+          150.0,
+          144.4,
           48.3,
           0.0,
           0.0,
@@ -27205,8 +27205,8 @@
           0,
           0,
           10,
-          3,
-          0,
+          2,
+          1,
           0
         ],
         [
@@ -27266,7 +27266,7 @@
         {
           "weekday": 4,
           "sessions": 13,
-          "typicalStartMinute": 1259,
+          "typicalStartMinute": 1265,
           "typicalDurationMinutes": 132,
           "confidence": "High"
         }
@@ -27345,10 +27345,10 @@
           "playCount": 22
         },
         {
-          "start": 1790998566,
+          "start": 1791003550,
           "end": 1791003892,
-          "durationMinutes": 89,
-          "playCount": 14
+          "durationMinutes": 6,
+          "playCount": 1
         }
       ]
     },
