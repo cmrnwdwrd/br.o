@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2027-01-01T06:42:03.927187+00:00",
+  "updatedAt": "2027-01-01T06:56:54.833701+00:00",
   "summary": {
-    "totalPlays": 38547,
+    "totalPlays": 38549,
     "unknownPlays": 1146,
     "uniqueTracks": 2758,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798785570
+    "lastObserved": 1798786393
   },
   "topSongs": [
     {
@@ -2274,10 +2274,21 @@
     },
     {
       "artist": "Florence + The Machine",
-      "count": 208,
+      "count": 209,
       "first": 1789098538,
-      "last": 1798784739,
+      "last": 1798786393,
       "songs": [
+        {
+          "artist": "Florence + The Machine",
+          "title": "Dream Girl Evil",
+          "album": "Dance Fever",
+          "count": 28,
+          "first": 1789101142,
+          "last": 1798786393,
+          "playlists": {
+            "for the girls driving 85": 28
+          }
+        },
         {
           "artist": "Florence + The Machine",
           "title": "Falling",
@@ -2287,17 +2298,6 @@
           "last": 1798784739,
           "playlists": {
             "for the girls driving 85": 28
-          }
-        },
-        {
-          "artist": "Florence + The Machine",
-          "title": "Dream Girl Evil",
-          "album": "Dance Fever",
-          "count": 27,
-          "first": 1789101142,
-          "last": 1798273101,
-          "playlists": {
-            "for the girls driving 85": 27
           }
         },
         {
@@ -4054,6 +4054,58 @@
       ]
     },
     {
+      "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+      "count": 108,
+      "first": 1789102138,
+      "last": 1798786138,
+      "songs": [
+        {
+          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+          "title": "Loose Change",
+          "album": "The Highwomen",
+          "count": 28,
+          "first": 1789102138,
+          "last": 1798779949,
+          "playlists": {
+            "for the girls driving 85": 28
+          }
+        },
+        {
+          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+          "title": "Redesigning Women",
+          "album": "The Highwomen",
+          "count": 27,
+          "first": 1789189890,
+          "last": 1798784340,
+          "playlists": {
+            "for the girls driving 85": 27
+          }
+        },
+        {
+          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+          "title": "Crowded Table",
+          "album": "The Highwomen",
+          "count": 27,
+          "first": 1789193635,
+          "last": 1798266243,
+          "playlists": {
+            "for the girls driving 85": 27
+          }
+        },
+        {
+          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
+          "title": "Wheels Of Laredo",
+          "album": "The Highwomen",
+          "count": 26,
+          "first": 1789190515,
+          "last": 1798786138,
+          "playlists": {
+            "for the girls driving 85": 26
+          }
+        }
+      ]
+    },
+    {
       "artist": "Doechii",
       "count": 108,
       "first": 1788914421,
@@ -4219,58 +4271,6 @@
           "last": 1798783295,
           "playlists": {
             "for the girls driving 85": 26
-          }
-        }
-      ]
-    },
-    {
-      "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-      "count": 107,
-      "first": 1789102138,
-      "last": 1798784340,
-      "songs": [
-        {
-          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-          "title": "Loose Change",
-          "album": "The Highwomen",
-          "count": 28,
-          "first": 1789102138,
-          "last": 1798779949,
-          "playlists": {
-            "for the girls driving 85": 28
-          }
-        },
-        {
-          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-          "title": "Redesigning Women",
-          "album": "The Highwomen",
-          "count": 27,
-          "first": 1789189890,
-          "last": 1798784340,
-          "playlists": {
-            "for the girls driving 85": 27
-          }
-        },
-        {
-          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-          "title": "Crowded Table",
-          "album": "The Highwomen",
-          "count": 27,
-          "first": 1789193635,
-          "last": 1798266243,
-          "playlists": {
-            "for the girls driving 85": 27
-          }
-        },
-        {
-          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-          "title": "Wheels Of Laredo",
-          "album": "The Highwomen",
-          "count": 25,
-          "first": 1789190515,
-          "last": 1798273329,
-          "playlists": {
-            "for the girls driving 85": 25
           }
         }
       ]
@@ -6311,9 +6311,9 @@
     {
       "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
       "album": "The Highwomen",
-      "count": 107,
+      "count": 108,
       "first": 1789102138,
-      "last": 1798784340,
+      "last": 1798786138,
       "songs": [
         {
           "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
@@ -6352,11 +6352,11 @@
           "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
           "title": "Wheels Of Laredo",
           "album": "The Highwomen",
-          "count": 25,
+          "count": 26,
           "first": 1789190515,
-          "last": 1798273329,
+          "last": 1798786138,
           "playlists": {
-            "for the girls driving 85": 25
+            "for the girls driving 85": 26
           }
         }
       ]
@@ -6645,19 +6645,19 @@
     {
       "artist": "Florence + The Machine",
       "album": "Dance Fever",
-      "count": 100,
+      "count": 101,
       "first": 1789099438,
-      "last": 1798780751,
+      "last": 1798786393,
       "songs": [
         {
           "artist": "Florence + The Machine",
           "title": "Dream Girl Evil",
           "album": "Dance Fever",
-          "count": 27,
+          "count": 28,
           "first": 1789101142,
-          "last": 1798273101,
+          "last": 1798786393,
           "playlists": {
-            "for the girls driving 85": 27
+            "for the girls driving 85": 28
           }
         },
         {
@@ -7834,9 +7834,9 @@
     },
     {
       "playlist": "for the girls driving 85",
-      "count": 1215,
+      "count": 1217,
       "first": 1789097452,
-      "last": 1798785570,
+      "last": 1798786393,
       "songs": [
         {
           "artist": "Ethel Cain",
@@ -7847,6 +7847,17 @@
           "last": 1798783884,
           "playlists": {
             "for the girls driving 85": 29
+          }
+        },
+        {
+          "artist": "Florence + The Machine",
+          "title": "Dream Girl Evil",
+          "album": "Dance Fever",
+          "count": 28,
+          "first": 1789101142,
+          "last": 1798786393,
+          "playlists": {
+            "for the girls driving 85": 28
           }
         },
         {
@@ -7878,17 +7889,6 @@
           "count": 28,
           "first": 1789100194,
           "last": 1798781778,
-          "playlists": {
-            "for the girls driving 85": 28
-          }
-        },
-        {
-          "artist": "The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires",
-          "title": "Loose Change",
-          "album": "The Highwomen",
-          "count": 28,
-          "first": 1789102138,
-          "last": 1798779949,
           "playlists": {
             "for the girls driving 85": 28
           }
