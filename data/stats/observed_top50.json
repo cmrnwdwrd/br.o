@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2026-12-31T23:56:54.883486+00:00",
+  "updatedAt": "2027-01-01T00:42:04.217615+00:00",
   "summary": {
-    "totalPlays": 38453,
+    "totalPlays": 38463,
     "unknownPlays": 1146,
     "uniqueTracks": 2758,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798761301
+    "lastObserved": 1798763857
   },
   "topSongs": [
     {
@@ -74,6 +74,18 @@
       }
     },
     {
+      "artist": "Viagra Boys",
+      "title": "Worms",
+      "album": "Street Worms",
+      "count": 77,
+      "first": 1788991593,
+      "last": 1798761967,
+      "playlists": {
+        "1default": 55,
+        "anti-capitalist weekday afternoon #1": 22
+      }
+    },
+    {
       "artist": "The Salesmen, Ike Spivak",
       "title": "Happy Boy",
       "album": "WAR IN COLORADO!",
@@ -128,18 +140,6 @@
       "count": 76,
       "first": 1788968149,
       "last": 1798653724,
-      "playlists": {
-        "1default": 55,
-        "anti-capitalist weekday afternoon #1": 21
-      }
-    },
-    {
-      "artist": "Viagra Boys",
-      "title": "Worms",
-      "album": "Street Worms",
-      "count": 76,
-      "first": 1788991593,
-      "last": 1798648806,
       "playlists": {
         "1default": 55,
         "anti-capitalist weekday afternoon #1": 21
@@ -347,6 +347,17 @@
       "playlists": {
         "1default": 48,
         "landlockd surfrock": 6
+      }
+    },
+    {
+      "artist": "Lil Darkie",
+      "title": "THE WORLD IS ENDING",
+      "album": "THE WORLD IS ENDING",
+      "count": 51,
+      "first": 1789033665,
+      "last": 1798763639,
+      "playlists": {
+        "1default": 51
       }
     },
     {
@@ -580,26 +591,14 @@
       "playlists": {
         "1default": 50
       }
-    },
-    {
-      "artist": "N.W.A.",
-      "title": "Fuck Tha Police",
-      "album": "Straight Outta Compton",
-      "count": 50,
-      "first": 1788971461,
-      "last": 1798735076,
-      "playlists": {
-        "1default": 47,
-        "throwbacks": 3
-      }
     }
   ],
   "topArtists": [
     {
       "artist": "Lil Darkie",
-      "count": 752,
+      "count": 753,
       "first": 1788910325,
-      "last": 1798745235,
+      "last": 1798763639,
       "songs": [
         {
           "artist": "Lil Darkie",
@@ -617,11 +616,11 @@
           "artist": "Lil Darkie",
           "title": "THE WORLD IS ENDING",
           "album": "THE WORLD IS ENDING",
-          "count": 50,
+          "count": 51,
           "first": 1789033665,
-          "last": 1798643493,
+          "last": 1798763639,
           "playlists": {
-            "1default": 50
+            "1default": 51
           }
         },
         {
@@ -3060,10 +3059,21 @@
     },
     {
       "artist": "The Cranberries",
-      "count": 159,
+      "count": 160,
       "first": 1788916461,
-      "last": 1798747826,
+      "last": 1798763857,
       "songs": [
+        {
+          "artist": "The Cranberries",
+          "title": "Zombie",
+          "album": "No Need To Argue",
+          "count": 49,
+          "first": 1788916461,
+          "last": 1798763857,
+          "playlists": {
+            "1default": 49
+          }
+        },
         {
           "artist": "The Cranberries",
           "title": "Linger",
@@ -3071,17 +3081,6 @@
           "count": 48,
           "first": 1789087662,
           "last": 1798740463,
-          "playlists": {
-            "1default": 48
-          }
-        },
-        {
-          "artist": "The Cranberries",
-          "title": "Zombie",
-          "album": "No Need To Argue",
-          "count": 48,
-          "first": 1788916461,
-          "last": 1798577354,
           "playlists": {
             "1default": 48
           }
@@ -7392,6 +7391,27 @@
       ]
     },
     {
+      "artist": "Viagra Boys",
+      "album": "Street Worms",
+      "count": 77,
+      "first": 1788991593,
+      "last": 1798761967,
+      "songs": [
+        {
+          "artist": "Viagra Boys",
+          "title": "Worms",
+          "album": "Street Worms",
+          "count": 77,
+          "first": 1788991593,
+          "last": 1798761967,
+          "playlists": {
+            "1default": 55,
+            "anti-capitalist weekday afternoon #1": 22
+          }
+        }
+      ]
+    },
+    {
       "artist": "Clap! Clap!, Domenico Candellori, TOROZEBU",
       "album": "TOROZEBU",
       "count": 77,
@@ -7494,35 +7514,14 @@
           }
         }
       ]
-    },
-    {
-      "artist": "Lush",
-      "album": "Lovelife",
-      "count": 76,
-      "first": 1789015368,
-      "last": 1798758782,
-      "songs": [
-        {
-          "artist": "Lush",
-          "title": "Ladykillers",
-          "album": "Lovelife",
-          "count": 76,
-          "first": 1789015368,
-          "last": 1798758782,
-          "playlists": {
-            "1default": 55,
-            "anti-capitalist weekday afternoon #1": 21
-          }
-        }
-      ]
     }
   ],
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 18177,
+      "count": 18179,
       "first": 1788901564,
-      "last": 1798757946,
+      "last": 1798763857,
       "songs": [
         {
           "artist": "Tele Novella",
@@ -7772,9 +7771,9 @@
     },
     {
       "playlist": "anti-capitalist weekday afternoon #1",
-      "count": 1299,
+      "count": 1307,
       "first": 1788904845,
-      "last": 1798761301,
+      "last": 1798763355,
       "songs": [
         {
           "artist": "Mothers",
@@ -7799,6 +7798,17 @@
           }
         },
         {
+          "artist": "Shakey Graves",
+          "title": "Chinatown",
+          "album": "Roll The Bones X",
+          "count": 31,
+          "first": 1788993925,
+          "last": 1798761548,
+          "playlists": {
+            "anti-capitalist weekday afternoon #1": 31
+          }
+        },
+        {
           "artist": "Neutral Milk Hotel",
           "title": "Communist Daughter",
           "album": "In the Aeroplane Over the Sea",
@@ -7816,17 +7826,6 @@
           "count": 31,
           "first": 1789081344,
           "last": 1798759911,
-          "playlists": {
-            "anti-capitalist weekday afternoon #1": 31
-          }
-        },
-        {
-          "artist": "Chappell Roan",
-          "title": "Super Graphic Ultra Modern Girl",
-          "album": "The Rise and Fall of a Midwest Princess",
-          "count": 31,
-          "first": 1789428359,
-          "last": 1798759229,
           "playlists": {
             "anti-capitalist weekday afternoon #1": 31
           }
