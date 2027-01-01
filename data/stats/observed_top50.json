@@ -1,15 +1,15 @@
 {
   "schemaVersion": 31,
-  "updatedAt": "2027-01-01T13:06:59.426532+00:00",
+  "updatedAt": "2027-01-01T13:46:56.973675+00:00",
   "summary": {
-    "totalPlays": 38618,
+    "totalPlays": 38627,
     "unknownPlays": 1146,
     "uniqueTracks": 2758,
     "uniqueArtists": 1716,
     "uniqueAlbums": 2237,
     "uniquePlaylists": 37,
     "firstObserved": 1788901564,
-    "lastObserved": 1798806562
+    "lastObserved": 1798811153
   },
   "topSongs": [
     {
@@ -361,6 +361,17 @@
       }
     },
     {
+      "artist": "Cage The Elephant",
+      "title": "Social Cues",
+      "album": "Social Cues",
+      "count": 51,
+      "first": 1788990244,
+      "last": 1798810283,
+      "playlists": {
+        "1default": 51
+      }
+    },
+    {
       "artist": "Squirrel Flower",
       "title": "So Hot You're Hurting My Feelings",
       "album": "Take It or Leave It / So Hot You're Hurting My Feelings",
@@ -505,6 +516,17 @@
       }
     },
     {
+      "artist": "The Palmer Squares",
+      "title": "Dip",
+      "album": "Planet of the Shapes",
+      "count": 50,
+      "first": 1788904525,
+      "last": 1798810501,
+      "playlists": {
+        "1default": 50
+      }
+    },
+    {
       "artist": "Gorillaz, Peter Hook, Georgia",
       "title": "Aries (feat. Peter Hook and Georgia)",
       "album": "Song Machine Episode 3",
@@ -566,28 +588,6 @@
       "count": 50,
       "first": 1789064643,
       "last": 1798776801,
-      "playlists": {
-        "1default": 50
-      }
-    },
-    {
-      "artist": "Alvvays",
-      "title": "Adult Diversion",
-      "album": "Alvvays",
-      "count": 50,
-      "first": 1789050335,
-      "last": 1798768366,
-      "playlists": {
-        "1default": 50
-      }
-    },
-    {
-      "artist": "Fine Young Cannibals",
-      "title": "Good Thing",
-      "album": "The Raw & The Cooked",
-      "count": 50,
-      "first": 1788974590,
-      "last": 1798766654,
       "playlists": {
         "1default": 50
       }
@@ -2496,10 +2496,21 @@
     },
     {
       "artist": "Psychedelic Porn Crumpets",
-      "count": 182,
+      "count": 183,
       "first": 1788915065,
-      "last": 1798730108,
+      "last": 1798809643,
       "songs": [
+        {
+          "artist": "Psychedelic Porn Crumpets",
+          "title": "Mr. Prism",
+          "album": "Mr. Prism",
+          "count": 47,
+          "first": 1789168906,
+          "last": 1798809643,
+          "playlists": {
+            "1default": 47
+          }
+        },
         {
           "artist": "Psychedelic Porn Crumpets",
           "title": "Tally-Ho",
@@ -2509,17 +2520,6 @@
           "last": 1798665252,
           "playlists": {
             "1default": 47
-          }
-        },
-        {
-          "artist": "Psychedelic Porn Crumpets",
-          "title": "Mr. Prism",
-          "album": "Mr. Prism",
-          "count": 46,
-          "first": 1789168906,
-          "last": 1798599926,
-          "playlists": {
-            "1default": 46
           }
         },
         {
@@ -3747,19 +3747,19 @@
     },
     {
       "artist": "Cage The Elephant",
-      "count": 121,
+      "count": 122,
       "first": 1788928254,
-      "last": 1798756818,
+      "last": 1798810283,
       "songs": [
         {
           "artist": "Cage The Elephant",
           "title": "Social Cues",
           "album": "Social Cues",
-          "count": 50,
+          "count": 51,
           "first": 1788990244,
-          "last": 1798593155,
+          "last": 1798810283,
           "playlists": {
-            "1default": 50
+            "1default": 51
           }
         },
         {
@@ -7540,9 +7540,9 @@
   "topPlaylists": [
     {
       "playlist": "1default",
-      "count": 18230,
+      "count": 18239,
       "first": 1788901564,
-      "last": 1798801179,
+      "last": 1798811153,
       "songs": [
         {
           "artist": "Tele Novella",
