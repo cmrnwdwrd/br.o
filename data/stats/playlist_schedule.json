@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T09:47:02.846945+00:00",
+  "updatedAt": "2027-01-02T10:12:09.448922+00:00",
   "timezone": "America/Denver",
   "windowDays": 90,
   "summary": {
     "playlistCount": 37,
-    "sessionCount": 1165,
-    "firstObserved": 1791107320,
-    "lastObserved": 1798881390
+    "sessionCount": 1166,
+    "firstObserved": 1791108730,
+    "lastObserved": 1798884560
   },
   "playlists": [
     {
       "playlist": "1default",
       "sessionCount": 467,
-      "playCount": 13933,
-      "firstObserved": 1791107320,
+      "playCount": 13927,
+      "firstObserved": 1791108730,
       "lastObserved": 1798847470,
-      "typicalStartMinute": 356,
+      "typicalStartMinute": 357,
       "typicalDurationMinutes": 43,
       "confidence": "Low",
       "heatmapMinutes": [
@@ -180,8 +180,8 @@
           36.7,
           33.7,
           248.7,
-          671.3,
-          430.7,
+          660.0,
+          418.5,
           7.1,
           0.0,
           52.6,
@@ -808,8 +808,8 @@
           165.0,
           165.0,
           165.0,
-          176.3,
-          180.0,
+          165.0,
+          167.8,
           180.0,
           55.0,
           15.7,
@@ -1052,8 +1052,8 @@
           3,
           4,
           11,
-          1,
           0,
+          1,
           0,
           0,
           9,
@@ -13368,11 +13368,11 @@
     },
     {
       "playlist": "gg lofi",
-      "sessionCount": 19,
-      "playCount": 44,
+      "sessionCount": 20,
+      "playCount": 45,
       "firstObserved": 1791620323,
-      "lastObserved": 1798881390,
-      "typicalStartMinute": 162,
+      "lastObserved": 1798884560,
+      "typicalStartMinute": 163,
       "typicalDurationMinutes": 69,
       "confidence": "High",
       "heatmapMinutes": [
@@ -13510,7 +13510,7 @@
           0.0,
           0.0,
           477.8,
-          667.9,
+          700.1,
           397.7,
           0.0,
           0.0,
@@ -14063,9 +14063,9 @@
           117.8,
           180.0,
           180.0,
-          172.9,
-          165.0,
-          165.0,
+          178.6,
+          180.0,
+          176.5,
           165.0,
           165.0,
           133.3,
@@ -14382,7 +14382,7 @@
           0,
           0,
           12,
-          7,
+          8,
           0,
           0,
           0,
@@ -14434,13 +14434,19 @@
       "likelyWindows": [
         {
           "weekday": 5,
-          "sessions": 19,
-          "typicalStartMinute": 162,
+          "sessions": 20,
+          "typicalStartMinute": 163,
           "typicalDurationMinutes": 69,
           "confidence": "High"
         }
       ],
       "recentSessions": [
+        {
+          "start": 1798884560,
+          "end": 1798886493,
+          "durationMinutes": 32,
+          "playCount": 1
+        },
         {
           "start": 1798881390,
           "end": 1798884480,
